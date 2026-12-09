@@ -1,4 +1,6 @@
-# crypto-in-the-wild
+# harvest-now
+
+**Your traffic is being recorded today. Which of the apps you use could it be opened from tomorrow?**
 
 **What cryptography do the apps billions of people use actually run?** Messaging, banks, payments, login and social/streaming apps, mapped primitive by primitive (RSA, ECDSA P-256, Ed25519, X25519, AES, ML-KEM, ML-DSA) from **primary sources and reproducible measurements**.
 
@@ -20,6 +22,10 @@ In late 2026 a rumour that "an AI lab broke RSA-2048" went viral. It was not sub
 | 4 | **Every login provider we checked signs ID tokens with RSA** (RS256; RSA-2048 for Google, Microsoft, Apple, Facebook; 4096 for LinkedIn and Salesforce). | [findings/2026-12-09-oidc-token-signing.md](findings/2026-12-09-oidc-token-signing.md) |
 | 5 | Signal (PQXDH + SPQR) and iMessage (PQ3) are post-quantum end to end. **WhatsApp is not**: its 2026-10-30 whitepaper describes Curve25519-only session setup. Telegram's MTProto uses 2048-bit RSA/DH. | [apps/messaging.md](apps/messaging.md) |
 
+| 6 | **Itaú, PayPal, Telegram, X and Discord** still sign their Android apps only with **RSA-1024** keys. WhatsApp and Santander keep **DSA-1024** for Android ≤ 12. WhatsApp, Instagram, Netflix and Signal rotated to RSA-4096 for Android 13+. | [findings/2026-12-09-android-apks.md](findings/2026-12-09-android-apks.md) |
+| 7 | The "ML-KEM/ML-DSA" strings in banking apps come from bundled BouncyCastle. We found no app-layer PQ in any bank app. | same |
+| 8 | **WhatsApp's app contains a post-quantum Noise handshake (ML-KEM-768 / ML-KEM-512+X25519) behind a remote flag.** Whether it is live is open. | same, §3 |
+
 What these numbers mean: the part of today's traffic that matters for *harvest now, decrypt later* (the key exchange) is largely PQ-hybrid on the web. The *authentication* layer (certificates, token signatures, E2E identity keys) is still RSA and elliptic curves, and a large quantum computer would break both.
 
 ## Layout
@@ -40,9 +46,13 @@ Needs Python 3.10+ and OpenSSL ≥ 3.5 (Git for Windows ships one).
 ```bash
 python tools/tls_audit.py data/hosts.csv data/tls-$(date +%F).csv
 python tools/jwks_audit.py data/jwks-$(date +%F).csv
+# Android: needs androguard, Java and apksigner (Android build-tools)
+python tools/apk_signers.py <apps_dir> data/apk-signers-$(date +%F).json
+python tools/apk_audit.py   <apps_dir> data/apk-$(date +%F).json
+python tools/string_xref.py <app> MLKEM768
 ```
 
-The tools only do what a browser does when it opens a page (one TLS handshake) and download public OIDC discovery documents. No credentials, no scanning, no application data.
+The network tools only do what a browser does when it opens a page (one TLS handshake) and download public OIDC discovery documents. No credentials, no scanning, no application data. The APK tools are static and read-only: they never install or run an app and never extract secrets.
 
 ## Rules of evidence
 

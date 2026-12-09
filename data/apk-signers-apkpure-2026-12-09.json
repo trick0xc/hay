@@ -1,0 +1,226 @@
+[
+ {
+  "verified": true,
+  "schemes": {
+   "v1": false,
+   "v2": true,
+   "v3": true,
+   "v3.1": false,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.0 Signer",
+    "dn": "CN=Jo?\ufffdo Leite, OU=DSCA, O=Banco Ita?? Unibanco S.A., L=S?\ufffdo Paulo, ST=SP, C=BR",
+    "sha256": "9781efebe132b139ef9e3fdfa539e21104b552c14d0ba700b4c6d1d5c0779bee",
+    "key_alg": "RSA",
+    "key_bits": "1024"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.itau"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "v3.1": false,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.0 Signer",
+    "dn": "CN=Mercado Libre, OU=Mercado Libre Mobile Android, O=Mercado Libre, L=Cuidad Autonoma de Buenos Aires, ST=Cuidad Autonoma de Buenos Aires, C=AR",
+    "sha256": "0e42f762152331b557532ce6bac7c45118521d46c6a0d5fcf476ddbbbbbb9f22",
+    "key_alg": "RSA",
+    "key_bits": "2048"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.mercadopago.wallet"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": false,
+   "v2": false,
+   "v3": true,
+   "v3.1": false,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.0 Signer",
+    "dn": "CN=Unknown, OU=Nubank, O=Unknown, L=Unknown, ST=Unknown, C=Unknown",
+    "sha256": "8265616bcce367464483e8d088b833ee4247b960b46fb743ae21f20ff24be953",
+    "key_alg": "RSA",
+    "key_bits": "2048"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.nu.production"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": false,
+   "v2": true,
+   "v3": true,
+   "v3.1": false,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.0 Signer",
+    "dn": "O=Paypal",
+    "sha256": "c7c62ea0f6e2f6eba87f95406987505530ef2f516e7cde5991d7140331448072",
+    "key_alg": "RSA",
+    "key_bits": "1024"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.paypal.android.p2pmobile"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": false,
+   "v2": false,
+   "v3": true,
+   "v3.1": false,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.0 Signer",
+    "dn": "O=Revolut Ltd, C=GB",
+    "sha256": "9c9be07135e972780282c2e5d27da06ecb8ee3adfc75303917ddf66d6faaefa4",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.revolut.revolut"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": false,
+   "v2": true,
+   "v3": true,
+   "v3.1": true,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.1 Signer: (minSdkVersion=33, maxSdkVersion=2147483647)",
+    "dn": "C=55, ST=Sao Paulo, L=Sao Paulo, O=Santander, OU=F1rst, CN=Santander Brasil",
+    "sha256": "6580a349fa30e0107ce758f7e8140d99cfc9336fa23ad934d4e5a38393afef91",
+    "key_alg": "RSA",
+    "key_bits": "2048"
+   },
+   {
+    "signer": "V3.0 Signer: (minSdkVersion=24, maxSdkVersion=32)",
+    "dn": "CN=Spring Wireless, OU=Spring Wireless, O=Spring Wireless, L=Sao Paulo, ST=SP, C=BR",
+    "sha256": "7df7c8366fbec77f31f2b895d394b51c3fed8b1a40a0ad18e4f910e41b8c1e0f",
+    "key_alg": "DSA",
+    "key_bits": "1024"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.santander.app"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "v3.1": true,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.1 Signer: (minSdkVersion=33, maxSdkVersion=2147483647)",
+    "dn": "CN=\"Signal Messenger, LLC\", SERIALNUMBER=6703101, OID.2.5.4.15=Private Organization, O=\"Signal Messenger, LLC\", OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US, L=Mountain View, ST=California, C=US",
+    "sha256": "4be4f6cd5be844083e900279dc822af65a547fecc26aba7ff1f5203a45518cd8",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   },
+   {
+    "signer": "V3.0 Signer: (minSdkVersion=24, maxSdkVersion=32)",
+    "dn": "CN=Whisper Systems, OU=Research and Development, O=Whisper Systems, L=Pittsburgh, ST=PA, C=US",
+    "sha256": "29f34e5f27f211b424bc5bf9d67162c0eafba2da35af35c16416fc446276ba26",
+    "key_alg": "RSA",
+    "key_bits": "1024"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "org.thoughtcrime.securesms"
+ }
+]

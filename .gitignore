@@ -1,6 +1,10 @@
 __pycache__/
 *.pyc
 .venv/
+*.apk
+*.xapk
+*.dex
+jadx-out/
 *.pdf
 captures/
 *.pcap

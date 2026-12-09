@@ -1,0 +1,256 @@
+[
+ {
+  "verified": true,
+  "schemes": {
+   "v1": false,
+   "v2": true,
+   "v3": true,
+   "v3.1": false,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.0 Signer",
+    "dn": "CN=Jason Citron, O=Hammer and Chisel, L=Burlingame, ST=CA, C=US",
+    "sha256": "3c39d23cf9367849a5c699395647fe0e5bfea5a1f1f40d8c717ddc70f8bfa113",
+    "key_alg": "RSA",
+    "key_bits": "1024"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.discord"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": false,
+   "v2": false,
+   "v3": true,
+   "v3.1": true,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.1 Signer: (minSdkVersion=33, maxSdkVersion=2147483647)",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   },
+   {
+    "signer": "V3.0 Signer: (minSdkVersion=24, maxSdkVersion=32)",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83",
+    "key_alg": "RSA",
+    "key_bits": "2048"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.google.android.gm"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": false,
+   "v2": false,
+   "v3": true,
+   "v3.1": true,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.1 Signer: (minSdkVersion=33, maxSdkVersion=2147483647)",
+    "dn": "C=US, ST=California, L=Menlo Park, O=Meta Platforms Inc., OU=Meta Mobile, CN=Meta Platforms Inc.",
+    "sha256": "3a10c50c18ba937506c2875e9047be74f8fd8b86fae2ff9feaa50a81fcb4c014",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   },
+   {
+    "signer": "V3.0 Signer: (minSdkVersion=24, maxSdkVersion=32)",
+    "dn": "CN=Kevin Systrom, O=Instagram Inc, L=San Francisco, ST=California, C=US",
+    "sha256": "5f3e50f435583c9ae626302a71f7340044087a7e2c60adacfc254205a993e305",
+    "key_alg": "RSA",
+    "key_bits": "1024"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.instagram.android"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": false,
+   "v2": false,
+   "v3": true,
+   "v3.1": true,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.1 Signer: (minSdkVersion=33, maxSdkVersion=2147483647)",
+    "dn": "CN=Client Security Integrations, OU=Netflix, O=Netflix, L=Los Gatos, ST=CA, C=US",
+    "sha256": "86e17577ebe94bd64ff61590651863fb5a2d125f405fcbbf76ba0fe483a31d91",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   },
+   {
+    "signer": "V3.0 Signer: (minSdkVersion=24, maxSdkVersion=32)",
+    "dn": "CN=PPD Builder, OU=PPD, O=\"Netflix, Inc.\", L=Los Gatos, ST=California, C=US",
+    "sha256": "363863596ea99241eb71b1a985553aa604de3ea3c5f0c546742390e682164e6b",
+    "key_alg": "RSA",
+    "key_bits": "1024"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.netflix.mediaclient"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": false,
+   "v2": false,
+   "v3": true,
+   "v3.1": false,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.0 Signer",
+    "dn": "CN=Leland Rechis, OU=Mobile, O=\"Twitter, Inc.\", L=San Francisco, ST=CA, C=US",
+    "sha256": "0fd9a0cfb07b65950997b4eaebdc53931392391aa406538a3b04073bc2ce2fe9",
+    "key_alg": "RSA",
+    "key_bits": "1024"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.twitter.android"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "v3.1": true,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.1 Signer: (minSdkVersion=33, maxSdkVersion=2147483647)",
+    "dn": "CN=WhatsApp LLC, O=WhatsApp LLC, L=Menlo Park, ST=California, C=US",
+    "sha256": "fb920d381bee1b2093f27dc8f13d994da629dc91887d0529b35c9a2dc4f4a6c2",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   },
+   {
+    "signer": "V3.0 Signer: (minSdkVersion=24, maxSdkVersion=32)",
+    "dn": "CN=Brian Acton, OU=Engineering, O=WhatsApp Inc., L=Santa Clara, ST=California, C=US",
+    "sha256": "3987d043d10aefaf5a8710b3671418fe57e0e19b653c9df82558feb5ffce5d44",
+    "key_alg": "DSA",
+    "key_bits": "1024"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.whatsapp"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "v3.1": false,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.0 Signer",
+    "dn": "CN=musical.ly, OU=android, O=musical.ly Inc., L=Shanghai, ST=Shanghai, C=86",
+    "sha256": "9041803e91bcb814b4b4399fb5c85a91640b755e5e8ba76813814bf4cf2ab5ba",
+    "key_alg": "RSA",
+    "key_bits": "2048"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "com.zhiliaoapp.musically"
+ },
+ {
+  "verified": true,
+  "schemes": {
+   "v1": false,
+   "v2": false,
+   "v3": true,
+   "v3.1": false,
+   "v3.2": false,
+   "v4": false
+  },
+  "signers": [
+   {
+    "signer": "V3.0 Signer",
+    "dn": "CN=Nikolay Kudashov, OU=VK, O=VK, L=Saint-Petersburg",
+    "sha256": "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1",
+    "key_alg": "RSA",
+    "key_bits": "1024"
+   },
+   {
+    "signer": "Source Stamp Signer",
+    "dn": "CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US",
+    "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+    "key_alg": "RSA",
+    "key_bits": "4096"
+   }
+  ],
+  "mentions_lineage": false,
+  "raw_tail": "",
+  "package": "org.telegram.messenger"
+ }
+]

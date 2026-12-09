@@ -34,6 +34,8 @@ Snapshot: 2026-12-09. Web front door (TLS) numbers are in [findings/2026-12-09-t
 - Session setup: `master_secret = ECDH(I_init,S_rec) ‖ ECDH(E_init,I_rec) ‖ ECDH(E_init,S_rec) ‖ ECDH(E_init,O_rec)` (p.14). The paper describes no KEM.
 - Messages: *"AES256 in CBC mode for encryption and HMAC-SHA256 for authentication"* (p.15). Media uses the same pattern (p.17). Calls use SRTP, with keys delivered over the Signal session (p.21).
 - Transport to server: *"Noise Pipes with Curve25519, AES-GCM, and SHA256"* (p.35).
+- **Inside the app (2026-12-09, v2.26.49.6):** the client contains config-gated code for KEM-based Noise handshakes (`XXKEM_EPH_ONLY`, `IKKEM_FS`, `XXKEM_EPH_IKKEM2`) with `MLKEM768`, `X25519MLKEM512_FB` and `MLKEM512X25519`. Most likely this is the client↔server transport. Whether it is switched on for any user is **open**. See [findings/2026-12-09-android-apks.md §3](../findings/2026-12-09-android-apks.md).
+- App signing: RSA-4096 on Android 13+, but still the original **DSA-1024** key (2010) on Android ≤ 12.
 - Roadmap, **open**: EFF, 2026-12-03: *"Meta confirmed they're in the process of rolling out post-quantum protections for WhatsApp."* No design or date has been published.
 - Common error: *"WhatsApp uses PQXDH like Signal"* is **false** as of v10. WhatsApp uses the Signal Protocol, but the classical X3DH version.
 

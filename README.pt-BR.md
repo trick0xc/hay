@@ -1,4 +1,6 @@
-# crypto-in-the-wild
+# harvest-now
+
+**Seu tráfego está sendo gravado hoje. Em quais dos apps que você usa ele poderia ser aberto amanhã?**
 
 **Que criptografia os apps que bilhões de pessoas usam rodam de verdade?** Mensageria, bancos, pagamentos, login, redes sociais e streaming, mapeados primitiva por primitiva (RSA, ECDSA P-256, Ed25519, X25519, AES, ML-KEM, ML-DSA) a partir de **fontes primárias e medições reproduzíveis**.
 
@@ -19,6 +21,10 @@ No fim de 2026 viralizou o boato de que "uma AI lab quebrou o RSA-2048". Nunca f
 | 3 | **Certificados 100% clássicos**: 36 RSA-2048, 16 ECDSA P-256, 1 Ed25519. Nenhum é certificado PQ. | idem |
 | 4 | **Todos os provedores de login verificados assinam ID tokens com RSA** (RS256; RSA-2048 em Google, Microsoft, Apple e Facebook; 4096 em LinkedIn e Salesforce). | [findings/2026-12-09-oidc-token-signing.md](findings/2026-12-09-oidc-token-signing.md) |
 | 5 | Signal (PQXDH + SPQR) e iMessage (PQ3) são PQ ponta a ponta. **O WhatsApp não é**: o whitepaper de 2026-10-30 descreve um handshake só com Curve25519. O MTProto do Telegram usa RSA/DH de 2048 bits. | [apps/messaging.md](apps/messaging.md) |
+
+| 6 | **Itaú, PayPal, Telegram, X e Discord** ainda assinam o app Android só com chave **RSA-1024**. WhatsApp e Santander mantêm **DSA-1024** no Android ≤ 12. WhatsApp, Instagram, Netflix e Signal migraram para RSA-4096 no Android 13+. | [findings/2026-12-09-android-apks.md](findings/2026-12-09-android-apks.md) |
+| 7 | Os nomes "ML-KEM/ML-DSA" nos apps de banco vêm do BouncyCastle embutido. Não achamos PQ na camada de aplicação de nenhum banco. | idem |
+| 8 | **O app do WhatsApp contém handshake Noise pós-quântico (ML-KEM-768 / ML-KEM-512+X25519) atrás de uma flag remota.** Se está ativo ou não é open. | idem, §3 |
 
 O que isso quer dizer: na web, a parte do tráfego que importa para *harvest now, decrypt later* (a troca de chaves) já é majoritariamente híbrida PQ. A *autenticação* (certificados, assinatura de tokens, chaves de identidade E2E) continua em RSA e curvas elípticas, e um computador quântico grande quebraria as duas.
 
@@ -42,7 +48,9 @@ python tools/tls_audit.py data/hosts.csv data/tls-$(date +%F).csv
 python tools/jwks_audit.py data/jwks-$(date +%F).csv
 ```
 
-As ferramentas fazem só o que o navegador faz ao abrir uma página (um handshake TLS) e baixam documentos OIDC públicos. Não usam credenciais, não fazem varredura e não enviam dados de aplicação.
+Para Android: `tools/apk_signers.py`, `tools/apk_audit.py` e `tools/string_xref.py`. Precisam de androguard, Java e apksigner; são estáticos, só leitura, nunca instalam nem executam o app.
+
+As ferramentas de rede fazem só o que o navegador faz ao abrir uma página (um handshake TLS) e baixam documentos OIDC públicos. Não usam credenciais, não fazem varredura e não enviam dados de aplicação.
 
 ## Regras de evidência
 
