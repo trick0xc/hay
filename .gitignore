@@ -9,3 +9,6 @@ jadx-out/
 captures/
 *.pcap
 *.pcapng
+
+# local project memory (may cite held findings)
+.madoka/
