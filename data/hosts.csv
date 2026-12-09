@@ -1,0 +1,54 @@
+family,app,host
+messaging,WhatsApp,web.whatsapp.com
+messaging,WhatsApp,www.whatsapp.com
+messaging,Signal,signal.org
+messaging,Signal,chat.signal.org
+messaging,Telegram,telegram.org
+messaging,Telegram,web.telegram.org
+messaging,Discord,discord.com
+messaging,Slack,slack.com
+messaging,Zoom,zoom.us
+messaging,Messenger,www.messenger.com
+banking,Nubank,nubank.com.br
+banking,Itau,www.itau.com.br
+banking,Banco do Brasil,www.bb.com.br
+banking,Bradesco,banco.bradesco
+banking,Santander BR,www.santander.com.br
+banking,Caixa,www.caixa.gov.br
+banking,Banco Central BR,www.bcb.gov.br
+banking,Mercado Pago,www.mercadopago.com.br
+banking,PicPay,picpay.com
+banking,Chase,www.chase.com
+banking,Bank of America,www.bankofamerica.com
+banking,Wells Fargo,www.wellsfargo.com
+banking,HSBC,www.hsbc.com
+banking,Revolut,www.revolut.com
+banking,Wise,wise.com
+payments,PayPal,www.paypal.com
+payments,PayPal,api-m.paypal.com
+payments,Stripe,api.stripe.com
+payments,Visa,www.visa.com
+payments,Mastercard,www.mastercard.com
+payments,Cash App,cash.app
+login,Google,accounts.google.com
+login,Google,www.google.com
+login,Apple,appleid.apple.com
+login,Apple,www.icloud.com
+login,Microsoft,login.microsoftonline.com
+login,Microsoft,login.live.com
+login,Amazon,www.amazon.com
+login,GitHub,github.com
+login,Okta,www.okta.com
+social,Instagram,www.instagram.com
+social,Facebook,www.facebook.com
+social,TikTok,www.tiktok.com
+social,X,x.com
+social,X,api.x.com
+social,LinkedIn,www.linkedin.com
+social,Reddit,www.reddit.com
+social,Snapchat,www.snapchat.com
+streaming,YouTube,www.youtube.com
+streaming,Netflix,www.netflix.com
+streaming,Spotify,open.spotify.com
+streaming,Twitch,www.twitch.tv
+streaming,Disney+,www.disneyplus.com
