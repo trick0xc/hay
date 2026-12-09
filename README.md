@@ -1,4 +1,4 @@
-# harvest-now
+# hay
 
 **Your traffic is being recorded today. Which of the apps you use could it be opened from tomorrow?**
 
@@ -45,6 +45,7 @@ sources/     index of primary sources with access dates and hashes
 Needs Python 3.10+ and OpenSSL ≥ 3.5 (Git for Windows ships one).
 
 ```bash
+git clone https://github.com/trick0xc/hay && cd hay
 python tools/tls_audit.py data/hosts.csv data/tls-$(date +%F).csv
 python tools/jwks_audit.py data/jwks-$(date +%F).csv
 # Android: needs androguard, Java and apksigner (Android build-tools)

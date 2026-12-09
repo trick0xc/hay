@@ -1,4 +1,4 @@
-# harvest-now
+# hay
 
 **Seu tráfego está sendo gravado hoje. Em quais dos apps que você usa ele poderia ser aberto amanhã?**
 
@@ -45,6 +45,7 @@ sources/     índice das fontes primárias, com data de acesso e hash
 Precisa de Python 3.10+ e OpenSSL ≥ 3.5 (o Git for Windows já traz um).
 
 ```bash
+git clone https://github.com/trick0xc/hay && cd hay
 python tools/tls_audit.py data/hosts.csv data/tls-$(date +%F).csv
 python tools/jwks_audit.py data/jwks-$(date +%F).csv
 ```
