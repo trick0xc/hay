@@ -14,11 +14,12 @@ Project **hay**, <https://github.com/trick0xc/hay>. Each item closes with a date
 - [ ] Capture our own client's ClientHello per bank app (which hosts it calls, which groups it offers)
 - [ ] Missing APKs: Banco do Brasil, Bradesco, PicPay, Inter, C6 (not on the mirror): pull from a device with Play installs
 - [ ] WhatsApp KEM-Noise: identify the transport and whether the flag is on (network capture of our own client)
-- [ ] Android Conscrypt: PQ group support per Android release
+- [~] Android Conscrypt: PQ group support per Android release — Android 13 (build 374235000) offers `X25519MLKEM768` by default (BoringSSL default list, Conscrypt doesn't override); full matrix (API 24–34) still open (`findings/2026-12-09-key-lifecycle.md` §5)
 - [ ] iOS: IPA-side equivalents (where feasible)
 
 ## Tools
-- [ ] `tls_audit.py`: multiple runs per host to catch backend variance; capture `key_share` sizes (Wireshark)
+- [x] `tls_audit.py`: multiple runs per host (bank-api finding); `key_share` sizes captured (`key_lifecycle.py` §3: 1216 B hybrid vs 38 B classical)
+- [ ] `key_lifecycle.py`: Frida pass on the device to keylog + decrypt a chosen app's own session
 - [ ] `apk_audit.py`: signing scheme and cert key of public APKs
 - [ ] SSH and DNSSEC algorithm snapshots
 - [ ] Scheduled monthly re-run → time series

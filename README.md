@@ -26,6 +26,7 @@ In late 2026 a rumour that "an AI lab broke RSA-2048" went viral. It was not sub
 | 7 | The "ML-KEM/ML-DSA" strings in banking apps come from bundled BouncyCastle. We found no app-layer PQ in any bank app. | same |
 | 8 | **WhatsApp's app contains a post-quantum Noise handshake (ML-KEM-768 / ML-KEM-512+X25519) behind a remote flag.** Whether it is live is open. | same, §3 |
 | 9 | API hosts named inside 6 financial apps: **130 of 148** reachable pick `X25519MLKEM768`. **Itaú's 13 legacy mobile API hosts speak only TLS 1.2 with ECDHE P-256** (classical, harvest-now target). Which hosts the app actually calls is open. | [findings/2026-12-09-bank-api-tls.md](findings/2026-12-09-bank-api-tls.md) |
+| 10 | Key lifecycle on one phone + 15 APKs: most apps let the **Android Keystore (TEE/StrongBox)** make keys the app never sees (Itaú requests neither StrongBox nor attestation); **Signal** generates its own X25519 **and ML-KEM** keys in libsignal. A real capture shows the hybrid `key_share` is **1216 B** vs **38 B** classical, and why a recorded handshake does not yield the session key. On this **Android 13**, Conscrypt offers the hybrid by default. | [findings/2026-12-09-key-lifecycle.md](findings/2026-12-09-key-lifecycle.md) |
 
 What these numbers mean: the part of today's traffic that matters for *harvest now, decrypt later* (the key exchange) is largely PQ-hybrid on the web. The *authentication* layer (certificates, token signatures, E2E identity keys) is still RSA and elliptic curves, and a large quantum computer would break both.
 

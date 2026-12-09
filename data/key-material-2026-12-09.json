@@ -1,0 +1,489 @@
+[
+ {
+  "package": "com.discord",
+  "files_scanned": 11538,
+  "hits": []
+ },
+ {
+  "package": "com.google.android.gm",
+  "files_scanned": 10439,
+  "hits": [
+   {
+    "apk": "base.apk",
+    "path": "com/google/api/client/googleapis/google.p12",
+    "kind": "keystore/key file: PKCS#12 (DER, version 3)",
+    "bytes": 76476,
+    "sha256": "c98fba5f11f2f078ddf798fac0dcffa7e4a0ba1a9848e3e23f14210a506e827c",
+    "has_pem_private": false
+   }
+  ]
+ },
+ {
+  "package": "com.instagram.android",
+  "files_scanned": 13542,
+  "hits": []
+ },
+ {
+  "package": "com.netflix.mediaclient",
+  "files_scanned": 7335,
+  "hits": []
+ },
+ {
+  "package": "com.twitter.android",
+  "files_scanned": 6103,
+  "hits": [
+   {
+    "apk": "base.apk",
+    "path": "assets/ds-amex.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1732,
+    "sha256": "b25ca74e3c9ed1c2899b1a3c261f6b2d886427223511aa13bb1174b961231ffa",
+    "has_pem_private": false
+   },
+   {
+    "apk": "base.apk",
+    "path": "assets/ds-cartesbancaires.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1695,
+    "sha256": "8d760877861fbe06a4377b40b707bca62e44a87ddc93b174fedc97d1671c3f7f",
+    "has_pem_private": false
+   }
+  ]
+ },
+ {
+  "package": "com.whatsapp",
+  "files_scanned": 17400,
+  "hits": [
+   {
+    "apk": "base.apk",
+    "path": "classes10.dex",
+    "kind": "PEM header only (no body: parser/format string)",
+    "offset": 1667078
+   }
+  ]
+ },
+ {
+  "package": "com.zhiliaoapp.musically",
+  "files_scanned": 25821,
+  "hits": [
+   {
+    "apk": "base.apk",
+    "path": "assets/minis_public_key.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 451,
+    "sha256": "00bac6b85d4905574c2abcd59fb2a95f132ade8122fce29a5e9392f9ab66ac74",
+    "has_pem_private": false
+   },
+   {
+    "apk": "base.apk",
+    "path": "assets/s-google/google.p12",
+    "kind": "keystore/key file: PKCS#12 (DER, version 3)",
+    "bytes": 76476,
+    "sha256": "c98fba5f11f2f078ddf798fac0dcffa7e4a0ba1a9848e3e23f14210a506e827c",
+    "has_pem_private": false
+   },
+   {
+    "apk": "base.apk",
+    "path": "com/google/api/client/googleapis/google.p12",
+    "kind": "keystore/key file: PKCS#12 (DER, version 3)",
+    "bytes": 76476,
+    "sha256": "c98fba5f11f2f078ddf798fac0dcffa7e4a0ba1a9848e3e23f14210a506e827c",
+    "has_pem_private": false
+   },
+   {
+    "apk": "split_df_a_dex.apk",
+    "path": "classes21.dex",
+    "kind": "PEM header only (no body: parser/format string)",
+    "offset": 1757746
+   },
+   {
+    "apk": "split_df_ccdc_impl_ocr.apk",
+    "path": "assets/mb_ccdc_ocr_license.key",
+    "kind": "keystore/key file: by extension",
+    "bytes": 233,
+    "sha256": "fbda4e51452f524e0bc12dc1c38abe770fb92a2b5424dbc2cf3c195ed07dbfdb",
+    "has_pem_private": false
+   }
+  ]
+ },
+ {
+  "package": "org.telegram.messenger",
+  "files_scanned": 3277,
+  "hits": []
+ },
+ {
+  "package": "com.itau",
+  "files_scanned": 9916,
+  "hits": [
+   {
+    "apk": "com.itau.apk",
+    "path": "assets/release_pw2_public.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 451,
+    "sha256": "f13c4befe8f16ec6f160e068ed99d7ec02a7af6d7acbea47ff7fdbd61077a22a",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.itau.apk",
+    "path": "<redacted: unencrypted RSA-2048 private key, held pending disclosure>",
+    "kind": "private key [REDACTED in public data]",
+    "key": "redacted"
+   },
+   {
+    "apk": "com.itau.apk",
+    "path": "assets/transporte_pw2_public.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 451,
+    "sha256": "f13c4befe8f16ec6f160e068ed99d7ec02a7af6d7acbea47ff7fdbd61077a22a",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.itau.apk",
+    "path": "assets/transporte_pw2_public_hom.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 450,
+    "sha256": "688020acfb0b0543adf8e4dc5425c947afa7e5bff9162cf2ba9255bc8d1079db",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.itau.apk",
+    "path": "classes8.dex",
+    "kind": "PEM header only (no body: parser/format string)",
+    "offset": 1065571
+   },
+   {
+    "apk": "com.itau.apk",
+    "path": "res/raw/gtsr1.der",
+    "kind": "keystore/key file: by extension",
+    "bytes": 1371,
+    "sha256": "d947432abde7b7fa90fc2e6b59101b1280e0e1c7e4e40fa3c6887fff57a7f4cf",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.itau.apk",
+    "path": "res/raw/gtsr1_old.der",
+    "kind": "keystore/key file: by extension",
+    "bytes": 1374,
+    "sha256": "2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472",
+    "has_pem_private": false
+   }
+  ]
+ },
+ {
+  "package": "com.mercadopago.wallet",
+  "files_scanned": 9266,
+  "hits": []
+ },
+ {
+  "package": "com.nu.production",
+  "files_scanned": 4982,
+  "hits": [
+   {
+    "apk": "com.nu.production.apk",
+    "path": "classes8.dex",
+    "kind": "PEM header only (no body: parser/format string)",
+    "offset": 12476439
+   },
+   {
+    "apk": "config.armeabi_v7a.apk",
+    "path": "lib/armeabi-v7a/libapp.so",
+    "kind": "PEM header only (no body: parser/format string)",
+    "offset": 10060548
+   }
+  ]
+ },
+ {
+  "package": "com.paypal.android.p2pmobile",
+  "files_scanned": 5769,
+  "hits": [
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-amex-intermediate.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1452,
+    "sha256": "81096233189d69c073a59776b66918b74270dad97eb826977bbb333f06742356",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-amex-root.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1325,
+    "sha256": "bcd72336678c5ba599cbc9bec3f8ff1f8b977f2ce3519df205e21075d9133ba1",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-amex-rsa.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 4542,
+    "sha256": "453109ac4259baf179499de4b50c65acc6791bcbceebc37183632825f8db14c9",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-amex-safekey-intermediate.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1509,
+    "sha256": "c58456ce4329d096afefaca23a6337c943c63baf521a8e2dcbae9abacf701e54",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-amex-safekey-root.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1297,
+    "sha256": "5e9feceaf124aec9feff23fc1dba2a36a2607d2b10bdc0dec7c9b6a9a7ec5b8c",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-cb-root.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 2086,
+    "sha256": "dad2b82d6527aa3516492c35adfebd252e93be5997be09410e4a3af059b00db6",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-cb-rsa.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1574,
+    "sha256": "70378f310d527bb652cf34d83f3d51d705411fd60a617a29fc88c740f5a45c8b",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-discover-intermediate.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1647,
+    "sha256": "6611e578f4f1b0c12deeae487e95e67df974655339c5264d85b32b9213fd8303",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-discover-new-intermediate.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 2342,
+    "sha256": "013b47a9c06ac81115acca58b356a0bdeeabc95435f7e2ddcca1a8db16555a1a",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-discover-new-root.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 2345,
+    "sha256": "ff9ee406cf27f4ad1a96572d5c598a4c289596d76a3bc6cc1004dc2bdad88235",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-discover-root.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1651,
+    "sha256": "50e29e382b87af071201500594c4b82608295bb2b6cf11f3b3388b806bcb489c",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-discover-rsa.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1431,
+    "sha256": "72b36b93ecf89a169c6058c82121fd32b46798be1bac080827512823f59ce27a",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-jcb-root.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1220,
+    "sha256": "bb14fad190e5098440f701d70949a3dfaeb15cbde6e5497dc56c30fb00954b44",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-jcb-rsa.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1260,
+    "sha256": "9ee215f569ea6eb63bdbe5995b7b6c2f00d0be46b915133b51836cc44ffaef18",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-mastercard-intermediate.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 2244,
+    "sha256": "07a5c099026fc00e2d7c58b68ad5f3878967b944b4bd060f2f5e962a1a9eede9",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-mastercard-root.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 2065,
+    "sha256": "48b849cbbf206d0107d09bfd2110d8eea096704e49338723a9b363fc012d8a30",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-mastercard-rsa.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 2118,
+    "sha256": "ebf698180837ac929a71ad2c225c6f8ddb2b4fa56dc9a53bfa7966cca530300e",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-paypal-root.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1211,
+    "sha256": "a32b6d6750c20a4a1cdf3287afb50d53ca96bcb4b9c541938645eb3112646084",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-visa-root.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 2447,
+    "sha256": "ae904afd7a52c14391ac692ddbf9757bb629f92ebfb78bdb569977eb03a8751b",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/ds-visa-rsa.pem",
+    "kind": "keystore/key file: by extension",
+    "bytes": 7550,
+    "sha256": "870aa7baf0ecabe21861c05266728b1a4e1267b2af4b09cfbb26a491c1f60e7a",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/microblink/public.der",
+    "kind": "keystore/key file: by extension",
+    "bytes": 294,
+    "sha256": "5397c32f9d62a45670b46bd9e7a4e50ea947bb95f170c665ed2a74dcfcfd2bb0",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/test-ca-ec-cert.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 786,
+    "sha256": "1e4e1bd8ee36afe1428b6e3abfa35cf20d54155679322e3decd144c356eb8f4d",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "assets/test-ca-rsa-cert.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1013,
+    "sha256": "61ebb873acafb2204022056bf8ba03f53b1457c4a44f4458298e764526d07eff",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.paypal.android.p2pmobile.apk",
+    "path": "classes26.dex",
+    "kind": "JWK with private part"
+   }
+  ]
+ },
+ {
+  "package": "com.revolut.revolut",
+  "files_scanned": 9574,
+  "hits": [
+   {
+    "apk": "com.revolut.revolut.apk",
+    "path": "classes8.dex",
+    "kind": "PEM header only (no body: parser/format string)",
+    "offset": 6427650
+   }
+  ]
+ },
+ {
+  "package": "com.santander.app",
+  "files_scanned": 14859,
+  "hits": [
+   {
+    "apk": "com.santander.app.apk",
+    "path": "classes18.dex",
+    "kind": "PEM header only (no body: parser/format string)",
+    "offset": 2371107
+   },
+   {
+    "apk": "com.santander.app.apk",
+    "path": "classes2.dex",
+    "kind": "JWK with private part"
+   },
+   {
+    "apk": "com.santander.app.apk",
+    "path": "res/raw/ca_cip.der",
+    "kind": "keystore/key file: by extension",
+    "bytes": 967,
+    "sha256": "6aa7e65f6f5e8279ef9197314695505c24718316a235d3d2f98781d6309cdc25",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.santander.app.apk",
+    "path": "res/raw/ca_feature_delivery_manager_prod_norte.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 2182,
+    "sha256": "b5ff28808565d497869990daccbd637635212ee1af3009be11a78fb2fd8345c0",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.santander.app.apk",
+    "path": "res/raw/ca_feature_delivery_manager_prod_sul.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 2182,
+    "sha256": "b5ff28808565d497869990daccbd637635212ee1af3009be11a78fb2fd8345c0",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.santander.app.apk",
+    "path": "res/raw/ca_usertrust_rsa.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 2094,
+    "sha256": "8a3dbcb92ab1c6277647fe2ab8536b5c982abbfdb1f1df5728e01b906aba953a",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.santander.app.apk",
+    "path": "res/raw/cert2.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 4528,
+    "sha256": "ae2b8e1d6f585f4e6dbed0009de2694a32b8f460df158aa3b81a06c8f5ace05b",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.santander.app.apk",
+    "path": "res/raw/isrgrootx1.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1939,
+    "sha256": "22b557a27055b33606b6559f37703928d3e4ad79f110b407d04986e1843543d1",
+    "has_pem_private": false
+   },
+   {
+    "apk": "com.santander.app.apk",
+    "path": "res/raw/tealium_cert.pem",
+    "kind": "keystore/key file: PEM file",
+    "bytes": 1168,
+    "sha256": "866f82043f426f8d148e8411ec97f7fccce1c3faf4b697739bf5c1145a9c75d8",
+    "has_pem_private": false
+   }
+  ]
+ },
+ {
+  "package": "org.thoughtcrime.securesms",
+  "files_scanned": 3679,
+  "hits": [
+   {
+    "apk": "org.thoughtcrime.securesms.apk",
+    "path": "res/raw/signal_mobilecoin_authority.der",
+    "kind": "keystore/key file: by extension",
+    "bytes": 1391,
+    "sha256": "96bcec06264976f37460779acf28c5a7cfe8a3c0aae11a8ffcee05c0bddf08c6",
+    "has_pem_private": false
+   }
+  ]
+ }
+]

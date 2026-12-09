@@ -1,0 +1,3466 @@
+[
+ {
+  "package": "com.discord",
+  "calls": {
+   "bytes.public_from_bytes": {
+    "com.facebook": 1,
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "bytes.secretkeyspec": {
+    "app:com.discord": 2,
+    "obfuscated (app or shrunk SDK)": 2,
+    "com.appsflyer": 1
+   },
+   "jca.keypair_gen": {
+    "obfuscated (app or shrunk SDK)": 1,
+    "app:com.discord": 1
+   },
+   "jca.secret_gen": {
+    "app:com.discord": 1,
+    "io.sentry": 1
+   },
+   "keystore.get_key": {
+    "app:com.discord": 1,
+    "io.sentry": 1
+   },
+   "keystore.load": {
+    "com.appsflyer": 2,
+    "app:com.discord": 2,
+    "io.sentry": 2
+   },
+   "keystore.spec": {
+    "com.appsflyer": 1,
+    "app:com.discord": 1,
+    "io.sentry": 1
+   },
+   "rng.securerandom": {
+    "app:com.discord": 3,
+    "org.linusu": 1,
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "tls.sslcontext_init": {
+    "obfuscated (app or shrunk SDK)": 2,
+    "com.margelo": 1
+   }
+  },
+  "sample_callers": {
+   "bytes.public_from_bytes": [
+    "Lcom/facebook/imagepipeline/nativecode/b;",
+    "Lcz/b;"
+   ],
+   "bytes.secretkeyspec": [
+    "Lcom/appsflyer/internal/AFj1bSDK;",
+    "Lcom/discord/nativeapp/modules/ei;",
+    "Ld4/a;",
+    "Lqt/a;"
+   ],
+   "jca.keypair_gen": [
+    "Lb4/x;",
+    "Lcom/discord/authentication/RemoteAuthCryptoModule;"
+   ],
+   "jca.secret_gen": [
+    "Lcom/discord/nativeapp/modules/k0;",
+    "Lio/sentry/config/a;"
+   ],
+   "keystore.get_key": [
+    "Lcom/discord/nativeapp/modules/k0;",
+    "Lio/sentry/config/a;"
+   ],
+   "keystore.load": [
+    "Lcom/appsflyer/AFKeystoreWrapper;",
+    "Lcom/discord/nativeapp/modules/k0;",
+    "Lio/sentry/config/a;"
+   ],
+   "keystore.spec": [
+    "Lcom/appsflyer/AFKeystoreWrapper;",
+    "Lcom/discord/nativeapp/modules/k0;",
+    "Lio/sentry/config/a;"
+   ],
+   "rng.securerandom": [
+    "Lcom/discord/media/audio/route/AndroidAudioRouter;",
+    "Lcom/discord/nativeapp/modules/ei;",
+    "Lcom/discord/nativeapp/modules/pe;",
+    "Lorg/linusu/RNGetRandomValuesModule;",
+    "Lsv/g;"
+   ],
+   "tls.sslcontext_init": [
+    "Lcom/margelo/nitro/nitrofetch/a0;",
+    "Lt90/h;",
+    "Lt90/n;"
+   ]
+  }
+ },
+ {
+  "package": "com.google.android.gm",
+  "calls": {
+   "bytes.private_from_bytes": {
+    "obfuscated (app or shrunk SDK)": 4,
+    "com.google.android.gms": 1
+   },
+   "bytes.public_from_bytes": {
+    "obfuscated (app or shrunk SDK)": 9,
+    "com.google.android.gms": 1
+   },
+   "bytes.secretkeyspec": {
+    "obfuscated (app or shrunk SDK)": 33
+   },
+   "jca.key_agreement": {
+    "obfuscated (app or shrunk SDK)": 2
+   },
+   "jca.keypair_gen": {
+    "obfuscated (app or shrunk SDK)": 3
+   },
+   "jca.secret_gen": {
+    "obfuscated (app or shrunk SDK)": 4
+   },
+   "keystore.get_key": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.load": {
+    "obfuscated (app or shrunk SDK)": 4
+   },
+   "keystore.spec": {
+    "obfuscated (app or shrunk SDK)": 3
+   },
+   "rng.securerandom": {
+    "obfuscated (app or shrunk SDK)": 9
+   },
+   "tls.sslcontext_init": {
+    "obfuscated (app or shrunk SDK)": 11,
+    "com.android": 1
+   }
+  },
+  "sample_callers": {
+   "bytes.private_from_bytes": [
+    "Lckmx;",
+    "Lckwe;",
+    "Lckwn;",
+    "Lclcz;",
+    "Lcom/google/android/gms/fido/credentialstore/KeyData;"
+   ],
+   "bytes.public_from_bytes": [
+    "Lcavx;",
+    "Lckmx;",
+    "Lckwn;",
+    "Lckwt;",
+    "Lclda;",
+    "Lcldl;",
+    "Lclkn;",
+    "Lcom/google/android/gms/fido/credentialstore/KeyData;",
+    "Lkaw;"
+   ],
+   "bytes.secretkeyspec": [
+    "Laaed;",
+    "Laedr;",
+    "Lbbci;",
+    "Lblae;",
+    "Lcddg;",
+    "Lcktm;",
+    "Lckto;",
+    "Lcktq;",
+    "Lckuc;",
+    "Lckvw;",
+    "Lcuip;",
+    "Lykw;"
+   ],
+   "jca.key_agreement": [
+    "Lckmx;",
+    "Lckwn;"
+   ],
+   "jca.keypair_gen": [
+    "Lckmx;",
+    "Lckwp;"
+   ],
+   "jca.secret_gen": [
+    "Labhh;",
+    "Lcavx;",
+    "Lckwv;",
+    "Lkej;"
+   ],
+   "keystore.get_key": [
+    "Lckwx;"
+   ],
+   "keystore.load": [
+    "Lcaye;",
+    "Lcknj;"
+   ],
+   "keystore.spec": [
+    "Lcaye;",
+    "Lckwv;",
+    "Lkej;"
+   ],
+   "rng.securerandom": [
+    "Lable;",
+    "Laeai;",
+    "Lblae;",
+    "Lccaz;",
+    "Lchtb;",
+    "Lckyw;",
+    "Lcttu;",
+    "Lcwdv;"
+   ],
+   "tls.sslcontext_init": [
+    "Lacud;",
+    "Lazrt;",
+    "Lazrz;",
+    "Lckow;",
+    "Lcom/android/emailcommon/provider/HostAuth;",
+    "Lcueu;",
+    "Lcugb;",
+    "Lcwkq;",
+    "Lmnr;",
+    "Lnci;"
+   ]
+  }
+ },
+ {
+  "package": "com.instagram.android",
+  "calls": {
+   "biometric.cryptoobject": {
+    "obfuscated (app or shrunk SDK)": 4
+   },
+   "bytes.private_from_bytes": {
+    "obfuscated (app or shrunk SDK)": 4
+   },
+   "bytes.public_from_bytes": {
+    "obfuscated (app or shrunk SDK)": 14,
+    "com.facebook": 1
+   },
+   "bytes.secretkeyspec": {
+    "obfuscated (app or shrunk SDK)": 38,
+    "com.instagram": 2,
+    "com.facebook": 2
+   },
+   "jca.key_agreement": {
+    "obfuscated (app or shrunk SDK)": 2
+   },
+   "jca.secret_gen": {
+    "obfuscated (app or shrunk SDK)": 11
+   },
+   "keystore.attestation": {
+    "obfuscated (app or shrunk SDK)": 4
+   },
+   "keystore.get_key": {
+    "obfuscated (app or shrunk SDK)": 25,
+    "com.meta": 2
+   },
+   "keystore.keyinfo": {
+    "obfuscated (app or shrunk SDK)": 6
+   },
+   "keystore.load": {
+    "obfuscated (app or shrunk SDK)": 71,
+    "com.meta": 4,
+    "com.facebook": 2
+   },
+   "keystore.spec": {
+    "obfuscated (app or shrunk SDK)": 22
+   },
+   "keystore.strongbox": {
+    "obfuscated (app or shrunk SDK)": 6
+   },
+   "keystore.user_auth": {
+    "obfuscated (app or shrunk SDK)": 4
+   },
+   "tls.sslcontext_init": {
+    "obfuscated (app or shrunk SDK)": 9
+   }
+  },
+  "sample_callers": {
+   "biometric.cryptoobject": [
+    "LX/0xYl;",
+    "LX/0yMd;"
+   ],
+   "bytes.private_from_bytes": [
+    "LX/002R;",
+    "LX/01Sk;",
+    "LX/0Lbx;",
+    "LX/10IV;"
+   ],
+   "bytes.public_from_bytes": [
+    "LX/002R;",
+    "LX/01Sk;",
+    "LX/0Lbx;",
+    "LX/0gD3;",
+    "LX/0jJs;",
+    "LX/0jsa;",
+    "LX/0kf2;",
+    "LX/0li5;",
+    "LX/0yCc;",
+    "LX/10IV;",
+    "LX/1ADk;",
+    "Lcom/facebook/mobilenetwork/internal/certificateverifier/CertificateVerifier;"
+   ],
+   "bytes.secretkeyspec": [
+    "LX/023W;",
+    "LX/0C0C;",
+    "LX/0fv3;",
+    "LX/0iLB;",
+    "LX/0iLE;",
+    "LX/0iXM;",
+    "LX/0ig7;",
+    "LX/0kNy;",
+    "LX/0lg7;",
+    "LX/0lxL;",
+    "LX/0mJF;",
+    "Lcom/instagram/basel/handoff/HandoffPskKeyManager;"
+   ],
+   "jca.key_agreement": [
+    "LX/0Bj3;",
+    "LX/0yfN;"
+   ],
+   "jca.secret_gen": [
+    "LX/01W6;",
+    "LX/03aj;",
+    "LX/047b;",
+    "LX/04KR;",
+    "LX/0DcV;",
+    "LX/0OpJ;",
+    "LX/0R95;",
+    "LX/0RT5;",
+    "LX/0gyZ;",
+    "LX/0ig7;",
+    "LX/0yMd;"
+   ],
+   "keystore.attestation": [
+    "LX/03fn;",
+    "LX/0C95;",
+    "LX/0yDd;",
+    "LX/0yoj;"
+   ],
+   "keystore.get_key": [
+    "LX/00BX;",
+    "LX/03aE;",
+    "LX/03fm;",
+    "LX/06Wa;",
+    "LX/07Rk;",
+    "LX/0TXR;",
+    "LX/0h0i;",
+    "LX/0ipA;",
+    "LX/0kwI;",
+    "LX/0kwJ;",
+    "LX/0s2C;",
+    "LX/0wPx;"
+   ],
+   "keystore.keyinfo": [
+    "LX/03fn;",
+    "LX/0yfN;"
+   ],
+   "keystore.load": [
+    "LX/009S;",
+    "LX/03aE;",
+    "LX/03ac;",
+    "LX/03aj;",
+    "LX/03fn;",
+    "LX/03hA;",
+    "LX/07xF;",
+    "LX/0TWs;",
+    "LX/0TXR;",
+    "LX/0bJP;",
+    "LX/0h0i;",
+    "Lcom/facebook/mobilenetwork/internal/certificateverifier/CertificateVerifier;"
+   ],
+   "keystore.spec": [
+    "LX/003P;",
+    "LX/009S;",
+    "LX/03aj;",
+    "LX/03fn;",
+    "LX/06Wa;",
+    "LX/0R95;",
+    "LX/0SY8;",
+    "LX/0TWs;",
+    "LX/0X99;",
+    "LX/0wPx;",
+    "LX/0wqg;",
+    "LX/0y0z;"
+   ],
+   "keystore.strongbox": [
+    "LX/03fn;",
+    "LX/0OpJ;",
+    "LX/0dXI;",
+    "LX/0y0z;",
+    "LX/0yDd;",
+    "LX/10IW;"
+   ],
+   "keystore.user_auth": [
+    "LX/009S;",
+    "LX/06Wa;",
+    "LX/0TWs;"
+   ],
+   "tls.sslcontext_init": [
+    "LX/01bd;",
+    "LX/03hA;",
+    "LX/0IBm;",
+    "LX/0Xu2;",
+    "LX/0gsA;",
+    "LX/0jpW;",
+    "LX/0lGk;",
+    "LX/0lzC;"
+   ]
+  }
+ },
+ {
+  "package": "com.netflix.mediaclient",
+  "calls": {
+   "bytes.private_from_bytes": {
+    "obfuscated (app or shrunk SDK)": 10
+   },
+   "bytes.public_from_bytes": {
+    "obfuscated (app or shrunk SDK)": 17
+   },
+   "bytes.secretkeyspec": {
+    "obfuscated (app or shrunk SDK)": 10
+   },
+   "jca.secret_gen": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.attestation": {
+    "obfuscated (app or shrunk SDK)": 2,
+    "app:com.netflix.mediaclient": 1
+   },
+   "keystore.get_key": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.load": {
+    "obfuscated (app or shrunk SDK)": 4,
+    "org.chromium": 3
+   },
+   "keystore.spec": {
+    "obfuscated (app or shrunk SDK)": 3,
+    "app:com.netflix.mediaclient": 1
+   },
+   "rng.securerandom": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "tls.sslcontext_init": {
+    "obfuscated (app or shrunk SDK)": 1
+   }
+  },
+  "sample_callers": {
+   "bytes.private_from_bytes": [
+    "Lo/dAE;",
+    "Lo/dBM;",
+    "Lo/dBj;",
+    "Lo/dCG;",
+    "Lo/dCS;",
+    "Lo/dCe;",
+    "Lo/dDl;"
+   ],
+   "bytes.public_from_bytes": [
+    "Lo/dBZ;",
+    "Lo/dCE;",
+    "Lo/dCP;",
+    "Lo/dCn;",
+    "Lo/dCq;",
+    "Lo/dCw;",
+    "Lo/dDc;",
+    "Lo/dDk;",
+    "Lo/dDl;",
+    "Lo/dwN;",
+    "Lo/eAv;",
+    "Lo/pMS;"
+   ],
+   "bytes.secretkeyspec": [
+    "Lo/eeO;",
+    "Lo/klx;",
+    "Lo/kwA;",
+    "Lo/pEe;",
+    "Lo/pOR;",
+    "Lo/pPa;"
+   ],
+   "jca.secret_gen": [
+    "Lo/dNd;"
+   ],
+   "keystore.attestation": [
+    "Lcom/netflix/mediaclient/acquisition/screens/signupContainer/SignupNativeActivity$b;",
+    "Lo/iyu$n;",
+    "Lo/muJ;"
+   ],
+   "keystore.get_key": [
+    "Lo/dNd;"
+   ],
+   "keystore.load": [
+    "Lo/dNf;",
+    "Lo/qZF;",
+    "Lorg/chromium/net/X509Util;"
+   ],
+   "keystore.spec": [
+    "Lcom/netflix/mediaclient/acquisition/screens/signupContainer/SignupNativeActivity$b;",
+    "Lo/dNd;",
+    "Lo/iyu$n;",
+    "Lo/muJ;"
+   ],
+   "rng.securerandom": [
+    "Lo/cWX;"
+   ],
+   "tls.sslcontext_init": [
+    "Lo/qNj;"
+   ]
+  }
+ },
+ {
+  "package": "com.twitter.android",
+  "calls": {
+   "biometric.cryptoobject": {
+    "androidx": 4
+   },
+   "bytes.pbkdf": {
+    "org.bouncycastle": 16,
+    "io.jsonwebtoken": 1
+   },
+   "bytes.private_from_bytes": {
+    "org.bouncycastle": 10,
+    "com.google.crypto.tink": 4,
+    "io.jsonwebtoken": 3,
+    "obfuscated (app or shrunk SDK)": 1,
+    "com.stripe": 1
+   },
+   "bytes.public_from_bytes": {
+    "org.bouncycastle": 28,
+    "com.google.crypto.tink": 6,
+    "io.jsonwebtoken": 5,
+    "obfuscated (app or shrunk SDK)": 3,
+    "com.google.firebase": 1,
+    "com.google.android.gms": 1,
+    "com.google.android.play": 1,
+    "com.stripe": 1,
+    "com.withpersona": 1,
+    "com.x": 1
+   },
+   "bytes.secretkeyspec": {
+    "org.bouncycastle": 74,
+    "com.nimbusds": 18,
+    "com.google.crypto.tink": 15,
+    "io.jsonwebtoken": 14,
+    "com.x": 4,
+    "obfuscated (app or shrunk SDK)": 3,
+    "com.google.android.gms": 2,
+    "com.withpersona": 2,
+    "ai.x": 1,
+    "androidx": 1,
+    "com.amplifyframework": 1
+   },
+   "jca.key_agreement": {
+    "org.bouncycastle": 5,
+    "com.nimbusds": 1,
+    "io.jsonwebtoken": 1
+   },
+   "jca.keypair_gen": {
+    "com.google.crypto.tink": 3,
+    "io.jsonwebtoken": 3,
+    "org.bouncycastle": 3,
+    "org.contentauth": 3,
+    "com.x": 2,
+    "com.stripe": 1
+   },
+   "jca.secret_gen": {
+    "org.bouncycastle": 3,
+    "obfuscated (app or shrunk SDK)": 2,
+    "com.x": 2,
+    "com.google.android.gms": 1,
+    "com.underdog_tech": 1,
+    "io.jsonwebtoken": 1
+   },
+   "keystore.attestation": {
+    "com.x": 2
+   },
+   "keystore.get_key": {
+    "org.contentauth": 7,
+    "com.x": 5,
+    "com.google.android.gms": 1,
+    "com.underdog_tech": 1
+   },
+   "keystore.keyinfo": {
+    "org.contentauth": 6
+   },
+   "keystore.load": {
+    "com.x": 28,
+    "org.contentauth": 26,
+    "com.google.android.gms": 4,
+    "org.bouncycastle": 3,
+    "com.underdog_tech": 2,
+    "xyz.juicebox": 2
+   },
+   "keystore.spec": {
+    "com.x": 4,
+    "org.contentauth": 3,
+    "com.underdog_tech": 1,
+    "androidx": 1
+   },
+   "keystore.strongbox": {
+    "org.contentauth": 3,
+    "com.x": 1
+   },
+   "keystore.unlocked_only": {
+    "com.x": 1
+   },
+   "keystore.user_auth": {
+    "com.x": 3,
+    "org.contentauth": 3
+   },
+   "rng.securerandom": {
+    "org.bouncycastle": 176,
+    "com.x": 5,
+    "io.jsonwebtoken": 5,
+    "com.google.android.gms": 4,
+    "com.nimbusds": 4,
+    "com.withpersona": 3,
+    "obfuscated (app or shrunk SDK)": 1,
+    "com.google.crypto.tink": 1,
+    "org.very": 1,
+    "kotlin": 1
+   },
+   "tls.sslcontext_init": {
+    "com.x": 3,
+    "com.google.android.libraries": 1,
+    "obfuscated (app or shrunk SDK)": 1,
+    "xyz.juicebox": 1,
+    "okhttp3": 1,
+    "org.bouncycastle": 1
+   }
+  },
+  "sample_callers": {
+   "biometric.cryptoobject": [
+    "Landroidx/biometric/a0;",
+    "Landroidx/biometric/z;"
+   ],
+   "bytes.pbkdf": [
+    "Lio/jsonwebtoken/impl/security/Pbes2HsAkwAlgorithm;",
+    "Lorg/bouncycastle/cms/jcajce/EnvelopedDataHelper;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bc/BcKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/pkcs12/PKCS12KeyStoreSpi;",
+    "Lorg/bouncycastle/jce/PKCS12Util;",
+    "Lorg/bouncycastle/openssl/jcajce/PEMUtilities;",
+    "Lorg/bouncycastle/pkcs/jcajce/JcePBMac1CalculatorBuilder;",
+    "Lorg/bouncycastle/pkcs/jcajce/JcePKCSPBEInputDecryptorProviderBuilder$1;",
+    "Lorg/bouncycastle/pkcs/jcajce/JcePKCSPBEOutputEncryptorBuilder;"
+   ],
+   "bytes.private_from_bytes": [
+    "Lcas/q2;",
+    "Lcom/google/crypto/tink/signature/internal/f;",
+    "Lcom/google/crypto/tink/signature/internal/o;",
+    "Lcom/google/crypto/tink/signature/y;",
+    "Lcom/stripe/android/stripe3ds2/transaction/p0;",
+    "Lio/jsonwebtoken/impl/security/EcPrivateJwkFactory$2;",
+    "Lio/jsonwebtoken/impl/security/JcaTemplate;",
+    "Lio/jsonwebtoken/impl/security/RsaPrivateJwkFactory$2;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/KeyFactorySpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseWrapCipher;"
+   ],
+   "bytes.public_from_bytes": [
+    "Lads_mobile_sdk/hp;",
+    "Lads_mobile_sdk/j2;",
+    "Lcas/q2;",
+    "Lcom/google/android/gms/internal/mlkit_vision_barcode/ce;",
+    "Lcom/google/android/play/core/ktx/d;",
+    "Lcom/google/crypto/tink/signature/internal/g;",
+    "Lcom/google/crypto/tink/signature/internal/m;",
+    "Lcom/google/crypto/tink/signature/internal/p;",
+    "Lcom/google/crypto/tink/signature/y;",
+    "Lcom/google/crypto/tink/subtle/w;",
+    "Lcom/google/firebase/installations/local/c;",
+    "Lcom/stripe/android/stripe3ds2/transaction/p0;"
+   ],
+   "bytes.secretkeyspec": [
+    "Lads_mobile_sdk/z93;",
+    "Lai/x/subsystem/grok/audio/j;",
+    "Landroidx/camera/camera2/internal/b2;",
+    "Lcom/amplifyframework/ui/liveness/session/http/AWSV4Signer;",
+    "Lcom/google/android/gms/wallet/x;",
+    "Lcom/google/crypto/tink/aead/internal/h;",
+    "Lcom/google/crypto/tink/aead/internal/k;",
+    "Lcom/google/crypto/tink/aead/internal/p;",
+    "Lcom/google/crypto/tink/aead/internal/x;",
+    "Lcom/google/crypto/tink/mac/internal/c;",
+    "Lcom/google/crypto/tink/prf/internal/a;",
+    "Lcom/google/crypto/tink/prf/internal/b;"
+   ],
+   "jca.key_agreement": [
+    "Lcom/nimbusds/jose/crypto/impl/e;",
+    "Lio/jsonwebtoken/impl/security/EcdhKeyAlgorithm$1;",
+    "Lorg/bouncycastle/cms/jcajce/JceKeyAgreeRecipient;",
+    "Lorg/bouncycastle/cms/jcajce/JceKeyAgreeRecipientInfoGenerator;",
+    "Lorg/bouncycastle/cms/jcajce/JceKeyTransRecipient;",
+    "Lorg/bouncycastle/operator/jcajce/JceAsymmetricKeyWrapper;"
+   ],
+   "jca.keypair_gen": [
+    "Lcom/google/crypto/tink/signature/f;",
+    "Lcom/stripe/android/stripe3ds2/security/g;",
+    "Lcom/x/attestation/e1;",
+    "Lcom/x/payments/managers/u0;",
+    "Lio/jsonwebtoken/impl/security/JcaTemplate$5;",
+    "Lio/jsonwebtoken/impl/security/JcaTemplate$6;",
+    "Lio/jsonwebtoken/impl/security/JcaTemplate$7;",
+    "Lorg/bouncycastle/cms/jcajce/JceKeyAgreeRecipientInfoGenerator;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/KeyPairGeneratorSpi;",
+    "Lorg/bouncycastle/operator/jcajce/JceAsymmetricKeyWrapper;",
+    "Lorg/contentauth/c2pa/CertificateManager;",
+    "Lorg/contentauth/c2pa/StrongBoxSigner;"
+   ],
+   "jca.secret_gen": [
+    "Lads_mobile_sdk/hp;",
+    "Lcom/google/android/gms/internal/mlkit_vision_face/k9;",
+    "Lcom/underdog_tech/pinwheel_android/obf/D;",
+    "Lcom/x/android/biometric/impl/c;",
+    "Lcom/x/android/keystore/a;",
+    "Lio/jsonwebtoken/impl/security/JcaTemplate$4;",
+    "Lorg/bouncycastle/cert/crmf/jcajce/JceCRMFEncryptorBuilder$CRMFOutputEncryptor;",
+    "Lorg/bouncycastle/cms/jcajce/JceCMSContentEncryptorBuilder$CMSOutEncryptor;",
+    "Lorg/bouncycastle/cms/jcajce/JceCMSMacCalculatorBuilder$CMSMacCalculator;"
+   ],
+   "keystore.attestation": [
+    "Lcom/x/attestation/e1;",
+    "Lcom/x/payments/managers/u0;"
+   ],
+   "keystore.get_key": [
+    "Lcom/google/android/gms/internal/mlkit_vision_face/k9;",
+    "Lcom/underdog_tech/pinwheel_android/obf/D;",
+    "Lcom/x/android/biometric/impl/c;",
+    "Lcom/x/android/keystore/a;",
+    "Lcom/x/attestation/x;",
+    "Lcom/x/payments/managers/t0;",
+    "Lorg/contentauth/c2pa/CertificateManager;",
+    "Lorg/contentauth/c2pa/KeyStoreSigner;",
+    "Lorg/contentauth/c2pa/StrongBoxSigner;"
+   ],
+   "keystore.keyinfo": [
+    "Lorg/contentauth/c2pa/CertificateManager;",
+    "Lorg/contentauth/c2pa/KeyStoreSigner;",
+    "Lorg/contentauth/c2pa/StrongBoxSigner;"
+   ],
+   "keystore.load": [
+    "Lcom/google/android/gms/internal/mlkit_vision_face/ga;",
+    "Lcom/google/android/gms/internal/mlkit_vision_face/k9;",
+    "Lcom/underdog_tech/pinwheel_android/obf/D;",
+    "Lcom/x/android/biometric/impl/c;",
+    "Lcom/x/android/io/impl/h;",
+    "Lcom/x/android/utils/z3;",
+    "Lcom/x/notifications/seen/a;",
+    "Lcom/x/payments/managers/t0;",
+    "Lorg/bouncycastle/jcajce/util/DefaultJcaJceHelper;",
+    "Lorg/bouncycastle/jcajce/util/NamedJcaJceHelper;",
+    "Lorg/bouncycastle/jcajce/util/ProviderJcaJceHelper;",
+    "Lxyz/juicebox/sdk/Client$Companion$createNative$httpSend$1$1;"
+   ],
+   "keystore.spec": [
+    "Landroidx/biometric/y;",
+    "Lcom/underdog_tech/pinwheel_android/obf/D;",
+    "Lcom/x/android/biometric/impl/c;",
+    "Lcom/x/android/keystore/a;",
+    "Lcom/x/attestation/e1;",
+    "Lcom/x/payments/managers/u0;",
+    "Lorg/contentauth/c2pa/CertificateManager;",
+    "Lorg/contentauth/c2pa/StrongBoxSigner;"
+   ],
+   "keystore.strongbox": [
+    "Lcom/x/payments/managers/u0;",
+    "Lorg/contentauth/c2pa/CertificateManager;",
+    "Lorg/contentauth/c2pa/StrongBoxSigner;"
+   ],
+   "keystore.unlocked_only": [
+    "Lcom/x/payments/managers/u0;"
+   ],
+   "keystore.user_auth": [
+    "Lcom/x/android/biometric/impl/c;",
+    "Lcom/x/payments/managers/u0;",
+    "Lorg/contentauth/c2pa/CertificateManager;",
+    "Lorg/contentauth/c2pa/StrongBoxSigner;"
+   ],
+   "rng.securerandom": [
+    "Lads_mobile_sdk/a;",
+    "Lcom/google/android/gms/internal/auth-api/f;",
+    "Lcom/google/android/gms/measurement/internal/h4;",
+    "Lcom/google/android/gms/measurement/internal/k0;",
+    "Lcom/google/android/gms/measurement/internal/l4;",
+    "Lcom/google/crypto/tink/internal/u0;",
+    "Lcom/nimbusds/jose/crypto/impl/a;",
+    "Lcom/nimbusds/jose/crypto/impl/b;",
+    "Lcom/withpersona/sdk2/inquiry/tracking/TrackingEventUtilsKt;",
+    "Lcom/x/dm/grokbots/list/signin/f;",
+    "Lio/jsonwebtoken/impl/lang/Bytes;",
+    "Lio/jsonwebtoken/impl/security/AesAlgorithm;"
+   ],
+   "tls.sslcontext_init": [
+    "Lbo/app/og;",
+    "Lcom/google/android/libraries/places/internal/zzbpr;",
+    "Lcom/x/android/io/impl/b;",
+    "Lcom/x/payments/sessions/y1;",
+    "Lokhttp3/internal/platform/Platform;",
+    "Lorg/bouncycastle/est/jcajce/SSLSocketFactoryCreatorBuilder$1;",
+    "Lxyz/juicebox/sdk/Client$Companion$createNative$httpSend$1$1;"
+   ]
+  }
+ },
+ {
+  "package": "com.whatsapp",
+  "calls": {
+   "biometric.cryptoobject": {
+    "obfuscated (app or shrunk SDK)": 4
+   },
+   "bytes.pbkdf": {
+    "obfuscated (app or shrunk SDK)": 2
+   },
+   "bytes.private_from_bytes": {
+    "obfuscated (app or shrunk SDK)": 4
+   },
+   "bytes.public_from_bytes": {
+    "obfuscated (app or shrunk SDK)": 18,
+    "org.npci": 1
+   },
+   "bytes.secretkeyspec": {
+    "obfuscated (app or shrunk SDK)": 70,
+    "app:com.whatsapp": 7
+   },
+   "jca.key_agreement": {
+    "obfuscated (app or shrunk SDK)": 4
+   },
+   "jca.keypair_gen": {
+    "org.npci": 4,
+    "obfuscated (app or shrunk SDK)": 2
+   },
+   "jca.secret_gen": {
+    "obfuscated (app or shrunk SDK)": 21,
+    "app:com.whatsapp": 3
+   },
+   "keystore.attestation": {
+    "org.npci": 4,
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.get_key": {
+    "obfuscated (app or shrunk SDK)": 36,
+    "org.npci": 6
+   },
+   "keystore.import": {
+    "obfuscated (app or shrunk SDK)": 2
+   },
+   "keystore.keyinfo": {
+    "org.npci": 5,
+    "obfuscated (app or shrunk SDK)": 2
+   },
+   "keystore.load": {
+    "obfuscated (app or shrunk SDK)": 78,
+    "org.npci": 14,
+    "com.facebook": 2
+   },
+   "keystore.set_entry": {
+    "obfuscated (app or shrunk SDK)": 3
+   },
+   "keystore.spec": {
+    "obfuscated (app or shrunk SDK)": 22,
+    "org.npci": 6
+   },
+   "keystore.strongbox": {
+    "org.npci": 1,
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.unlocked_only": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.user_auth": {
+    "obfuscated (app or shrunk SDK)": 14,
+    "org.npci": 5
+   },
+   "tls.sslcontext_init": {
+    "obfuscated (app or shrunk SDK)": 7
+   }
+  },
+  "sample_callers": {
+   "biometric.cryptoobject": [
+    "LX/LPn;",
+    "LX/Lbz;"
+   ],
+   "bytes.pbkdf": [
+    "LX/00P;",
+    "LX/17H;"
+   ],
+   "bytes.private_from_bytes": [
+    "LX/IdJ;",
+    "LX/Lil;",
+    "LX/Liq;",
+    "LX/XkG;"
+   ],
+   "bytes.public_from_bytes": [
+    "LX/01Q;",
+    "LX/IdJ;",
+    "LX/IeH;",
+    "LX/J2e;",
+    "LX/JV1;",
+    "LX/Jua;",
+    "LX/LQL;",
+    "LX/Lgh;",
+    "LX/MUU;",
+    "LX/X7N;",
+    "LX/XJS;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o0ooOOo;"
+   ],
+   "bytes.secretkeyspec": [
+    "LX/00P;",
+    "LX/0ge;",
+    "LX/0qg;",
+    "LX/17H;",
+    "LX/1Pe;",
+    "LX/1Sb;",
+    "LX/1X8;",
+    "LX/1X9;",
+    "LX/HwV;",
+    "Lcom/whatsapp/accountlinking/ipc/handler/quicksends/QuickSendsContactsProvider;",
+    "Lcom/whatsapp/companiondevice/devices/crsc/crscv3/CompanionRegOverSideChannelV3Manager;",
+    "Lcom/whatsapp/orbitmessages/OrbitMessagesProvider;"
+   ],
+   "jca.key_agreement": [
+    "LX/Hrh;",
+    "LX/IeH;",
+    "LX/LU4;",
+    "LX/Lgh;"
+   ],
+   "jca.keypair_gen": [
+    "LX/Lgd;",
+    "LX/Liq;",
+    "Lorg/npci/upi/security/pinactivitycomponent/OooOOO0;",
+    "Lorg/npci/upi/security/pinactivitycomponent/Oooo0;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o0ooOOo;"
+   ],
+   "jca.secret_gen": [
+    "LX/00P;",
+    "LX/12b;",
+    "LX/1U9;",
+    "LX/ApM;",
+    "LX/Jua;",
+    "LX/Jub;",
+    "LX/LPo;",
+    "LX/Ldt;",
+    "LX/Lgn;",
+    "LX/Lh5;",
+    "Lcom/whatsapp/accountlinking/ipc/handler/quicksends/QuickSendsContactsProvider;",
+    "Lcom/whatsapp/npci/cl18/org/npci/upi/security/pinactivitycomponent/GetCredential;"
+   ],
+   "keystore.attestation": [
+    "LX/17B;",
+    "Lorg/npci/upi/security/pinactivitycomponent/OooOOO0;",
+    "Lorg/npci/upi/security/pinactivitycomponent/Oooo0;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o0ooOOo;"
+   ],
+   "keystore.get_key": [
+    "LX/17B;",
+    "LX/1U9;",
+    "LX/IdJ;",
+    "LX/J14;",
+    "LX/LEQ;",
+    "LX/LL5;",
+    "LX/LOw;",
+    "LX/LPo;",
+    "Lorg/npci/upi/security/pinactivitycomponent/OooOOO0;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o000;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o000O0Oo;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o0OO00O;"
+   ],
+   "keystore.import": [
+    "LX/GrZ;"
+   ],
+   "keystore.keyinfo": [
+    "LX/JwR;",
+    "LX/Lgd;",
+    "Lorg/npci/upi/security/pinactivitycomponent/GetCredential;",
+    "Lorg/npci/upi/security/pinactivitycomponent/Oooo0;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o0ooOOo;"
+   ],
+   "keystore.load": [
+    "LX/17B;",
+    "LX/1U9;",
+    "LX/J14;",
+    "LX/Jek;",
+    "LX/L2D;",
+    "LX/LEQ;",
+    "LX/LL5;",
+    "LX/LPo;",
+    "Lorg/npci/upi/security/pinactivitycomponent/OooOOO0;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o000;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o000O0Oo;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o0OO00O;"
+   ],
+   "keystore.set_entry": [
+    "LX/GrZ;",
+    "LX/MQn;"
+   ],
+   "keystore.spec": [
+    "LX/17B;",
+    "LX/1U9;",
+    "LX/IdJ;",
+    "LX/JOX;",
+    "LX/JwR;",
+    "LX/LEQ;",
+    "LX/LL5;",
+    "LX/LPo;",
+    "LX/Lc3;",
+    "Lorg/npci/upi/security/pinactivitycomponent/OooOOO0;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o0OO00O;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o0ooOOo;"
+   ],
+   "keystore.strongbox": [
+    "LX/Lh5;",
+    "Lorg/npci/upi/security/pinactivitycomponent/OooOOO0;"
+   ],
+   "keystore.unlocked_only": [
+    "LX/GkW;"
+   ],
+   "keystore.user_auth": [
+    "LX/17B;",
+    "LX/1U9;",
+    "LX/GYH;",
+    "LX/Gfv;",
+    "LX/HCp;",
+    "LX/JOX;",
+    "LX/LL5;",
+    "LX/Lgd;",
+    "LX/Lgf;",
+    "Lorg/npci/upi/security/pinactivitycomponent/OooOOO0;",
+    "Lorg/npci/upi/security/pinactivitycomponent/Oooo0;",
+    "Lorg/npci/upi/security/pinactivitycomponent/o0ooOOo;"
+   ],
+   "tls.sslcontext_init": [
+    "LX/LqL;",
+    "LX/LqM;",
+    "LX/MQn;",
+    "LX/MQr;"
+   ]
+  }
+ },
+ {
+  "package": "com.zhiliaoapp.musically",
+  "calls": {
+   "biometric.cryptoobject": {
+    "obfuscated (app or shrunk SDK)": 4
+   },
+   "bytes.pbkdf": {
+    "com.heytap": 1
+   },
+   "bytes.private_from_bytes": {
+    "com.ss": 1,
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "bytes.public_from_bytes": {
+    "obfuscated (app or shrunk SDK)": 14,
+    "com.ss": 1
+   },
+   "bytes.secretkeyspec": {
+    "obfuscated (app or shrunk SDK)": 18,
+    "com.ss": 6,
+    "com.heytap": 2,
+    "com.appsflyer": 1,
+    "com.bytedance": 1,
+    "okio": 1
+   },
+   "jca.keypair_gen": {
+    "obfuscated (app or shrunk SDK)": 3,
+    "com.appsflyer": 1
+   },
+   "jca.secret_gen": {
+    "obfuscated (app or shrunk SDK)": 9,
+    "com.heytap": 1
+   },
+   "keystore.attestation": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.get_key": {
+    "obfuscated (app or shrunk SDK)": 15
+   },
+   "keystore.load": {
+    "obfuscated (app or shrunk SDK)": 38,
+    "com.ss": 29,
+    "com.ttnet": 5,
+    "com.appsflyer": 2,
+    "kotlin": 2
+   },
+   "keystore.spec": {
+    "obfuscated (app or shrunk SDK)": 9,
+    "com.appsflyer": 1
+   },
+   "keystore.strongbox": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.user_auth": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "rng.securerandom": {
+    "obfuscated (app or shrunk SDK)": 20
+   },
+   "tls.sslcontext_init": {
+    "obfuscated (app or shrunk SDK)": 7
+   }
+  },
+  "sample_callers": {
+   "biometric.cryptoobject": [
+    "LX/007J;",
+    "LX/007K;"
+   ],
+   "bytes.pbkdf": [
+    "Lcom/heytap/mcssdk/utils/c;"
+   ],
+   "bytes.private_from_bytes": [
+    "LX/1HNG;",
+    "Lcom/ss/android/ugc/aweme/account/oneclicklogin/OneClickLoginService;"
+   ],
+   "bytes.public_from_bytes": [
+    "LX/01Tr;",
+    "LX/0FyB;",
+    "LX/0FyO;",
+    "LX/0L3S;",
+    "LX/0No8;",
+    "LX/1GVs;",
+    "LX/1GVt;",
+    "LX/1GVw;",
+    "Lcom/ss/android/ugc/aweme/ability/DefaultTypingRecommendationInputFormatAbility;",
+    "Lttpobfuscated/p9$a;",
+    "Lttpobfuscated/x9;",
+    "Lttpobfuscated/yf;"
+   ],
+   "bytes.secretkeyspec": [
+    "LX/00NB;",
+    "LX/08Fi;",
+    "LX/09Dn;",
+    "LX/0BBr;",
+    "LX/0Cy6;",
+    "LX/0D6J;",
+    "LX/0DGU;",
+    "LX/0HdZ;",
+    "LX/0KD6;",
+    "Lcom/appsflyer/internal/AFb1lSDK;",
+    "Lcom/bytedance/pitaya/cep_auth/Authenticator;",
+    "Lokio/ByteString;"
+   ],
+   "jca.keypair_gen": [
+    "LX/1HNI;",
+    "LX/1HNQ;",
+    "LX/1HNR;",
+    "Lcom/appsflyer/AFKeystoreWrapper;"
+   ],
+   "jca.secret_gen": [
+    "LX/007L;",
+    "LX/08Fi;",
+    "LX/0C1p;",
+    "LX/0C7z;",
+    "LX/0CeO;",
+    "LX/0DL8;",
+    "LX/1HNS;",
+    "LX/1HNT;",
+    "LX/1HNU;",
+    "Lcom/heytap/msp/push/encrypt/AESEncrypt;"
+   ],
+   "keystore.attestation": [
+    "LX/1HNR;"
+   ],
+   "keystore.get_key": [
+    "LX/007L;",
+    "LX/0C7z;",
+    "LX/0CeO;",
+    "LX/0D83;",
+    "LX/1HNQ;",
+    "LX/1HNS;",
+    "LX/1HNT;",
+    "LX/1HNU;"
+   ],
+   "keystore.load": [
+    "LX/007L;",
+    "LX/07oV;",
+    "LX/0C7z;",
+    "LX/0CeO;",
+    "LX/0D83;",
+    "Lcom/appsflyer/AFKeystoreWrapper;",
+    "Lcom/ss/videoarch/liveio/LiveIOX509Util;",
+    "Lcom/ttnet/org/chromium/net/AndroidNetworkLibrary;",
+    "Lcom/ttnet/org/chromium/net/q0;",
+    "Lcs/bd/o/a1;",
+    "Lttpobfuscated/x5$e;",
+    "Lttpobfuscated/xb$e;"
+   ],
+   "keystore.spec": [
+    "LX/007I;",
+    "LX/0C1p;",
+    "LX/0C7z;",
+    "LX/0CeO;",
+    "LX/1HNQ;",
+    "LX/1HNR;",
+    "LX/1HNS;",
+    "LX/1HNT;",
+    "LX/1HNU;",
+    "Lcom/appsflyer/AFKeystoreWrapper;"
+   ],
+   "keystore.strongbox": [
+    "LX/1HNR;"
+   ],
+   "keystore.user_auth": [
+    "LX/1HNQ;"
+   ],
+   "rng.securerandom": [
+    "LX/08Fi;",
+    "LX/094X;",
+    "LX/0C1p;",
+    "LX/0C7z;",
+    "LX/0DL8;",
+    "LX/0EGd;",
+    "LX/0uHJ;",
+    "LX/134V;",
+    "LX/1GgU;",
+    "LX/1GlO;",
+    "Lcs/bd/o/a1;",
+    "Lttpobfuscated/o7;"
+   ],
+   "tls.sslcontext_init": [
+    "LX/07oV;",
+    "LX/0A2U;",
+    "LX/0lXE;",
+    "LX/1XP2;",
+    "Lcs/bd/o/e;",
+    "Lms/bd/o/p;",
+    "Loy3/b;"
+   ]
+  }
+ },
+ {
+  "package": "org.telegram.messenger",
+  "calls": {
+   "biometric.cryptoobject": {
+    "obfuscated (app or shrunk SDK)": 4
+   },
+   "bytes.public_from_bytes": {
+    "obfuscated (app or shrunk SDK)": 2
+   },
+   "bytes.secretkeyspec": {
+    "obfuscated (app or shrunk SDK)": 5
+   },
+   "jca.keypair_gen": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "jca.secret_gen": {
+    "obfuscated (app or shrunk SDK)": 4
+   },
+   "keystore.get_key": {
+    "obfuscated (app or shrunk SDK)": 6
+   },
+   "keystore.load": {
+    "obfuscated (app or shrunk SDK)": 16
+   },
+   "keystore.spec": {
+    "obfuscated (app or shrunk SDK)": 5
+   },
+   "keystore.user_auth": {
+    "obfuscated (app or shrunk SDK)": 7
+   },
+   "rng.securerandom": {
+    "obfuscated (app or shrunk SDK)": 27,
+    "org.telegram": 5,
+    "com.google": 1,
+    "app:org.telegram.messenger": 1
+   }
+  },
+  "sample_callers": {
+   "biometric.cryptoobject": [
+    "Lyz2;",
+    "Lzz2;"
+   ],
+   "bytes.public_from_bytes": [
+    "Ljy7;",
+    "Lne4;"
+   ],
+   "bytes.secretkeyspec": [
+    "Lcsc;",
+    "Liuc;",
+    "Lkb;",
+    "Lsz4;"
+   ],
+   "jca.keypair_gen": [
+    "Lxh3;"
+   ],
+   "jca.secret_gen": [
+    "Lk9e;",
+    "Loq0;",
+    "Lsz4;",
+    "Ltl0;"
+   ],
+   "keystore.get_key": [
+    "Lk9e;",
+    "Loq0;",
+    "Lsz4;",
+    "Ltl0;",
+    "Lxfe;"
+   ],
+   "keystore.load": [
+    "Lk9e;",
+    "Loq0;",
+    "Lsz4;",
+    "Ltl0;",
+    "Lxfe;"
+   ],
+   "keystore.spec": [
+    "Loq0;",
+    "Lsz4;",
+    "Ltl0;",
+    "Lxh3;",
+    "Lxz2;"
+   ],
+   "keystore.user_auth": [
+    "Loq0;",
+    "Lsz4;",
+    "Ltl0;",
+    "Lxh3;"
+   ],
+   "rng.securerandom": [
+    "Lb4d;",
+    "Lcom/google/android/recaptcha/internal/zzvm;",
+    "Lcsc;",
+    "Lgaa;",
+    "Lij2;",
+    "Lj74;",
+    "Ljuc;",
+    "Llu9;",
+    "Lm94;",
+    "Lorg/telegram/messenger/voip/VoIPService;",
+    "Louc;",
+    "Lrj5;"
+   ]
+  }
+ },
+ {
+  "package": "com.itau",
+  "calls": {
+   "biometric.cryptoobject": {
+    "androidx": 12
+   },
+   "bytes.pbkdf": {
+    "obfuscated (app or shrunk SDK)": 16,
+    "org.bouncycastle": 10
+   },
+   "bytes.private_from_bytes": {
+    "obfuscated (app or shrunk SDK)": 14,
+    "org.bouncycastle": 14,
+    "com.google.android.gms": 1,
+    "com.iproov": 1,
+    "com.identy": 1,
+    "br.com": 1
+   },
+   "bytes.public_from_bytes": {
+    "obfuscated (app or shrunk SDK)": 37,
+    "org.bouncycastle": 20,
+    "br.com": 4,
+    "com.identy": 4,
+    "com.facetec": 2,
+    "com.google.android.gms": 1,
+    "com.google.firebase": 1,
+    "com.iproov": 1
+   },
+   "bytes.secretkeyspec": {
+    "obfuscated (app or shrunk SDK)": 94,
+    "org.bouncycastle": 16,
+    "com.identy": 6,
+    "com.iproov": 4,
+    "androidx": 3,
+    "com.facetec": 2,
+    "app:com.itau": 1,
+    "com.biocatch": 1,
+    "com.adjust": 1,
+    "org.apache": 1,
+    "com.google.android.gms": 1
+   },
+   "jca.key_agreement": {
+    "obfuscated (app or shrunk SDK)": 5,
+    "com.iproov": 1
+   },
+   "jca.secret_gen": {
+    "com.identy": 8,
+    "obfuscated (app or shrunk SDK)": 7,
+    "com.biocatch": 2,
+    "br.com": 2,
+    "androidx": 2,
+    "com.facetec": 1,
+    "com.adjust": 1,
+    "io.caf": 1
+   },
+   "jetpack.masterkey": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.get_key": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.keyinfo": {
+    "com.iproov": 2
+   },
+   "keystore.load": {
+    "obfuscated (app or shrunk SDK)": 2
+   },
+   "keystore.spec": {
+    "obfuscated (app or shrunk SDK)": 4,
+    "com.identy": 4,
+    "br.com": 3,
+    "com.biocatch": 2,
+    "androidx": 2,
+    "com.adjust": 1,
+    "com.iproov": 1,
+    "io.caf": 1
+   },
+   "passkey.create": {
+    "br.com": 1
+   },
+   "tls.sslcontext_init": {
+    "obfuscated (app or shrunk SDK)": 4,
+    "br.com": 3,
+    "com.identy": 2,
+    "com.facetec": 1
+   }
+  },
+  "sample_callers": {
+   "biometric.cryptoobject": [
+    "Landroidx/biometric/CryptoObjectUtils$Api28Impl;",
+    "Landroidx/biometric/CryptoObjectUtils$Api30Impl;",
+    "Landroidx/biometric/CryptoObjectUtils;"
+   ],
+   "bytes.pbkdf": [
+    "Lddo/\u016b\u13a0;",
+    "Lddo/\u01d5\u4e4d\u0480;",
+    "Lddo/\u01d6\u016c\u0480;",
+    "Lddo/\u040a\u0484\u0480;",
+    "Lddo/\u041f\u05d8;",
+    "Lddo/\u0429\u01d5\u0480;",
+    "Lddo/\u2635\u0484\u0480;",
+    "Lorg/bouncycastle/jce/PKCS12Util;",
+    "Lorg/bouncycastle/jce/provider/JDKKeyStore;",
+    "Lorg/bouncycastle/jce/provider/JDKPKCS12KeyStore;",
+    "Lorg/bouncycastle/openssl/PEMReader$EncryptedPrivateKeyParser;",
+    "Lorg/bouncycastle/openssl/PKCS8Generator;"
+   ],
+   "bytes.private_from_bytes": [
+    "Lcom/google/android/gms/iid/zzn;",
+    "Lcom/iproov/sdk/core/long/new;",
+    "Lddo/\u03bd\u4eb1\u016d;",
+    "Lddo/\u03c1\u4eb1\u016d;",
+    "Lddo/\u2635\u01d4\u016d;",
+    "Lddo/\u280b\u01d4\u016d;",
+    "Lorg/bouncycastle/jce/ECKeyUtil;",
+    "Lorg/bouncycastle/jce/examples/PKCS12Example;",
+    "Lorg/bouncycastle/jce/provider/BrokenJCEBlockCipher;",
+    "Lorg/bouncycastle/jce/provider/JDKKeyStore;",
+    "Lorg/bouncycastle/jce/provider/WrapCipherSpi;",
+    "Lorg/bouncycastle/openssl/PEMReader$DSAKeyPairParser;"
+   ],
+   "bytes.public_from_bytes": [
+    "Lbr/com/itau/feature/unifiedloginpassword/feature/auth/domain/usecase/GetEncryptedDataUseCase;",
+    "Lcom/facetec/sdk/bk;",
+    "Lcom/facetec/sdk/cd;",
+    "Lcom/google/android/gms/iid/zzn;",
+    "Lcom/google/firebase/installations/local/IidStore;",
+    "Lddo/\u016b\u01d4\u016d;",
+    "Lddo/\u03bd\u4eb1\u016d;",
+    "Lddo/\u03c1\u4eb1\u016d;",
+    "Lddo/\u0484\u4eb1\u016d;",
+    "Lddo/\u0906\u4eb1\u016d;",
+    "Lddo/\u2635\u01d4\u016d;",
+    "Lddo/\u4eb2\u016d;"
+   ],
+   "bytes.secretkeyspec": [
+    "Lcom/biocatch/client/android/sdk/backend/secure/providers/CryptoKeyProvider;",
+    "Lcom/facetec/sdk/af;",
+    "Lcom/facetec/sdk/bu;",
+    "Lcom/itau/cp/C;",
+    "Lddo/\u016b\u4eb1\u016d;",
+    "Lddo/\u03bd\u0481;",
+    "Lddo/\u03c1\u0481;",
+    "Lddo/\u041f\u05d8;",
+    "Lddo/\u0485\u0480;",
+    "Lddo/\u05dc\u0481;",
+    "Lddo/\u280a\u280a;",
+    "Lddo/\u4ead\u4e4d;"
+   ],
+   "jca.key_agreement": [
+    "Lcom/iproov/sdk/core/long/new;",
+    "Lddo/\u016a\u13a4\u0480;",
+    "Lddo/\u03c1\u4eb1\u016d;",
+    "Lddo/\u040f\u13a4\u0480;",
+    "Lddo/\u045d\u13a4\u0480;"
+   ],
+   "jca.secret_gen": [
+    "Landroidx/biometric/CryptoObjectUtils;",
+    "Lbr/com/itau/fidocore/helper/CancelCredentialHelper$generateSecretKey$2;",
+    "Lcom/adjust/sdk/sig/c;",
+    "Lcom/biocatch/client/android/sdk/storage/secure/storage/KeyStoreStorage;",
+    "Lcom/biocatch/client/android/sdk/storage/secure/storage/StrongBoxStorage;",
+    "Lcom/facetec/sdk/as;",
+    "Lddo/\u03bf\u4eb2\u016d;",
+    "Lddo/\u041f\u05d8;",
+    "Lddo/\u05db\u0907;",
+    "Lddo/\u0e19\u016c\u0480;",
+    "Lddo/\u2807\u2807\u0480;",
+    "Lio/caf/sdk/common/storage/datastore/crypto/DataStoreCryptoManagerImpl;"
+   ],
+   "jetpack.masterkey": [
+    "Lddo/\u0906\u090a;"
+   ],
+   "keystore.get_key": [
+    "Lfsimpl/ge;"
+   ],
+   "keystore.keyinfo": [
+    "Lcom/iproov/sdk/core/break/new$$ExternalSyntheticApiModelOutline0;",
+    "Lcom/iproov/sdk/core/break/new;"
+   ],
+   "keystore.load": [
+    "Lfsimpl/gc;"
+   ],
+   "keystore.spec": [
+    "Landroidx/biometric/CryptoObjectUtils$Api23Impl;",
+    "Landroidx/security/crypto/MasterKeys;",
+    "Lbr/com/itau/fidocore/helper/CancelCredentialHelper$generateSecretKey$2;",
+    "Lbr/com/itau/fidocore/internal/key/DefaultKeySupport;",
+    "Lcom/adjust/sdk/sig/c;",
+    "Lcom/biocatch/client/android/sdk/storage/secure/storage/KeyStoreStorage;",
+    "Lcom/biocatch/client/android/sdk/storage/secure/storage/StrongBoxStorage;",
+    "Lcom/iproov/sdk/core/goto/int;",
+    "Lddo/\u03bd\u040f;",
+    "Lddo/\u03bf\u4eb2\u016d;",
+    "Lddo/\u0459\u090a;",
+    "Lio/caf/sdk/common/storage/datastore/crypto/DataStoreCryptoManagerImpl;"
+   ],
+   "passkey.create": [
+    "Lbr/com/itau/facetouch/sdk/FidoRegister;"
+   ],
+   "tls.sslcontext_init": [
+    "Lbr/com/itau/pf/modules/foundation/network/download/LottieDownloadProviderKt;",
+    "Lbr/com/itau/sdk/android/message/translator/repository/request/MessageTranslatorRequest;",
+    "Lbr/com/itau/sdk/cms/repository/request/BaseRequest;",
+    "Lcom/facetec/sdk/oj;",
+    "Lcom/identy/crypto/AmazonSSLPinning;",
+    "Lcom/identy/crypto/AmazonSSLPinningEnhanced;",
+    "Lddo/\u0487\u4ead;",
+    "Lddo/\u0905\u0485\u0480;",
+    "Lddo/\u4e4c\u4e49\u2633;",
+    "Lddo/\u4eae\u0907;"
+   ]
+  }
+ },
+ {
+  "package": "com.mercadopago.wallet",
+  "calls": {
+   "biometric.cryptoobject": {
+    "androidx": 4
+   },
+   "bytes.pbkdf": {
+    "org.bouncycastle": 7
+   },
+   "bytes.private_from_bytes": {
+    "org.bouncycastle": 6,
+    "com.usdk": 2,
+    "com.bbpos": 1,
+    "com.mercadolibre": 1,
+    "com.google.crypto.tink": 1,
+    "com.newland": 1,
+    "com.sonda": 1
+   },
+   "bytes.public_from_bytes": {
+    "org.bouncycastle": 11,
+    "com.usdk": 5,
+    "com.mercadolibre": 2,
+    "com.facetec": 2,
+    "com.facebook": 1,
+    "com.google.firebase": 1,
+    "com.google.android.play": 1,
+    "com.google.crypto.tink": 1,
+    "com.newland": 1
+   },
+   "bytes.secretkeyspec": {
+    "org.bouncycastle": 52,
+    "com.bbpos": 22,
+    "com.usdk": 21,
+    "com.mercadolibre": 14,
+    "com.google.crypto.tink": 8,
+    "util.k": 6,
+    "util.h": 4,
+    "androidx": 3,
+    "okio": 2,
+    "com.facetec": 2,
+    "com.mercadopago": 2,
+    "com.newland": 2,
+    "lens24.ui": 1
+   },
+   "jca.key_agreement": {
+    "util.k": 1,
+    "com.usdk": 1
+   },
+   "jca.keypair_gen": {
+    "com.mercadolibre": 5,
+    "com.usdk": 2,
+    "com.mercadopago": 2,
+    "ccm.spirtech": 1,
+    "com.newland": 1,
+    "com.sonda": 1,
+    "org.bouncycastle": 1
+   },
+   "jca.secret_gen": {
+    "com.mercadolibre": 7,
+    "com.mercadopago": 2,
+    "androidx": 1,
+    "com.adjust": 1,
+    "com.facetec": 1,
+    "com.google.crypto.tink": 1
+   },
+   "keystore.attestation": {
+    "com.mercadolibre": 16,
+    "com.mercadopago": 1
+   },
+   "keystore.get_key": {
+    "com.mercadolibre": 13,
+    "com.sonda": 4,
+    "com.google.crypto.tink": 2,
+    "com.mercadopago": 2,
+    "androidx": 1,
+    "com.adjust": 1
+   },
+   "keystore.import": {
+    "com.mercadolibre": 2
+   },
+   "keystore.keyinfo": {
+    "com.mercadopago": 10,
+    "util.k": 2
+   },
+   "keystore.load": {
+    "com.mercadolibre": 16,
+    "com.sonda": 10,
+    "com.adjust": 6,
+    "com.google.crypto.tink": 6,
+    "com.mercadopago": 4,
+    "org.bouncycastle": 3,
+    "androidx": 2
+   },
+   "keystore.set_entry": {
+    "com.sonda": 4,
+    "com.mercadolibre": 2,
+    "com.mercadopago": 1
+   },
+   "keystore.spec": {
+    "com.mercadolibre": 25,
+    "com.mercadopago": 4,
+    "androidx": 2,
+    "com.adjust": 1,
+    "com.google.crypto.tink": 1
+   },
+   "keystore.strongbox": {
+    "com.mercadopago": 3
+   },
+   "keystore.user_auth": {
+    "com.mercadolibre": 4,
+    "com.mercadopago": 1
+   },
+   "passkey.create": {
+    "androidx": 10,
+    "com.mercadolibre": 1
+   },
+   "rng.securerandom": {
+    "org.bouncycastle": 149,
+    "util.w": 31,
+    "util.v": 16,
+    "com.mercadolibre": 12,
+    "com.usdk": 9,
+    "com.google.android.gms": 5,
+    "com.mercadopago": 4,
+    "util.k": 2,
+    "com.bbpos": 2,
+    "com.google.crypto.tink": 2,
+    "androidx": 1,
+    "com.google": 1,
+    "kotlin": 1,
+    "lens24.ui": 1,
+    "lens24.webkit": 1
+   },
+   "tls.sslcontext_init": {
+    "com.bbpos": 3,
+    "com.usdk": 2,
+    "okhttp3": 2,
+    "io.opentelemetry": 1
+   }
+  },
+  "sample_callers": {
+   "biometric.cryptoobject": [
+    "Landroidx/biometric/w$b;",
+    "Landroidx/biometric/w$c;"
+   ],
+   "bytes.pbkdf": [
+    "Lorg/bouncycastle/jcajce/provider/keystore/bc/BcKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/pkcs12/PKCS12KeyStoreSpi;",
+    "Lorg/bouncycastle/jce/PKCS12Util;"
+   ],
+   "bytes.private_from_bytes": [
+    "Lcom/bbpos/bbdevice/ota/v;",
+    "Lcom/google/crypto/tink/subtle/PemKeyType;",
+    "Lcom/mercadolibre/android/instore/buyerqr/security/a;",
+    "Lcom/newland/mtype/util/e;",
+    "Lcom/sonda/libc2d/r8;",
+    "Lcom/usdk/android/o2;",
+    "Lcom/usdk/android/x6;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/KeyFactorySpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseWrapCipher;",
+    "Lorg/bouncycastle/jce/ECKeyUtil;"
+   ],
+   "bytes.public_from_bytes": [
+    "Lcom/facebook/internal/security/a;",
+    "Lcom/facetec/sdk/bd;",
+    "Lcom/facetec/sdk/bt;",
+    "Lcom/google/firebase/installations/local/c;",
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/encoder/b;",
+    "Lcom/mercadolibre/android/security/attestation/attestationPlus/utils/a;",
+    "Lcom/usdk/android/aa;",
+    "Lcom/usdk/android/je;",
+    "Lcom/usdk/android/o2;",
+    "Lcom/usdk/android/x6;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/KeyFactorySpi;",
+    "Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseWrapCipher;"
+   ],
+   "bytes.secretkeyspec": [
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/encoder/a;",
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/service/d;",
+    "Lutil/h/xy/cv/b;",
+    "Lutil/h/xy/cv/c;",
+    "Lutil/h/xy/cw/b;",
+    "Lutil/h/xy/cy/e;",
+    "Lutil/k/dq/g;",
+    "Lutil/k/dq/i;",
+    "Lutil/k/dq/s;",
+    "Lutil/k/dv/aux;",
+    "Lutil/k/dz/\u02cb;",
+    "Lutil/k/dz/\u02cf;"
+   ],
+   "jca.key_agreement": [
+    "Lcom/usdk/android/r6;",
+    "Lutil/k/dq/h;"
+   ],
+   "jca.keypair_gen": [
+    "Lccm/spirtech/calypsocardemanager/o$a;",
+    "Lcom/mercadolibre/android/instore/buyerqr/security/a;",
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/repository/c;",
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/service/b;",
+    "Lcom/mercadolibre/android/security/attestation/attestationPlus/utils/a;",
+    "Lcom/mercadopago/android/isp/point/commons/utils/tee/c;",
+    "Lcom/mercadopago/android/isp/point/softpos/sdk/ttp/core/utils/keystorecapabilities/f;",
+    "Lcom/newland/mtype/util/e;",
+    "Lcom/sonda/libc2d/r8;",
+    "Lcom/usdk/android/aa;",
+    "Lcom/usdk/android/t6;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/KeyPairGeneratorSpi;"
+   ],
+   "jca.secret_gen": [
+    "Landroidx/biometric/w;",
+    "Lcom/adjust/sdk/sig/t1;",
+    "Lcom/facetec/sdk/aj;",
+    "Lcom/google/crypto/tink/integration/android/e;",
+    "Lcom/mercadolibre/android/cardform/restyle_andes/viewmodel/h;",
+    "Lcom/mercadolibre/android/local/storage/io/aes/AesMarshmallowIoHandler;",
+    "Lcom/mercadolibre/android/localstorage/internal/a;",
+    "Lcom/mercadolibre/android/localstorage/mmkv/internal/AesGcmCipher$keyLookup$2;",
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/repository/b;",
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/service/e;",
+    "Lcom/mercadolibre/android/userbiometric/j;",
+    "Lcom/mercadopago/android/isp/point/softpos/sdk/ttp/core/utils/keystorecapabilities/SecurityCapabilityValidator;"
+   ],
+   "keystore.attestation": [
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/ah/e1$values;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/ap/FVCancellationStep$5$4;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/ap/component1$2;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/ap/getStatusCode$4$3$2;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/ap/getStatusCode$8;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/ap/getStatusCode$e1;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/ax/values$1;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/be/valueOf$ChallengeResult;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/l/ChallengeResult$1$1$4;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/r/FVErrorFVAudioInitializationError$9$1;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/y/FVErrorFVInvalidTransactionIdError$values;",
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/repository/c;"
+   ],
+   "keystore.get_key": [
+    "Landroidx/biometric/w;",
+    "Lcom/adjust/sdk/sig/t1;",
+    "Lcom/google/crypto/tink/integration/android/c;",
+    "Lcom/mercadolibre/android/cardform/restyle_andes/viewmodel/h;",
+    "Lcom/mercadolibre/android/local/storage/io/aes/AesMarshmallowIoHandler;",
+    "Lcom/mercadolibre/android/localstorage/internal/a;",
+    "Lcom/mercadolibre/android/localstorage/mmkv/internal/c;",
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/repository/c;",
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/service/d;",
+    "Lcom/mercadolibre/android/security/attestation/attestationPlus/utils/a;",
+    "Lcom/mercadolibre/android/security_two_fa/totpinapp/security/b;",
+    "Lcom/mercadolibre/android/userbiometric/j;"
+   ],
+   "keystore.import": [
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/service/d;",
+    "Lcom/mercadolibre/android/security_two_fa/totpinapp/process/EnrollProcess$complete$1;"
+   ],
+   "keystore.keyinfo": [
+    "Lcom/mercadopago/android/isp/point/commons/utils/tee/c;",
+    "Lcom/mercadopago/android/isp/point/softpos/sdk/ttp/core/utils/keystorecapabilities/b;",
+    "Lutil/k/r/d;",
+    "Lutil/k/v/c;"
+   ],
+   "keystore.load": [
+    "Landroidx/biometric/w;",
+    "Lcom/adjust/sdk/sig/t1;",
+    "Lcom/google/crypto/tink/integration/android/c;",
+    "Lcom/google/crypto/tink/integration/android/e$a;",
+    "Lcom/google/crypto/tink/integration/android/e;",
+    "Lcom/mercadolibre/android/cardform/restyle_andes/viewmodel/h;",
+    "Lcom/mercadolibre/android/local/storage/io/aes/AesMarshmallowIoHandler;",
+    "Lcom/mercadolibre/android/localstorage/internal/a;",
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/repository/c;",
+    "Lcom/mercadolibre/android/security/attestation/attestationPlus/utils/a;",
+    "Lcom/mercadolibre/android/userbiometric/j;",
+    "Lorg/bouncycastle/jcajce/util/ProviderJcaJceHelper;"
+   ],
+   "keystore.set_entry": [
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/service/d;",
+    "Lcom/mercadolibre/android/security_two_fa/totpinapp/process/EnrollProcess$complete$1;",
+    "Lcom/mercadopago/android/isp/point/softpos/sdk/ttp/core/utils/keystorecapabilities/SecurityCapabilityValidator;",
+    "Lcom/sonda/libc2d/j0;",
+    "Lcom/sonda/libc2d/r8;"
+   ],
+   "keystore.spec": [
+    "Landroidx/biometric/w$a;",
+    "Lcom/adjust/sdk/sig/t1;",
+    "Lcom/google/crypto/tink/integration/android/e;",
+    "Lcom/mercadolibre/android/cardform/restyle_andes/viewmodel/h;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/ah/e1$values;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/ap/FVCancellationStep$5$4;",
+    "Lcom/mercadolibre/android/facevalidation/obfuscated/ap/component1$2;",
+    "Lcom/mercadolibre/android/local/storage/io/aes/AesMarshmallowIoHandler;",
+    "Lcom/mercadolibre/android/localstorage/internal/a;",
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/repository/c;",
+    "Lcom/mercadolibre/android/security/attestation/attestationPlus/utils/a;",
+    "Lcom/mercadolibre/android/userbiometric/j;"
+   ],
+   "keystore.strongbox": [
+    "Lcom/mercadopago/android/isp/point/commons/utils/tee/c;",
+    "Lcom/mercadopago/android/isp/point/softpos/sdk/ttp/core/utils/keystorecapabilities/f;"
+   ],
+   "keystore.user_auth": [
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/service/b;",
+    "Lcom/mercadolibre/android/nfcpayments/core/storage/f;",
+    "Lcom/mercadolibre/android/userbiometric/j;",
+    "Lcom/mercadopago/android/isp/point/softpos/sdk/ttp/core/utils/keystorecapabilities/f;"
+   ],
+   "passkey.create": [
+    "Landroidx/credentials/CreatePublicKeyCredentialRequest$a;",
+    "Landroidx/credentials/CreatePublicKeyCredentialRequest;",
+    "Lcom/mercadolibre/android/authpasskeys/passkeys/infrastructure/passkeymanager/enrollmanager/EnrollManager$enrollCredential$2;"
+   ],
+   "rng.securerandom": [
+    "Lcom/google/android/gms/measurement/internal/e3;",
+    "Lcom/google/android/gms/measurement/internal/l8;",
+    "Lcom/google/android/gms/measurement/internal/s9;",
+    "Lcom/google/android/gms/measurement/internal/t9;",
+    "Lcom/mercadolibre/android/local/storage/io/aes/AesMarshmallowIoHandler;",
+    "Lcom/mercadolibre/android/localstorage/internal/a;",
+    "Lcom/mercadolibre/android/loyalty/webview/action/b;",
+    "Lcom/mercadolibre/android/mobile_cryptography/core/infrastructure/encoder/a;",
+    "Lutil/k/ed/a;",
+    "Lutil/k/u/a;",
+    "Lutil/v/rc/a;",
+    "Lutil/w/k/b;"
+   ],
+   "tls.sslcontext_init": [
+    "Lcom/bbpos/bbdevice/ota/m;",
+    "Lcom/bbpos/bbdevice/ota/t;",
+    "Lcom/bbpos/bbdevice/ota/z;",
+    "Lcom/usdk/android/pg;",
+    "Lio/opentelemetry/exporter/internal/http/h;",
+    "Lokhttp3/internal/platform/ConscryptPlatform;",
+    "Lokhttp3/internal/platform/Platform;"
+   ]
+  }
+ },
+ {
+  "package": "com.nu.production",
+  "calls": {
+   "biometric.cryptoobject": {
+    "obfuscated (app or shrunk SDK)": 5
+   },
+   "bytes.pbkdf": {
+    "org.bouncycastle": 10,
+    "com.incode": 1
+   },
+   "bytes.private_from_bytes": {
+    "org.bouncycastle": 8,
+    "com.google": 5,
+    "com.mypinpad": 2,
+    "credoapp.private": 1,
+    "obfuscated (app or shrunk SDK)": 1,
+    "br.com": 1
+   },
+   "bytes.public_from_bytes": {
+    "org.bouncycastle": 12,
+    "org.jmrtd": 9,
+    "com.google": 7,
+    "obfuscated (app or shrunk SDK)": 4,
+    "com.mypinpad": 3,
+    "br.com": 2,
+    "com.facetec": 2,
+    "credoapp.private": 1,
+    "com.incode": 1,
+    "com.withpersona": 1
+   },
+   "bytes.secretkeyspec": {
+    "org.bouncycastle": 59,
+    "obfuscated (app or shrunk SDK)": 26,
+    "org.jmrtd": 5,
+    "com.it_nomads": 5,
+    "ai.luciq": 4,
+    "com.incode": 4,
+    "com.mypinpad": 3,
+    "com.facetec": 2,
+    "com.withpersona": 2,
+    "com.appsflyer": 1
+   },
+   "jca.key_agreement": {
+    "org.jmrtd": 3
+   },
+   "jca.keypair_gen": {
+    "obfuscated (app or shrunk SDK)": 9,
+    "org.jmrtd": 3,
+    "ai.luciq": 2,
+    "org.bouncycastle": 1,
+    "br.com": 1,
+    "com.incognia": 1,
+    "com.it_nomads": 1
+   },
+   "jca.secret_gen": {
+    "obfuscated (app or shrunk SDK)": 7,
+    "com.mypinpad": 5,
+    "com.it_nomads": 2,
+    "ai.luciq": 1,
+    "com.underdog_tech": 1,
+    "credoapp.private": 1,
+    "com.facetec": 1,
+    "com.google": 1,
+    "com.incode": 1,
+    "com.incognia": 1
+   },
+   "keystore.attestation": {
+    "com.mypinpad": 3,
+    "obfuscated (app or shrunk SDK)": 1,
+    "com.incognia": 1
+   },
+   "keystore.get_key": {
+    "com.mypinpad": 17,
+    "obfuscated (app or shrunk SDK)": 12,
+    "ai.luciq": 5,
+    "com.it_nomads": 4,
+    "com.underdog_tech": 1,
+    "br.com": 1,
+    "com.google": 1,
+    "com.incognia": 1,
+    "com.nubank": 1,
+    "com.pichillilorenzo": 1
+   },
+   "keystore.keyinfo": {
+    "obfuscated (app or shrunk SDK)": 7,
+    "com.mypinpad": 5
+   },
+   "keystore.load": {
+    "com.mypinpad": 50,
+    "obfuscated (app or shrunk SDK)": 28,
+    "com.it_nomads": 14,
+    "ai.luciq": 6,
+    "br.com": 4,
+    "com.incode": 4,
+    "com.nubank": 4,
+    "org.bouncycastle": 3,
+    "com.incognia": 3,
+    "com.underdog_tech": 2,
+    "com.appsflyer": 2,
+    "com.google": 2,
+    "com.pichillilorenzo": 2
+   },
+   "keystore.set_entry": {
+    "com.mypinpad": 2,
+    "br.com": 1,
+    "com.nubank": 1
+   },
+   "keystore.spec": {
+    "obfuscated (app or shrunk SDK)": 14,
+    "com.mypinpad": 12,
+    "com.it_nomads": 4,
+    "ai.luciq": 2,
+    "com.incognia": 2,
+    "com.underdog_tech": 1,
+    "com.appsflyer": 1,
+    "com.google": 1
+   },
+   "keystore.strongbox": {
+    "obfuscated (app or shrunk SDK)": 4,
+    "com.it_nomads": 1,
+    "com.mypinpad": 1
+   },
+   "keystore.unlocked_only": {
+    "com.it_nomads": 2
+   },
+   "keystore.user_auth": {
+    "obfuscated (app or shrunk SDK)": 9,
+    "com.it_nomads": 6,
+    "com.mypinpad": 3,
+    "com.incognia": 1
+   },
+   "passkey.create": {
+    "androidx": 1
+   },
+   "rng.securerandom": {
+    "org.bouncycastle": 175,
+    "obfuscated (app or shrunk SDK)": 5,
+    "com.incognia": 5,
+    "com.it_nomads": 5,
+    "com.google.android.gms": 4,
+    "com.withpersona": 3,
+    "ai.luciq": 2,
+    "com.twilio": 2,
+    "com.google": 2,
+    "credoapp.private": 1,
+    "com.mypinpad": 1
+   },
+   "tls.sslcontext_init": {
+    "obfuscated (app or shrunk SDK)": 6,
+    "com.mypinpad": 6,
+    "com.facetec": 1
+   }
+  },
+  "sample_callers": {
+   "biometric.cryptoobject": [
+    "L\u4e39\u4e66/q$b;",
+    "L\u4e39\u4e66/q$c;",
+    "L\u5e99\u4eba/e;"
+   ],
+   "bytes.pbkdf": [
+    "Lcom/incode/welcome_obf/pf;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bc/BcKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/pkcs12/PKCS12KeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/pkcs12/PKCS12PBMAC1KeyStoreSpi;",
+    "Lorg/bouncycastle/jce/PKCS12Util;"
+   ],
+   "bytes.private_from_bytes": [
+    "Lbr/com/nubank/certificates/helpers/KeysHelperKt;",
+    "Lcom/google/android/recaptcha/internal/Dh;",
+    "Lcom/google/android/recaptcha/internal/Y;",
+    "Lcom/google/android/recaptcha/internal/g;",
+    "Lcredoapp/private/ig;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/KeyFactorySpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseWrapCipher;",
+    "Lorg/bouncycastle/jce/ECKeyUtil;",
+    "Lorg/bouncycastle/jce/provider/BrokenJCEBlockCipher;",
+    "L\u68a6\u6c14/b;"
+   ],
+   "bytes.public_from_bytes": [
+    "Lcredoapp/private/v3;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/KeyFactorySpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;",
+    "Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseWrapCipher;",
+    "Lorg/bouncycastle/jce/ECKeyUtil;",
+    "Lorg/bouncycastle/jce/PKCS10CertificationRequest;",
+    "Lorg/bouncycastle/jce/netscape/NetscapeCertRequest;",
+    "Lorg/bouncycastle/jce/provider/BrokenJCEBlockCipher;",
+    "Lorg/bouncycastle/jce/provider/CertPathValidatorUtilities;",
+    "Lorg/bouncycastle/x509/CertPathValidatorUtilities;",
+    "Lorg/jmrtd/Util;",
+    "L\u68a6\u6c14/b;"
+   ],
+   "bytes.secretkeyspec": [
+    "LSeFHhd/JdSECU;",
+    "LSeFHhd/TjAjwD;",
+    "Lai/luciq/library/encryption/StaticKeyProvider;",
+    "Lai/luciq/library/encryption/e;",
+    "Lai/luciq/library/internal/storage/Encryptor;",
+    "Lai/luciq/library/networkv2/authorization/a;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/dh/KeyAgreementSpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/mlkem/MLKEMCipherSpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/mlkem/MLKEMKeyGeneratorSpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseAgreementSpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;",
+    "Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseKeyGenerator;"
+   ],
+   "jca.key_agreement": [
+    "Lorg/jmrtd/protocol/EACCAProtocol;",
+    "Lorg/jmrtd/protocol/PACEProtocol;"
+   ],
+   "jca.keypair_gen": [
+    "LSeFHhd/MkSvRM;",
+    "LSeFHhd/TxQQWK;",
+    "Lai/luciq/library/encryption/e;",
+    "Lai/luciq/library/encryption/iv/b;",
+    "Lbr/com/nubank/certificates/KeyPairGenerator;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/KeyPairGeneratorSpi;",
+    "Lorg/jmrtd/protocol/EACCAProtocol;",
+    "Lorg/jmrtd/protocol/PACEProtocol;",
+    "L\u53f2\u6728/m;",
+    "L\u540d\u9f99/g;",
+    "L\u68a6\u6c14/a;",
+    "L\u68a6\u6c14/b;"
+   ],
+   "jca.secret_gen": [
+    "Lai/luciq/library/encryption/f;",
+    "Lcom/facetec/sdk/aw;",
+    "Lcom/google/android/recaptcha/internal/ma;",
+    "Lcom/incode/welcome_obf/jg;",
+    "Lcom/underdog_tech/pinwheel_android/obf/D;",
+    "Lcredoapp/private/b0;",
+    "L\u4e39\u4e66/q;",
+    "L\u51e4\u7075/c;",
+    "L\u53f2\u4e66/b;",
+    "L\u5bab\u96e8/b;",
+    "L\u68a6\u6c14/b;",
+    "L\u68a6\u7075/h;"
+   ],
+   "keystore.attestation": [
+    "Lcom/incognia/internal/Ld;",
+    "Lcom/mypinpad/tsdk/i/component26$put;",
+    "Lcom/mypinpad/tsdk/i/getTerminalType;",
+    "Lcom/mypinpad/tsdk/j/AccessibilityPinPadTypeHandWritingOnlyType;",
+    "L\u53f2\u6728/m;"
+   ],
+   "keystore.get_key": [
+    "LSeFHhd/TxQQWK;",
+    "Lai/luciq/library/encryption/e;",
+    "Lai/luciq/library/encryption/f;",
+    "Lai/luciq/library/encryption/iv/b;",
+    "Lbr/com/nubank/certificates/CertificatesManagerImpl;",
+    "Lcom/underdog_tech/pinwheel_android/obf/D;",
+    "L\u4e39\u4e66/q;",
+    "L\u53f2\u4e66/b;",
+    "L\u53f2\u6728/m;",
+    "L\u68a6\u6c14/a;",
+    "L\u68a6\u6c14/b;",
+    "L\u68a6\u7075/h;"
+   ],
+   "keystore.keyinfo": [
+    "LSeFHhd/MkSvRM;",
+    "Lcom/mypinpad/tsdk/i/component26$setState;",
+    "Lcom/mypinpad/tsdk/i/setAccessibilityDataSensitive;",
+    "Lcom/mypinpad/tsdk/j/checkPermission;",
+    "L\u53f2\u6728/m;",
+    "L\u68a6\u6c14/b;"
+   ],
+   "keystore.load": [
+    "LSeFHhd/TxQQWK;",
+    "Lai/luciq/library/encryption/e;",
+    "Lai/luciq/library/encryption/f;",
+    "Lai/luciq/library/encryption/iv/b$a;",
+    "Lcom/underdog_tech/pinwheel_android/obf/D;",
+    "Lorg/bouncycastle/jcajce/util/DefaultJcaJceHelper;",
+    "Lorg/bouncycastle/jcajce/util/NamedJcaJceHelper;",
+    "Lorg/bouncycastle/jcajce/util/ProviderJcaJceHelper;",
+    "L\u4e39\u4e66/q;",
+    "L\u51e4\u7075/b;",
+    "L\u68a6\u6c14/e;",
+    "L\u68a6\u7075/h;"
+   ],
+   "keystore.set_entry": [
+    "Lbr/com/nubank/certificates/CertificatesManagerImpl;",
+    "Lcom/mypinpad/tsdk/i/component26$build;",
+    "Lcom/mypinpad/tsdk/i/df;",
+    "Lcom/nubank/android/common/http/auth/certificates/KeyStoreManager;"
+   ],
+   "keystore.spec": [
+    "LSeFHhd/MkSvRM;",
+    "Lai/luciq/library/encryption/f;",
+    "Lai/luciq/library/encryption/iv/b;",
+    "Lcom/appsflyer/AFKeystoreWrapper;",
+    "Lcom/underdog_tech/pinwheel_android/obf/D;",
+    "L\u4e39\u4e66/q$a;",
+    "L\u51e4\u7075/b$a$a;",
+    "L\u51e4\u7075/c;",
+    "L\u53f2\u4e66/b;",
+    "L\u68a6\u6c14/a;",
+    "L\u68a6\u6c14/b;",
+    "L\u68a6\u7075/h;"
+   ],
+   "keystore.strongbox": [
+    "Lcom/it_nomads/fluttersecurestorage/ciphers/h;",
+    "Lcom/mypinpad/tsdk/i/setAccessibilityDataSensitive;",
+    "L\u51e4\u7075/b$a$a$a;",
+    "L\u53f2\u6728/m;",
+    "L\u5e99\u4ed9/b$a$a$a;",
+    "L\u68a6\u6c14/a;"
+   ],
+   "keystore.unlocked_only": [
+    "Lcom/it_nomads/fluttersecurestorage/ciphers/h;"
+   ],
+   "keystore.user_auth": [
+    "Lcom/incognia/internal/Ld;",
+    "Lcom/it_nomads/fluttersecurestorage/ciphers/h;",
+    "Lcom/mypinpad/tsdk/i/getTerminalType;",
+    "Lcom/mypinpad/tsdk/i/setAccessibilityDataSensitive;",
+    "Lcom/mypinpad/tsdk/j/AccessibilityPinPadTypeHandWritingOnlyType;",
+    "L\u51e4\u7075/b$a$a$b;",
+    "L\u51e4\u7075/b$a$a;",
+    "L\u53f2\u4e66/b;",
+    "L\u53f2\u6728/m;",
+    "L\u5e99\u4ed9/b$a$a$b;",
+    "L\u5e99\u4ed9/b$a$a;"
+   ],
+   "passkey.create": [
+    "Landroidx/credentials/playservices/HiddenActivity;"
+   ],
+   "rng.securerandom": [
+    "LSeFHhd/TjAjwD;",
+    "LSeFHhd/TwvOrZ;",
+    "Lai/luciq/library/encryption/e;",
+    "Lai/luciq/library/encryption/iv/b;",
+    "Lcom/twilio/voice/SidUtil;",
+    "Lcredoapp/private/b0;",
+    "Lorg/bouncycastle/crypto/CipherKeyGenerator;",
+    "Lorg/bouncycastle/crypto/commitments/GeneralHashCommitter;",
+    "Lorg/bouncycastle/crypto/commitments/HashCommitter;",
+    "Lorg/bouncycastle/crypto/encodings/OAEPEncoding;",
+    "Lorg/bouncycastle/crypto/encodings/PKCS1Encoding;",
+    "L\u7075\u4e39/c;"
+   ],
+   "tls.sslcontext_init": [
+    "Lcom/facetec/sdk/ql;",
+    "Lcom/mypinpad/tsdk/i/di;",
+    "Lcom/mypinpad/tsdk/i/zi;",
+    "Lcom/mypinpad/tsdk/i/zm;",
+    "Lcom/mypinpad/tsdk/j/vv;",
+    "Lcom/mypinpad/tsdk/j/vz;",
+    "LmijtkD/PRvPLW;",
+    "L\u5f13\u4e66/a;",
+    "L\u6218\u793c/a;",
+    "L\u7075\u836f/d;",
+    "L\u7075\u836f/h;",
+    "L\u7389\u5f13/b;"
+   ]
+  }
+ },
+ {
+  "package": "com.paypal.android.p2pmobile",
+  "calls": {
+   "biometric.cryptoobject": {
+    "androidx": 18,
+    "com.paypal": 1
+   },
+   "bytes.pbkdf": {
+    "org.bouncycastle": 21
+   },
+   "bytes.private_from_bytes": {
+    "com.google.crypto.tink": 14,
+    "org.bouncycastle": 11,
+    "org.jose4j": 4,
+    "com.nimbusds": 2,
+    "com.payair": 1,
+    "com.visa": 1
+   },
+   "bytes.public_from_bytes": {
+    "org.bouncycastle": 30,
+    "com.google.crypto.tink": 20,
+    "com.visa": 7,
+    "obfuscated (app or shrunk SDK)": 7,
+    "org.jose4j": 5,
+    "com.paypal": 4,
+    "com.nimbusds": 3,
+    "com.facetec": 2,
+    "my.com": 1,
+    "com.microblink": 1,
+    "com.miteksystems": 1,
+    "net.idrnd": 1,
+    "com.google.android.play": 1,
+    "com.google.firebase": 1
+   },
+   "bytes.secretkeyspec": {
+    "org.bouncycastle": 90,
+    "com.google.crypto.tink": 35,
+    "com.nimbusds": 28,
+    "org.jose4j": 11,
+    "ai.luciq": 6,
+    "com.paypal": 5,
+    "okio": 5,
+    "util.h": 4,
+    "com.google.common": 4,
+    "com.payair": 4,
+    "com.visa": 2,
+    "com.facetec": 2,
+    "lib.android": 1,
+    "my.com": 1,
+    "net.idrnd": 1,
+    "org.apache": 1,
+    "io.ktor": 1
+   },
+   "jca.key_agreement": {
+    "org.bouncycastle": 6,
+    "com.visa": 2,
+    "org.jose4j": 2,
+    "com.google.crypto.tink": 2,
+    "com.nimbusds": 1
+   },
+   "jca.secret_gen": {
+    "org.bouncycastle": 5,
+    "com.visa": 3,
+    "my.com": 2,
+    "androidx": 2,
+    "com.knotapi": 2,
+    "com.paypal": 2,
+    "financial.atomic": 1,
+    "com.adjust": 1,
+    "com.microblink": 1,
+    "ai.luciq": 1,
+    "com.facetec": 1,
+    "com.google.crypto.tink": 1,
+    "com.izettle": 1
+   },
+   "jetpack.masterkey": {
+    "com.paypal": 2,
+    "androidx": 1,
+    "com.discover": 1
+   },
+   "keystore.attestation": {
+    "com.visa": 2,
+    "com.datadog": 1
+   },
+   "keystore.get_key": {
+    "ai.luciq": 5,
+    "com.paypal": 4,
+    "my.com": 4,
+    "com.payair": 3,
+    "com.nimbusds": 3,
+    "financial.atomic": 1,
+    "com.adjust": 1,
+    "androidx": 1,
+    "com.knotapi": 1,
+    "com.google.crypto.tink": 1,
+    "com.izettle": 1
+   },
+   "keystore.keyinfo": {
+    "com.visa": 2,
+    "com.paypal": 2
+   },
+   "keystore.load": {
+    "com.paypal": 12,
+    "my.com": 10,
+    "ai.luciq": 6,
+    "com.adjust": 6,
+    "androidx": 6,
+    "com.knotapi": 4,
+    "org.bouncycastle": 3,
+    "com.payair": 3,
+    "financial.atomic": 2,
+    "lib.android": 2,
+    "org.jose4j": 2,
+    "com.google.crypto.tink": 2,
+    "com.iovation": 2,
+    "com.izettle": 2
+   },
+   "keystore.set_entry": {
+    "com.nimbusds": 1
+   },
+   "keystore.spec": {
+    "com.visa": 5,
+    "androidx": 3,
+    "com.paypal": 2,
+    "my.com": 2,
+    "ai.luciq": 2,
+    "com.knotapi": 2,
+    "financial.atomic": 1,
+    "com.adjust": 1,
+    "com.datadog": 1,
+    "com.google.crypto.tink": 1,
+    "com.payair": 1,
+    "com.izettle": 1
+   },
+   "keystore.strongbox": {
+    "my.com": 1,
+    "androidx": 1,
+    "com.paypal": 1
+   },
+   "keystore.user_auth": {
+    "androidx": 3,
+    "com.paypal": 2,
+    "com.visa": 2
+   },
+   "passkey.create": {
+    "androidx": 12,
+    "com.paypal": 1
+   },
+   "rng.securerandom": {
+    "com.google.android.gms": 1,
+    "com.paypal": 1
+   },
+   "tink.keyset_android": {
+    "androidx": 3,
+    "com.zettle": 2
+   },
+   "tink.keyset_new": {
+    "com.google.crypto.tink": 3
+   },
+   "tls.sslcontext_init": {
+    "com.datatheorem": 4,
+    "com.izettle": 2,
+    "com.paypal": 2,
+    "com.visa": 1,
+    "lib.android": 1,
+    "my.com": 1,
+    "com.google.android.libraries": 1,
+    "org.bouncycastle": 1,
+    "org.jose4j": 1,
+    "okhttp3": 1,
+    "com.facetec": 1,
+    "com.iovation": 1,
+    "com.microblink": 1,
+    "com.payair": 1
+   }
+  },
+  "sample_callers": {
+   "biometric.cryptoobject": [
+    "Landroidx/biometric/CryptoObjectUtils$Api28Impl;",
+    "Landroidx/biometric/CryptoObjectUtils$Api30Impl;",
+    "Landroidx/biometric/CryptoObjectUtils$Api33Impl;",
+    "Landroidx/biometric/CryptoObjectUtils;",
+    "Landroidx/credentials/provider/utils/CryptoObjectUtils$Api28Impl;",
+    "Landroidx/credentials/provider/utils/CryptoObjectUtils$Api30Impl;",
+    "Lcom/paypal/oslo/feature/identity/biometriclogin/ui/BiometricPromptManager;"
+   ],
+   "bytes.pbkdf": [
+    "Lorg/bouncycastle/cms/jcajce/EnvelopedDataHelper;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bc/BcKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/pkcs12/PKCS12KeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/pkcs12/PKCS12PBMAC1KeyStoreSpi;",
+    "Lorg/bouncycastle/jce/PKCS12Util;",
+    "Lorg/bouncycastle/openssl/jcajce/JceOpenSSLPKCS8DecryptorProviderBuilder$1;",
+    "Lorg/bouncycastle/openssl/jcajce/PEMUtilities;",
+    "Lorg/bouncycastle/pkcs/jcajce/JcePBMac1CalculatorBuilder;",
+    "Lorg/bouncycastle/pkcs/jcajce/JcePKCSPBEInputDecryptorProviderBuilder$1;",
+    "Lorg/bouncycastle/pkcs/jcajce/JcePKCSPBEOutputEncryptorBuilder;",
+    "Lorg/bouncycastle/pkcs/util/PKCS12Util;"
+   ],
+   "bytes.private_from_bytes": [
+    "Lcom/google/crypto/tink/PemKeyType;",
+    "Lcom/google/crypto/tink/signature/internal/MlDsaSignConscrypt;",
+    "Lcom/google/crypto/tink/signature/internal/SlhDsaSignConscrypt;",
+    "Lcom/google/crypto/tink/subtle/PemKeyType;",
+    "Lcom/payair/hce/setExpiryTimestamp;",
+    "Lcom/visa/cbp/DecoderException;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositekem/KeyFactorySpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/KeyFactorySpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/bouncycastle/jce/ECKeyUtil;",
+    "Lorg/bouncycastle/jce/provider/BrokenJCEBlockCipher;"
+   ],
+   "bytes.public_from_bytes": [
+    "Lcom/paypal/oslo/feature/identity/foundation/security/AuthSecureKeyWrapper;",
+    "Lcom/paypal/oslo/feature/taptopay/data/repository/paypal/encryption/JweCardSecurityCodeEncryptor$Companion;",
+    "Lcom/paypal/oslo/feature/wallet/cards/data/repository/encryption/JweFieldEncryptor$Companion;",
+    "Lcom/visa/cbp/getCertFormat;",
+    "Lcom/visa/cbp/sdk/facade/DASServiceManager;",
+    "Leftpos/EFTPOSKernelCallback;",
+    "Ljcb/JCBKernelCallback;",
+    "Lmc/MCKernelCallback;",
+    "Lmy/com/softspace/reader/SSKernelJNIHandler;",
+    "Lorg/bouncycastle/jce/provider/CertPathValidatorUtilities;",
+    "Lpure/PureKernelCallback;",
+    "Lupi/UPIKernelCallback;"
+   ],
+   "bytes.secretkeyspec": [
+    "Lai/luciq/library/encryption/e;",
+    "Lcom/google/common/hash/Hashing;",
+    "Lcom/google/crypto/tink/aead/internal/InsecureNonceChaCha20Poly1305Jce;",
+    "Lcom/paypal/oslo/feature/identity/devicebinding/data/storage/LegacyVeniceTokenDecryptor;",
+    "Lcom/paypal/oslo/feature/verificationcapture/webview/FaceTecIntermediateResultBuilder;",
+    "Lcom/visa/cbp/setOsVersion;",
+    "Llib/android/paypal/com/magnessdk/k;",
+    "Lorg/bouncycastle/jce/provider/BrokenJCEBlockCipher;",
+    "Lutil/h/xy/cs/a;",
+    "Lutil/h/xy/cs/b;",
+    "Lutil/h/xy/ct/ra;",
+    "Lutil/h/xy/da/rb;"
+   ],
+   "jca.key_agreement": [
+    "Lcom/google/crypto/tink/hybrid/internal/X25519Conscrypt;",
+    "Lcom/google/crypto/tink/subtle/EllipticCurves;",
+    "Lcom/nimbusds/jose/crypto/impl/ECDH;",
+    "Lcom/visa/cbp/getDeviceIDType;",
+    "Lcom/visa/cbp/getHeight;",
+    "Lorg/bouncycastle/cms/jcajce/JceKeyAgreeRecipient;",
+    "Lorg/bouncycastle/cms/jcajce/JceKeyAgreeRecipientInfoGenerator;",
+    "Lorg/bouncycastle/cms/jcajce/JceKeyTransRecipient;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositekem/CompositeMLKEMEngine;",
+    "Lorg/bouncycastle/operator/jcajce/JceAsymmetricKeyWrapper;",
+    "Lorg/jose4j/jwe/EcdhKeyAgreementAlgorithm;"
+   ],
+   "jca.secret_gen": [
+    "Lai/luciq/library/encryption/f;",
+    "Lcom/adjust/sdk/sig/v1;",
+    "Lcom/microblink/blinkid/secured/lIIllIIlIl;",
+    "Lcom/visa/cbp/getVtsCerts;",
+    "Lcom/visa/cbp/sdk/facade/util/UtilityFunctions;",
+    "Lcom/visa/cbp/setDate;",
+    "Lfinancial/atomic/transact/Storage;",
+    "Lmy/com/softspace/ssfasstapsdk/internal/keystore/AesKeystoreHandler;",
+    "Lorg/bouncycastle/cert/crmf/jcajce/JceCRMFEncryptorBuilder$CRMFOutputEncryptor;",
+    "Lorg/bouncycastle/cms/jcajce/JceCMSContentEncryptorBuilder;",
+    "Lorg/bouncycastle/cms/jcajce/JceCMSMacCalculatorBuilder$CMSMacCalculator;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositekem/CompositeMLKEMEngine;"
+   ],
+   "jetpack.masterkey": [
+    "Landroidx/security/crypto/MasterKey$Builder$Api23Impl;",
+    "Lcom/discover/mpos/sdk/security/a/b$a;",
+    "Lcom/paypal/oslo/feature/identity/devicebinding/data/storage/LegacyVeniceTokenDecryptor;",
+    "Lcom/paypal/oslo/feature/identity/rememberedlogin/data/storage/migration/VeniceRememberedUserCombinedMigration;"
+   ],
+   "keystore.attestation": [
+    "Lcom/datadog/android/core/internal/SdkFeature$$ExternalSyntheticLambda4;",
+    "Lcom/visa/cbp/setDate;"
+   ],
+   "keystore.get_key": [
+    "Lai/luciq/library/encryption/e;",
+    "Lai/luciq/library/encryption/f;",
+    "Lai/luciq/library/encryption/iv/b;",
+    "Landroidx/biometric/CryptoObjectUtils;",
+    "Lcom/adjust/sdk/sig/v1;",
+    "Lcom/google/crypto/tink/integration/android/AndroidKeystore$AeadImpl;",
+    "Lcom/knotapi/knot/utilities/j;",
+    "Lcom/payair/hce/setScrollBarStyle;",
+    "Lcom/paypal/oslo/feature/identity/devicebinding/data/storage/LegacyVeniceTokenDecryptor;",
+    "Lcom/paypal/oslo/feature/identity/foundation/security/AuthSecureKeyWrapper;",
+    "Lfinancial/atomic/transact/Storage;",
+    "Lmy/com/softspace/ssfasstapsdk/internal/keystore/AesKeystoreHandler;"
+   ],
+   "keystore.keyinfo": [
+    "Lcom/paypal/oslo/core/persistence/encryption/EncryptionManagerImpl;",
+    "Lcom/visa/cbp/sdk/facade/util/UtilityFunctions;",
+    "Lcom/visa/cbp/setDate;"
+   ],
+   "keystore.load": [
+    "Lai/luciq/library/encryption/e;",
+    "Lai/luciq/library/encryption/f;",
+    "Lcom/adjust/sdk/sig/v1;",
+    "Lcom/paypal/oslo/feature/identity/devicebinding/data/storage/LegacyVeniceTokenDecryptor;",
+    "Lcom/paypal/oslo/feature/identity/foundation/security/AuthSecureKeyWrapper;",
+    "Lfinancial/atomic/transact/Storage;",
+    "Llib/android/paypal/com/magnessdk/network/base/g;",
+    "Lmy/com/softspace/ssfasstapsdk/internal/keystore/AesKeystoreHandler;",
+    "Lorg/bouncycastle/jcajce/util/DefaultJcaJceHelper;",
+    "Lorg/bouncycastle/jcajce/util/NamedJcaJceHelper;",
+    "Lorg/bouncycastle/jcajce/util/ProviderJcaJceHelper;",
+    "Lorg/jose4j/http/Get;"
+   ],
+   "keystore.set_entry": [
+    "Lcom/nimbusds/jose/util/X509CertUtils;"
+   ],
+   "keystore.spec": [
+    "Lai/luciq/library/encryption/f;",
+    "Lai/luciq/library/encryption/iv/b;",
+    "Landroidx/biometric/CryptoObjectUtils$Api23Impl;",
+    "Landroidx/security/crypto/MasterKey$Builder$Api23Impl;",
+    "Landroidx/security/crypto/MasterKeys;",
+    "Lcom/adjust/sdk/sig/v1;",
+    "Lcom/paypal/oslo/feature/identity/foundation/security/AuthSecureKeyWrapper;",
+    "Lcom/visa/cbp/getVtsCerts;",
+    "Lcom/visa/cbp/sdk/facade/util/UtilityFunctions;",
+    "Lcom/visa/cbp/setDate;",
+    "Lfinancial/atomic/transact/Storage;",
+    "Lmy/com/softspace/ssfasstapsdk/internal/keystore/AesKeystoreHandler;"
+   ],
+   "keystore.strongbox": [
+    "Landroidx/security/crypto/MasterKey$Builder$Api23Impl$Api28Impl;",
+    "Lcom/paypal/oslo/core/persistence/encryption/EncryptionManagerImpl;",
+    "Lmy/com/softspace/ssfasstapsdk/internal/keystore/AesKeystoreHandler;"
+   ],
+   "keystore.user_auth": [
+    "Landroidx/security/crypto/MasterKey$Builder$Api23Impl$Api30Impl;",
+    "Landroidx/security/crypto/MasterKey$Builder$Api23Impl;",
+    "Lcom/paypal/oslo/feature/identity/foundation/security/AuthSecureKeyWrapper;",
+    "Lcom/visa/cbp/getVtsCerts;"
+   ],
+   "passkey.create": [
+    "Landroidx/credentials/CreatePublicKeyCredentialRequest$Companion;",
+    "Landroidx/credentials/CreatePublicKeyCredentialRequest;",
+    "Landroidx/credentials/playservices/controllers/identityauth/createpublickeycredential/CredentialProviderCreatePublicKeyCredentialController;",
+    "Lcom/paypal/oslo/feature/identity/passkey/management/enrollment/attestation/data/datasource/PasskeyAttestationDataSourceImpl;"
+   ],
+   "rng.securerandom": [
+    "Lcom/google/android/gms/internal/auth-api/zbaw;",
+    "Lcom/paypal/oslo/core/network/graphql/ApolloDbPassphraseProvider$delegate$2;"
+   ],
+   "tink.keyset_android": [
+    "Landroidx/security/crypto/EncryptedFile$Builder;",
+    "Landroidx/security/crypto/EncryptedSharedPreferences;",
+    "Lcom/zettle/sdk/commons/TinkEncryptorImpl;",
+    "Lcom/zettle/sdk/platform/crypto/TinkEncryptorImpl;"
+   ],
+   "tink.keyset_new": [
+    "Lcom/google/crypto/tink/KeysetHandle;",
+    "Lcom/google/crypto/tink/integration/android/AndroidKeysetManager$Builder;"
+   ],
+   "tls.sslcontext_init": [
+    "Lcom/datatheorem/android/trustkit/TrustKit;",
+    "Lcom/datatheorem/android/trustkit/pinning/OkHttp2Helper;",
+    "Lcom/datatheorem/android/trustkit/pinning/OkHttp3Helper;",
+    "Lcom/datatheorem/android/trustkit/reporting/BackgroundReporterTask;",
+    "Lcom/facetec/sdk/oi;",
+    "Lcom/google/android/libraries/places/internal/zzcrh;",
+    "Lcom/visa/cbp/sdk/facade/DASServiceManager$UnsafeOkHttpClient;",
+    "Llib/android/paypal/com/magnessdk/network/base/g;",
+    "Lmy/com/softspace/common/http/OkHttpRestService;",
+    "Lokhttp3/internal/platform/Platform;",
+    "Lorg/bouncycastle/est/jcajce/SSLSocketFactoryCreatorBuilder$1;",
+    "Lorg/jose4j/http/Get;"
+   ]
+  }
+ },
+ {
+  "package": "com.revolut.revolut",
+  "calls": {
+   "biometric.cryptoobject": {
+    "androidx": 12,
+    "obfuscated (app or shrunk SDK)": 2
+   },
+   "bytes.pbkdf": {
+    "org.bouncycastle": 10
+   },
+   "bytes.private_from_bytes": {
+    "org.bouncycastle": 8,
+    "obfuscated (app or shrunk SDK)": 3
+   },
+   "bytes.public_from_bytes": {
+    "org.bouncycastle": 12,
+    "org.jmrtd": 9,
+    "obfuscated (app or shrunk SDK)": 2
+   },
+   "bytes.secretkeyspec": {
+    "org.bouncycastle": 59,
+    "obfuscated (app or shrunk SDK)": 22,
+    "org.jmrtd": 5,
+    "com.google.common": 4,
+    "androidx": 2,
+    "com.appsflyer": 1,
+    "com.onfido": 1
+   },
+   "jca.key_agreement": {
+    "org.jmrtd": 3,
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "jca.keypair_gen": {
+    "org.jmrtd": 3,
+    "obfuscated (app or shrunk SDK)": 3,
+    "org.ejbca": 2,
+    "org.bouncycastle": 1,
+    "com.fourthline": 1,
+    "com.revolut": 1
+   },
+   "jca.secret_gen": {
+    "androidx": 2,
+    "obfuscated (app or shrunk SDK)": 2,
+    "com.fourthline": 1
+   },
+   "jetpack.masterkey": {
+    "androidx": 1,
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.get_key": {
+    "obfuscated (app or shrunk SDK)": 3,
+    "com.fourthline": 2,
+    "androidx": 1,
+    "com.revolut": 1
+   },
+   "keystore.keyinfo": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.load": {
+    "obfuscated (app or shrunk SDK)": 16,
+    "androidx": 6,
+    "com.fourthline": 4,
+    "ch.qos": 3,
+    "org.bouncycastle": 3,
+    "com.revolut": 3,
+    "com.appsflyer": 2
+   },
+   "keystore.set_entry": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.spec": {
+    "androidx": 3,
+    "obfuscated (app or shrunk SDK)": 3,
+    "com.fourthline": 2,
+    "com.appsflyer": 1,
+    "com.revolut": 1
+   },
+   "keystore.strongbox": {
+    "com.fourthline": 1,
+    "androidx": 1,
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.unlocked_only": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.user_auth": {
+    "obfuscated (app or shrunk SDK)": 5,
+    "androidx": 2
+   },
+   "passkey.create": {
+    "androidx": 4,
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "rng.securerandom": {
+    "org.bouncycastle": 175,
+    "obfuscated (app or shrunk SDK)": 7,
+    "com.google.android.gms": 4,
+    "androidx": 1,
+    "com.fourthline": 1,
+    "com.github": 1
+   },
+   "tls.sslcontext_init": {
+    "obfuscated (app or shrunk SDK)": 5,
+    "ch.qos": 1,
+    "com.fourthline": 1,
+    "okhttp3": 1
+   }
+  },
+  "sample_callers": {
+   "biometric.cryptoobject": [
+    "Landroidx/biometric/CryptoObjectUtils$Api28Impl;",
+    "Landroidx/biometric/CryptoObjectUtils$Api30Impl;",
+    "Landroidx/biometric/CryptoObjectUtils;",
+    "Lkjg;"
+   ],
+   "bytes.pbkdf": [
+    "Lorg/bouncycastle/jcajce/provider/keystore/bc/BcKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/pkcs12/PKCS12KeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/pkcs12/PKCS12PBMAC1KeyStoreSpi;",
+    "Lorg/bouncycastle/jce/PKCS12Util;"
+   ],
+   "bytes.private_from_bytes": [
+    "Lcwp0;",
+    "Ld5l3;",
+    "Lhix0;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/KeyFactorySpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseWrapCipher;",
+    "Lorg/bouncycastle/jce/ECKeyUtil;",
+    "Lorg/bouncycastle/jce/provider/BrokenJCEBlockCipher;"
+   ],
+   "bytes.public_from_bytes": [
+    "Lnc51;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/KeyFactorySpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;",
+    "Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseWrapCipher;",
+    "Lorg/bouncycastle/jce/ECKeyUtil;",
+    "Lorg/bouncycastle/jce/PKCS10CertificationRequest;",
+    "Lorg/bouncycastle/jce/netscape/NetscapeCertRequest;",
+    "Lorg/bouncycastle/jce/provider/BrokenJCEBlockCipher;",
+    "Lorg/bouncycastle/jce/provider/CertPathValidatorUtilities;",
+    "Lorg/bouncycastle/x509/CertPathValidatorUtilities;",
+    "Lorg/jmrtd/Util;",
+    "Lorg/jmrtd/cert/CardVerifiableCertificate;"
+   ],
+   "bytes.secretkeyspec": [
+    "Landroidx/media3/datasource/cache/CachedContentIndex$LegacyStorage;",
+    "Lcom/appsflyer/internal/AFb1mSDK;",
+    "Ln363;",
+    "Lny3;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/dh/KeyAgreementSpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/mlkem/MLKEMCipherSpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/mlkem/MLKEMKeyGeneratorSpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseAgreementSpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bc/BcKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseKeyGenerator;",
+    "Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseSecretKeyFactory;"
+   ],
+   "jca.key_agreement": [
+    "Lewp0;",
+    "Lorg/jmrtd/protocol/EACCAProtocol;",
+    "Lorg/jmrtd/protocol/PACEProtocol;"
+   ],
+   "jca.keypair_gen": [
+    "Lceu;",
+    "Lcom/fourthline/orca/internal/u21;",
+    "Lcom/revolut/feature/apm/core/impl/crypto/a;",
+    "Lewp0;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/KeyPairGeneratorSpi;",
+    "Lorg/ejbca/cvc/example/GenerateCert;",
+    "Lorg/ejbca/cvc/example/GenerateRequest;",
+    "Lorg/jmrtd/protocol/EACCAProtocol;",
+    "Lorg/jmrtd/protocol/PACEProtocol;",
+    "Lytx2;"
+   ],
+   "jca.secret_gen": [
+    "Landroidx/biometric/CryptoObjectUtils;",
+    "Landroidx/security/crypto/MasterKeys;",
+    "Lcom/fourthline/orca/internal/t40;",
+    "Ldo7;",
+    "Lewp0;"
+   ],
+   "jetpack.masterkey": [
+    "Landroidx/security/crypto/MasterKey$Builder$Api23Impl;",
+    "Lnts3;"
+   ],
+   "keystore.get_key": [
+    "Landroidx/biometric/CryptoObjectUtils;",
+    "Lco7;",
+    "Lcom/fourthline/orca/internal/t40;",
+    "Lcom/fourthline/orca/internal/u21;",
+    "Lcom/revolut/feature/apm/core/impl/crypto/ApmKeyGenerator;",
+    "Llhg1;",
+    "Loys3;"
+   ],
+   "keystore.keyinfo": [
+    "Lom7;"
+   ],
+   "keystore.load": [
+    "La0t3;",
+    "Landroidx/biometric/CryptoObjectUtils;",
+    "Landroidx/security/crypto/MasterKey;",
+    "Lc35;",
+    "Lch/qos/logback/core/net/ssl/KeyStoreFactoryBean;",
+    "Lcom/fourthline/orca/internal/t40;",
+    "Lcom/fourthline/orca/internal/u21;",
+    "Lorg/bouncycastle/jcajce/util/DefaultJcaJceHelper;",
+    "Lorg/bouncycastle/jcajce/util/NamedJcaJceHelper;",
+    "Lorg/bouncycastle/jcajce/util/ProviderJcaJceHelper;",
+    "Loys3;",
+    "Lzl5;"
+   ],
+   "keystore.set_entry": [
+    "Lhix0;"
+   ],
+   "keystore.spec": [
+    "Landroidx/biometric/CryptoObjectUtils$Api23Impl;",
+    "Landroidx/security/crypto/MasterKey$Builder$Api23Impl;",
+    "Landroidx/security/crypto/MasterKeys;",
+    "Lceu;",
+    "Lcom/appsflyer/AFKeystoreWrapper;",
+    "Lcom/fourthline/orca/internal/t40;",
+    "Lcom/fourthline/orca/internal/u21;",
+    "Lcom/revolut/feature/apm/core/impl/crypto/a;",
+    "Ldo7;",
+    "Lytx2;"
+   ],
+   "keystore.strongbox": [
+    "Landroidx/security/crypto/MasterKey$Builder$Api23Impl$Api28Impl;",
+    "Lcom/fourthline/orca/internal/u21;",
+    "Lytx2;"
+   ],
+   "keystore.unlocked_only": [
+    "Lytx2;"
+   ],
+   "keystore.user_auth": [
+    "Lah;",
+    "Landroidx/security/crypto/MasterKey$Builder$Api23Impl;",
+    "Lceu;",
+    "Ly0a0;",
+    "Lytx2;"
+   ],
+   "passkey.create": [
+    "Landroidx/credentials/CreatePublicKeyCredentialRequest;",
+    "Landroidx/credentials/playservices/HiddenActivity;",
+    "Lvn11;"
+   ],
+   "rng.securerandom": [
+    "Landroidx/media3/datasource/cache/CachedContentIndex$LegacyStorage;",
+    "Ln363;",
+    "Lny3;",
+    "Lorg/bouncycastle/crypto/encodings/PKCS1Encoding;",
+    "Lorg/bouncycastle/crypto/generators/SLHDSAKeyPairGenerator;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/compositesignatures/SignatureSpi;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/rsa/CustomPKCS1Encoding;",
+    "Lorg/bouncycastle/jcajce/provider/drbg/DRBG$Default;",
+    "Lorg/bouncycastle/jcajce/provider/drbg/DRBG$NonceAndIV;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bc/BcKeyStoreSpi$BouncyCastleStore;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bc/BcKeyStoreSpi$StoreEntry;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bc/BcKeyStoreSpi;"
+   ],
+   "tls.sslcontext_init": [
+    "Lch/qos/logback/core/net/ssl/SSLContextFactoryBean;",
+    "Lcj53;",
+    "Lcom/fourthline/orca/internal/rz;",
+    "Ldtv1;",
+    "Lii72;",
+    "Lokhttp3/OkHttpClient;"
+   ]
+  }
+ },
+ {
+  "package": "com.santander.app",
+  "calls": {
+   "biometric.cryptoobject": {
+    "androidx": 16,
+    "com.gruposantander": 2
+   },
+   "bytes.pbkdf": {
+    "org.bouncycastle": 16,
+    "org.spongycastle": 13,
+    "com.santander": 1,
+    "com.gruposantander": 1,
+    "br.com": 1
+   },
+   "bytes.private_from_bytes": {
+    "org.spongycastle": 8,
+    "org.bouncycastle": 7,
+    "org.jose4j": 4,
+    "com.nimbusds": 2,
+    "io.unico": 2,
+    "vc.com": 2,
+    "app:com.santander.app": 1,
+    "okhttp3": 1,
+    "br.com": 1,
+    "com.google.android.gms": 1
+   },
+   "bytes.public_from_bytes": {
+    "org.bouncycastle": 26,
+    "org.spongycastle": 23,
+    "com.shield": 5,
+    "org.jose4j": 5,
+    "obfuscated (app or shrunk SDK)": 4,
+    "com.nimbusds": 3,
+    "io.unico": 3,
+    "br.com": 2,
+    "app:com.santander.app": 2,
+    "vc.com": 2,
+    "com.microsoft": 1,
+    "com.google.android.gms": 1,
+    "com.google.android.play": 1,
+    "com.google.firebase": 1
+   },
+   "bytes.secretkeyspec": {
+    "org.bouncycastle": 69,
+    "org.spongycastle": 37,
+    "com.nimbusds": 28,
+    "br.com": 21,
+    "obfuscated (app or shrunk SDK)": 19,
+    "org.jose4j": 11,
+    "com.santander": 6,
+    "io.unico": 5,
+    "okio": 5,
+    "com.google.common": 4,
+    "app:com.santander.app": 3,
+    "com.shield": 2,
+    "androidx": 2,
+    "io.ktor": 1,
+    "org.apache": 1,
+    "com.gruposantander": 1,
+    "com.biocatch": 1,
+    "com.google.android.gms": 1,
+    "com.iproov": 1
+   },
+   "jca.key_agreement": {
+    "org.bouncycastle": 5,
+    "org.spongycastle": 3,
+    "org.jose4j": 2,
+    "br.com": 1,
+    "com.nimbusds": 1,
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "jca.keypair_gen": {
+    "vc.com": 5,
+    "br.com": 4,
+    "com.nimbusds": 4,
+    "app:com.santander.app": 4,
+    "org.jose4j": 3,
+    "com.gruposantander": 2,
+    "org.bouncycastle": 2,
+    "com.santander": 1,
+    "okhttp3": 1,
+    "org.spongycastle": 1,
+    "obfuscated (app or shrunk SDK)": 1,
+    "com.biocatch": 1,
+    "com.google.android.gms": 1
+   },
+   "jca.secret_gen": {
+    "org.bouncycastle": 4,
+    "org.spongycastle": 3,
+    "app:com.santander.app": 3,
+    "br.com": 2,
+    "com.biocatch": 2,
+    "com.shield": 2,
+    "com.santander": 1,
+    "com.gruposantander": 1,
+    "androidx": 1
+   },
+   "keystore.get_key": {
+    "app:com.santander.app": 11,
+    "br.com": 6,
+    "com.santander": 6,
+    "vc.com": 4,
+    "com.gruposantander": 3,
+    "com.nimbusds": 3,
+    "com.iproov": 2,
+    "com.biocatch": 1,
+    "androidx": 1
+   },
+   "keystore.keyinfo": {
+    "com.iproov": 2
+   },
+   "keystore.load": {
+    "app:com.santander.app": 21,
+    "br.com": 20,
+    "vc.com": 8,
+    "com.gruposantander": 6,
+    "com.biocatch": 4,
+    "com.santander": 4,
+    "org.bouncycastle": 3,
+    "com.santanderempresas": 2,
+    "io.unico": 2,
+    "obfuscated (app or shrunk SDK)": 2,
+    "okhttp3": 2,
+    "org.jose4j": 2,
+    "androidx": 2,
+    "com.iproov": 2
+   },
+   "keystore.set_entry": {
+    "com.nimbusds": 1,
+    "okhttp3": 1
+   },
+   "keystore.spec": {
+    "vc.com": 3,
+    "app:com.santander.app": 3,
+    "br.com": 2,
+    "com.biocatch": 2,
+    "com.gruposantander": 2,
+    "com.santander": 1,
+    "androidx": 1,
+    "com.iproov": 1
+   },
+   "keystore.strongbox": {
+    "obfuscated (app or shrunk SDK)": 1
+   },
+   "keystore.user_auth": {
+    "com.gruposantander": 1,
+    "br.com": 1,
+    "app:com.santander.app": 1
+   },
+   "passkey.create": {
+    "androidx": 11,
+    "com.ownid": 3,
+    "com.gruposantander": 1
+   },
+   "rng.securerandom": {
+    "org.bouncycastle": 166,
+    "org.spongycastle": 77,
+    "com.nimbusds": 6,
+    "br.com": 5,
+    "obfuscated (app or shrunk SDK)": 4,
+    "com.google.android.gms": 4,
+    "com.santander": 3,
+    "app:com.santander.app": 2,
+    "com.shield": 2,
+    "io.ktor": 2,
+    "org.jose4j": 2,
+    "com.rsa": 1,
+    "kotlin": 1,
+    "com.gruposantander": 1,
+    "androidx": 1,
+    "com.dynatrace": 1
+   },
+   "tls.sslcontext_init": {
+    "br.com": 7,
+    "obfuscated (app or shrunk SDK)": 3,
+    "app:com.santander.app": 2,
+    "okhttp3": 2,
+    "com.microsoft": 1,
+    "com.santanderempresas": 1,
+    "com.squareup": 1,
+    "org.bouncycastle": 1,
+    "org.jose4j": 1,
+    "com.gruposantander": 1,
+    "com.facebook": 1,
+    "com.dynatrace": 1
+   }
+  },
+  "sample_callers": {
+   "biometric.cryptoobject": [
+    "Landroidx/biometric/CryptoObjectUtils$Api28Impl;",
+    "Landroidx/biometric/CryptoObjectUtils$Api30Impl;",
+    "Landroidx/biometric/CryptoObjectUtils;",
+    "Landroidx/credentials/provider/utils/CryptoObjectUtils$Api28Impl;",
+    "Landroidx/credentials/provider/utils/CryptoObjectUtils$Api30Impl;",
+    "Lcom/gruposantander/modelbank/android/feature/security/br/common/presentation/ui/SanBrBiometricPromptFlyWeight;",
+    "Lcom/gruposantander/product/android/feature/security/common/device/presentation/ui/BiometricPromptFlyweight;"
+   ],
+   "bytes.pbkdf": [
+    "Lorg/bouncycastle/cms/jcajce/EnvelopedDataHelper;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bc/BcKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/pkcs12/PKCS12KeyStoreSpi;",
+    "Lorg/bouncycastle/jce/PKCS12Util;",
+    "Lorg/bouncycastle/openssl/jcajce/PEMUtilities;",
+    "Lorg/bouncycastle/pkcs/jcajce/JcePBMac1CalculatorBuilder;",
+    "Lorg/bouncycastle/pkcs/jcajce/JcePKCSPBEInputDecryptorProviderBuilder$1;",
+    "Lorg/bouncycastle/pkcs/jcajce/JcePKCSPBEOutputEncryptorBuilder;",
+    "Lorg/spongycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/spongycastle/jce/PKCS12Util;",
+    "Lorg/spongycastle/openssl/jcajce/PEMUtilities;"
+   ],
+   "bytes.private_from_bytes": [
+    "Lcom/nimbusds/jose/jwk/ECKey;",
+    "Lcom/nimbusds/jose/jwk/RSAKey;",
+    "Lcom/santander/app/util/security/RSACipher;",
+    "Lio/unico/internal/component10sdk_9_2_0_serverBasedRelease;",
+    "Lio/unico/internal/getRulesFileNamesdk_9_2_0_serverBasedRelease;",
+    "Lokhttp3/tls/HeldCertificate$Companion;",
+    "Lorg/bouncycastle/jcajce/provider/asymmetric/util/BaseCipherSpi;",
+    "Lorg/bouncycastle/jcajce/provider/keystore/bcfks/BcFKSKeyStoreSpi;",
+    "Lorg/bouncycastle/jcajce/provider/symmetric/util/BaseWrapCipher;",
+    "Lorg/bouncycastle/jce/ECKeyUtil;",
+    "Lorg/bouncycastle/jce/provider/BrokenJCEBlockCipher;",
+    "Lorg/bouncycastle/openssl/jcajce/JcaPEMKeyConverter;"
+   ],
+   "bytes.public_from_bytes": [
+    "Lbr/com/santander/dlcrypto/DLCrypto;",
+    "Lcom/microsoft/codepush/react/CodePushUpdateUtils;",
+    "Lcom/nimbusds/jose/jwk/ECKey;",
+    "Lcom/nimbusds/jose/jwk/PEMEncodedKeyParser;",
+    "Lcom/nimbusds/jose/jwk/RSAKey;",
+    "Lcom/santander/app/util/security/RSACipher;",
+    "Lcom/shield/ptr/internal/c;",
+    "Lcom/shield/ptr/m/a;",
+    "Lcom/shield/ptr/n/a;",
+    "Lcom/shield/ptr/o/a;",
+    "Lio/unico/internal/cRemoveSectionShared;",
+    "Lorg/bouncycastle/x509/CertPathValidatorUtilities;"
+   ],
+   "bytes.secretkeyspec": [
+    "Lbr/com/santander/dlcrypto/DLCrypto;",
+    "Lbr/com/santander/sdd/domain/SimpleIdentifiers;",
+    "Lbr/com/santander/sddbcx/crypto/BxCrypto;",
+    "Lbr/com/santander/security/cryptography/AESCipher;",
+    "Lbr/com/santander/syncstorage/domain/security/Cryptographer;",
+    "Lcom/nimbusds/jose/crypto/impl/AESCBC;",
+    "Lcom/nimbusds/jose/crypto/impl/AESGCMKW;",
+    "Lcom/nimbusds/jose/crypto/impl/LegacyConcatKDF;",
+    "Lcom/nimbusds/jose/crypto/impl/PBKDF2;",
+    "Lcom/nimbusds/jose/crypto/impl/RSA1_5;",
+    "Lcom/nimbusds/jose/crypto/impl/RSA_OAEP;",
+    "Lcom/nimbusds/jose/crypto/impl/RSA_OAEP_SHA2;"
+   ],
+   "jca.key_agreement": [
+    "Lbr/com/santander/dlcrypto/DLCrypto;",
+    "Lcom/nimbusds/jose/crypto/impl/ECDH;",
+    "Lorg/bouncycastle/cms/jcajce/JceKeyAgreeRecipient;",
+    "Lorg/bouncycastle/cms/jcajce/JceKeyAgreeRecipientInfoGenerator;",
+    "Lorg/bouncycastle/cms/jcajce/JceKeyTransRecipient;",
+    "Lorg/bouncycastle/operator/jcajce/JceAsymmetricKeyWrapper;",
+    "Lorg/jose4j/jwe/EcdhKeyAgreementAlgorithm;",
+    "Lorg/spongycastle/cms/jcajce/JceKeyAgreeRecipient;",
+    "Lorg/spongycastle/cms/jcajce/JceKeyAgreeRecipientInfoGenerator;",
+    "Luz/ss/e;"
+   ],
+   "jca.keypair_gen": [
+    "Lbr/com/santander/dlcrypto/DLCrypto;",
+    "Lbr/com/santander/sddbcx/crypto/BxCrypto;",
+    "Lbr/com/santander/syncstorage/domain/security/Cryptographer;",
+    "Lcom/gruposantander/platform/android/gscore/storage/security/encryption/RSAEncryption;",
+    "Lcom/nimbusds/jose/crypto/ECDH1PUEncrypter;",
+    "Lcom/nimbusds/jose/crypto/ECDHEncrypter;",
+    "Lcom/nimbusds/jose/jwk/gen/ECKeyGenerator;",
+    "Lcom/nimbusds/jose/jwk/gen/RSAKeyGenerator;",
+    "Lcom/santander/app/util/security/Cryptographer;",
+    "Lcom/santander/app/util/security/RSACipher;",
+    "Lcom/santander/ssaauth/security/generators/AndroidRSAKeyPairGenerator;",
+    "Lokhttp3/tls/HeldCertificate$Builder;"
+   ],
+   "jca.secret_gen": [
+    "Lbr/com/santander/security/cryptography/AESCipher;",
+    "Lcom/biocatch/client/android/sdk/storage/secure/storage/StrongBoxStorage;",
+    "Lcom/santander/app/global/coexistence/cache/crypto/LoginCacheCipher;",
+    "Lcom/santander/ssaauth/security/generators/AndroidAESKeyGenerator;",
+    "Lcom/shield/ptr/internal/c;",
+    "Lorg/bouncycastle/cert/crmf/jcajce/JceCRMFEncryptorBuilder$CRMFOutputEncryptor;",
+    "Lorg/bouncycastle/cms/jcajce/JceCMSContentEncryptorBuilder$CMSAuthOutputEncryptor;",
+    "Lorg/bouncycastle/cms/jcajce/JceCMSContentEncryptorBuilder$CMSOutputEncryptor;",
+    "Lorg/bouncycastle/cms/jcajce/JceCMSMacCalculatorBuilder$CMSMacCalculator;",
+    "Lorg/spongycastle/cert/crmf/jcajce/JceCRMFEncryptorBuilder$CRMFOutputEncryptor;",
+    "Lorg/spongycastle/cms/jcajce/JceCMSContentEncryptorBuilder$CMSOutputEncryptor;",
+    "Lorg/spongycastle/cms/jcajce/JceCMSMacCalculatorBuilder$CMSMacCalculator;"
+   ],
+   "keystore.get_key": [
+    "Lbr/com/santander/security/cryptography/Cryptographer;",
+    "Lbr/com/santander/syncstorage/domain/security/Cryptographer;",
+    "Lcom/biocatch/client/android/sdk/storage/secure/storage/SecureStorageBase;",
+    "Lcom/gruposantander/platform/android/gscore/storage/security/encryption/RSAEncryption;",
+    "Lcom/nimbusds/jose/jwk/ECKey;",
+    "Lcom/nimbusds/jose/jwk/OctetSequenceKey;",
+    "Lcom/nimbusds/jose/jwk/RSAKey;",
+    "Lcom/santander/app/util/encryptation/KeytoreDescriptationAsyncTask;",
+    "Lcom/santander/app/util/security/Cryptographer;",
+    "Lvc/com/esfera/sdk/v1/security/RSA;",
+    "Lvc/com/esfera/sdk/v1/security/XRsa;",
+    "Lvc/com/esfera/sdk/v1/security/securestorage/KeystoreTool;"
+   ],
+   "keystore.keyinfo": [
+    "Lcom/iproov/sdk/core/void/a;",
+    "Lcom/iproov/sdk/core/void/if;"
+   ],
+   "keystore.load": [
+    "Lbr/com/santander/sddbcx/http/BxTls;",
+    "Lbr/com/santander/security/cryptography/AESCipher;",
+    "Lbr/com/santander/security/cryptography/Cryptographer;",
+    "Lbr/com/santander/syncstorage/domain/security/Cryptographer;",
+    "Lcom/biocatch/client/android/sdk/backend/communication/http/HttpClient;",
+    "Lcom/biocatch/client/android/sdk/storage/secure/providers/DefaultKeyStoreProvider;",
+    "Lcom/gruposantander/platform/android/gscore/storage/security/encryption/RSAEncryption;",
+    "Lcom/santander/app/util/pinning/PinningConfig;",
+    "Lcom/santander/app/util/security/Cryptographer;",
+    "Lcom/santanderempresas/commonssdk/connector/EnvironmentKt;",
+    "Lh/c/m;",
+    "Lio/unico/internal/generateSignedPayloaddefault;"
+   ],
+   "keystore.set_entry": [
+    "Lcom/nimbusds/jose/util/X509CertUtils;",
+    "Lokhttp3/tls/internal/TlsUtil;"
+   ],
+   "keystore.spec": [
+    "Landroidx/biometric/CryptoObjectUtils$Api23Impl;",
+    "Lbr/com/santander/investcore/shared/commons/view/FingerprintCheck;",
+    "Lbr/com/santander/security/cryptography/AESCipher;",
+    "Lcom/biocatch/client/android/sdk/storage/secure/storage/KeyStoreStorage;",
+    "Lcom/biocatch/client/android/sdk/storage/secure/storage/StrongBoxStorage;",
+    "Lcom/gruposantander/platform/android/gscore/storage/security/GSKeyStoreImpl;",
+    "Lcom/gruposantander/platform/android/gscore/storage/security/encryption/AESEncryption;",
+    "Lcom/santander/app/global/coexistence/cache/crypto/LoginCacheCipher;",
+    "Lcom/santander/ssaauth/security/generators/AndroidAESKeyGenerator;",
+    "Lvc/com/esfera/sdk/v1/security/RSA;",
+    "Lvc/com/esfera/sdk/v1/security/XRsa;",
+    "Lvc/com/esfera/sdk/v1/security/securestorage/KeystoreTool;"
+   ],
+   "keystore.strongbox": [
+    "Lud/a;"
+   ],
+   "keystore.user_auth": [
+    "Lbr/com/santander/investcore/shared/commons/view/FingerprintCheck;",
+    "Lcom/gruposantander/platform/android/gscore/storage/security/GSKeyStoreImpl;",
+    "Lcom/santander/app/biometric/auth/BiometricSecretKeyGenerator;"
+   ],
+   "passkey.create": [
+    "Landroidx/credentials/CreatePublicKeyCredentialRequest$Companion;",
+    "Landroidx/credentials/CreatePublicKeyCredentialRequest;",
+    "Landroidx/credentials/playservices/HiddenActivity;",
+    "Lcom/gruposantander/platform/android/security/credentialmanager/GoogleCredentialManagerImpl;",
+    "Lcom/ownid/sdk/internal/feature/enrollment/OwnIdEnrollmentFeatureImpl;",
+    "Lcom/ownid/sdk/internal/feature/nativeflow/steps/fido/FidoRegisterAuthStep;",
+    "Lcom/ownid/sdk/internal/feature/webbridge/handler/OwnIdWebViewBridgeFido;"
+   ],
+   "rng.securerandom": [
+    "Lbr/com/santander/modulo/deviceinfo/ApplicationKeyKt;",
+    "Lbr/com/santander/sddbcx/crypto/BxCrypto;",
+    "Lbr/com/santander/sddbcx/util/BxUuid;",
+    "Lbr/com/santander/security/cryptography/AESCipher;",
+    "Lorg/bouncycastle/pqc/crypto/crystals/kyber/KyberEngine;",
+    "Lorg/bouncycastle/pqc/crypto/falcon/FalconNIST;",
+    "Lorg/bouncycastle/pqc/crypto/frodo/FrodoEngine;",
+    "Lorg/bouncycastle/pqc/crypto/gemss/Pointer;",
+    "Lorg/bouncycastle/pqc/crypto/lms/HSS;",
+    "Lorg/bouncycastle/pqc/crypto/newhope/NewHope;",
+    "Lorg/bouncycastle/pqc/crypto/ntruprime/Utils;",
+    "Lorg/bouncycastle/pqc/crypto/picnic/PicnicEngine;"
+   ],
+   "tls.sslcontext_init": [
+    "Lbr/com/santander/sddbcx/http/BxTls;",
+    "Lcom/gruposantander/platform/android/gscore/network/client/http/GSPlatformHttpClient;",
+    "Lcom/microsoft/codepush/react/TLSSocketFactory;",
+    "Lcom/santander/app/util/pinning/PinningConfig;",
+    "Lcom/santanderempresas/commonssdk/connector/EnvironmentKt;",
+    "Lcom/squareup/okhttp/OkHttpClient;",
+    "Lh/c/l;",
+    "Lokhttp3/internal/platform/Platform;",
+    "Lokhttp3/tls/HandshakeCertificates;",
+    "Lorg/bouncycastle/est/jcajce/SSLSocketFactoryCreatorBuilder$1;",
+    "Lorg/jose4j/http/Get;",
+    "Lzm/\u086c\u1ac5;"
+   ]
+  }
+ },
+ {
+  "package": "org.thoughtcrime.securesms",
+  "calls": {
+   "biometric.cryptoobject": {
+    "androidx": 4
+   },
+   "bytes.pbkdf": {
+    "app:org.thoughtcrime.securesms": 2
+   },
+   "bytes.private_from_bytes": {
+    "org.conscrypt": 2,
+    "okhttp3": 1
+   },
+   "bytes.public_from_bytes": {
+    "org.conscrypt": 3,
+    "androidx": 1,
+    "com.google.firebase": 1
+   },
+   "bytes.secretkeyspec": {
+    "app:org.thoughtcrime.securesms": 21,
+    "org.signal": 16,
+    "org.whispersystems": 11,
+    "org.conscrypt": 8,
+    "kotlin": 4,
+    "com.airbnb": 1
+   },
+   "jca.secret_gen": {
+    "app:org.thoughtcrime.securesms": 2,
+    "androidx": 1,
+    "org.signal": 1
+   },
+   "keystore.get_key": {
+    "org.conscrypt": 2,
+    "androidx": 1,
+    "org.signal": 1
+   },
+   "keystore.load": {
+    "org.conscrypt": 9,
+    "org.signal": 4,
+    "org.rustls": 4,
+    "androidx": 2,
+    "com.mobilecoin": 2,
+    "okhttp3": 2,
+    "org.whispersystems": 2
+   },
+   "keystore.set_entry": {
+    "okhttp3": 1
+   },
+   "keystore.spec": {
+    "androidx": 1,
+    "org.signal": 1
+   },
+   "libsignal.ec_keypair": {
+    "app:org.thoughtcrime.securesms": 7,
+    "org.signal": 2
+   },
+   "libsignal.kem_keypair": {
+    "app:org.thoughtcrime.securesms": 1
+   },
+   "passkey.create": {
+    "org.signal": 1
+   },
+   "rng.securerandom": {
+    "org.signal": 41,
+    "org.whispersystems": 6,
+    "org.conscrypt": 5,
+    "app:org.thoughtcrime.securesms": 4,
+    "com.airbnb": 2,
+    "androidx": 1,
+    "kotlin": 1,
+    "com.google.android.gms": 1,
+    "com.mobilecoin": 1
+   },
+   "tls.sslcontext_init": {
+    "org.signal": 3,
+    "org.whispersystems": 3,
+    "okhttp3": 2,
+    "app:org.thoughtcrime.securesms": 2,
+    "com.mobilecoin": 1,
+    "io.grpc": 1
+   }
+  },
+  "sample_callers": {
+   "biometric.cryptoobject": [
+    "Landroidx/biometric/CryptoObjectUtils$Api28Impl;",
+    "Landroidx/biometric/CryptoObjectUtils$Api30Impl;"
+   ],
+   "bytes.pbkdf": [
+    "Lorg/thoughtcrime/securesms/crypto/MasterSecretUtil;"
+   ],
+   "bytes.private_from_bytes": [
+    "Lokhttp3/internal/http/HttpMethod;",
+    "Lorg/conscrypt/OpenSSLCipher;",
+    "Lorg/conscrypt/OpenSSLCipherRSA;"
+   ],
+   "bytes.public_from_bytes": [
+    "Landroidx/core/text/HtmlCompat;",
+    "Lcom/google/firebase/installations/local/IidStore;",
+    "Lorg/conscrypt/OpenSSLCipher;",
+    "Lorg/conscrypt/OpenSSLCipherRSA;",
+    "Lorg/conscrypt/OpenSSLX509Certificate;"
+   ],
+   "bytes.secretkeyspec": [
+    "Lcom/airbnb/lottie/L;",
+    "Lkotlin/text/StringsKt__IndentKt;",
+    "Lkotlin/text/UStringsKt;",
+    "Lorg/conscrypt/DESEDESecretKeyFactory;",
+    "Lorg/conscrypt/Hkdf;",
+    "Lorg/conscrypt/KeyGeneratorImpl;",
+    "Lorg/conscrypt/OpenSSLBaseDHKeyAgreement;",
+    "Lorg/conscrypt/OpenSSLCipher;",
+    "Lorg/conscrypt/OpenSSLCipherRSA;",
+    "Lorg/signal/archive/stream/EncryptedBackupReader$Companion;",
+    "Lorg/signal/archive/stream/EncryptedBackupReader;",
+    "Lorg/signal/archive/stream/EncryptedBackupWriter;"
+   ],
+   "jca.secret_gen": [
+    "Landroidx/biometric/BiometricPrompt;",
+    "Lorg/signal/core/util/crypto/KeyStoreHelper;",
+    "Lorg/thoughtcrime/securesms/crypto/MasterSecretUtil;"
+   ],
+   "keystore.get_key": [
+    "Landroidx/biometric/BiometricPrompt;",
+    "Lorg/conscrypt/KeyManagerImpl;",
+    "Lorg/signal/core/util/crypto/KeyStoreHelper;"
+   ],
+   "keystore.load": [
+    "Landroidx/biometric/BiometricPrompt;",
+    "Lcom/mobilecoin/lib/network/services/transport/grpc/GRPCTransport;",
+    "Lokhttp3/internal/http/HttpMethod;",
+    "Lorg/conscrypt/DefaultSSLContextImpl;",
+    "Lorg/conscrypt/KeyManagerFactoryImpl;",
+    "Lorg/conscrypt/Platform;",
+    "Lorg/rustls/platformverifier/CertificateVerifier;",
+    "Lorg/signal/core/util/crypto/KeyStoreHelper;",
+    "Lorg/whispersystems/signalservice/internal/util/BlacklistingTrustManager;"
+   ],
+   "keystore.set_entry": [
+    "Lokhttp3/internal/http/HttpMethod;"
+   ],
+   "keystore.spec": [
+    "Landroidx/biometric/CryptoObjectUtils$Api23Impl;",
+    "Lorg/signal/core/util/crypto/KeyStoreHelper;"
+   ],
+   "libsignal.ec_keypair": [
+    "Lorg/signal/registration/RegistrationRepository;",
+    "Lorg/thoughtcrime/securesms/components/settings/app/changenumber/ChangeNumberRepository;",
+    "Lorg/thoughtcrime/securesms/crypto/AsymmetricMasterCipher;",
+    "Lorg/thoughtcrime/securesms/crypto/MasterSecretUtil;",
+    "Lorg/thoughtcrime/securesms/crypto/PreKeyUtil;",
+    "Lorg/thoughtcrime/securesms/keyvalue/AccountValues;"
+   ],
+   "libsignal.kem_keypair": [
+    "Lorg/thoughtcrime/securesms/crypto/PreKeyUtil;"
+   ],
+   "passkey.create": [
+    "Lorg/signal/passwordmanager/SignalPasskeyManager;"
+   ],
+   "rng.securerandom": [
+    "Landroidx/core/util/AtomicFile;",
+    "Lcom/airbnb/lottie/L;",
+    "Lcom/google/android/gms/internal/auth-api/zbaw;",
+    "Lcom/mobilecoin/lib/RistrettoPrivate;",
+    "Lkotlin/text/UStringsKt;",
+    "Lorg/conscrypt/KeyGeneratorImpl$DESEDE;",
+    "Lorg/conscrypt/KeyGeneratorImpl;",
+    "Lorg/conscrypt/OpenSSLAeadCipher;",
+    "Lorg/conscrypt/OpenSSLCipherChaCha20;",
+    "Lorg/conscrypt/OpenSSLEvpCipher;",
+    "Lorg/signal/core/util/EncryptedProxyFileDescriptor$Companion;",
+    "Lorg/signal/libsignal/messagebackup/BackupKey;"
+   ],
+   "tls.sslcontext_init": [
+    "Lcom/mobilecoin/lib/network/services/transport/grpc/GRPCTransport;",
+    "Lio/grpc/okhttp/internal/Platform;",
+    "Lokhttp3/OkHttpClient;",
+    "Lokhttp3/internal/http/HttpMethod;",
+    "Lorg/signal/devicetransfer/NetworkClientThread;",
+    "Lorg/signal/network/rest/SignalRestClient$Companion;",
+    "Lorg/signal/network/util/TlsProxySocketFactory;",
+    "Lorg/thoughtcrime/securesms/dependencies/ApplicationDependencyProvider;",
+    "Lorg/thoughtcrime/securesms/dependencies/NetworkDependenciesModule;",
+    "Lorg/whispersystems/signalservice/api/SignalUrlExtensionsKt;",
+    "Lorg/whispersystems/signalservice/internal/push/PushServiceSocket;",
+    "Lorg/whispersystems/signalservice/internal/websocket/OkHttpWebSocketConnection;"
+   ]
+  }
+ }
+]
