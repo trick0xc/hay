@@ -25,6 +25,7 @@ No fim de 2026 viralizou o boato de que "uma AI lab quebrou o RSA-2048". Nunca f
 | 6 | **Itaú, PayPal, Telegram, X e Discord** ainda assinam o app Android só com chave **RSA-1024**. WhatsApp e Santander mantêm **DSA-1024** no Android ≤ 12. WhatsApp, Instagram, Netflix e Signal migraram para RSA-4096 no Android 13+. | [findings/2026-12-09-android-apks.md](findings/2026-12-09-android-apks.md) |
 | 7 | Os nomes "ML-KEM/ML-DSA" nos apps de banco vêm do BouncyCastle embutido. Não achamos PQ na camada de aplicação de nenhum banco. | idem |
 | 8 | **O app do WhatsApp contém handshake Noise pós-quântico (ML-KEM-768 / ML-KEM-512+X25519) atrás de uma flag remota.** Se está ativo ou não é open. | idem, §3 |
+| 9 | Hosts de API nomeados dentro de 6 apps financeiros: **130 de 148** alcançáveis escolhem `X25519MLKEM768`. **13 hosts mobile antigos do Itaú só falam TLS 1.2 com ECDHE P-256** (clássico, alvo de harvest-now). Quais hosts o app usa de fato é open. | [findings/2026-12-09-bank-api-tls.md](findings/2026-12-09-bank-api-tls.md) |
 
 O que isso quer dizer: na web, a parte do tráfego que importa para *harvest now, decrypt later* (a troca de chaves) já é majoritariamente híbrida PQ. A *autenticação* (certificados, assinatura de tokens, chaves de identidade E2E) continua em RSA e curvas elípticas, e um computador quântico grande quebraria as duas.
 
@@ -48,7 +49,7 @@ python tools/tls_audit.py data/hosts.csv data/tls-$(date +%F).csv
 python tools/jwks_audit.py data/jwks-$(date +%F).csv
 ```
 
-Para Android: `tools/apk_signers.py`, `tools/apk_audit.py` e `tools/string_xref.py`. Precisam de androguard, Java e apksigner; são estáticos, só leitura, nunca instalam nem executam o app.
+Para Android: `tools/apk_signers.py`, `tools/apk_audit.py`, `tools/string_xref.py` e `tools/apk_hosts.py` (hosts que o app nomeia → CSV para o `tls_audit.py`). Precisam de androguard, Java e apksigner; são estáticos, só leitura, nunca instalam nem executam o app.
 
 As ferramentas de rede fazem só o que o navegador faz ao abrir uma página (um handshake TLS) e baixam documentos OIDC públicos. Não usam credenciais, não fazem varredura e não enviam dados de aplicação.
 

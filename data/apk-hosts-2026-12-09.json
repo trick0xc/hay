@@ -1,0 +1,3357 @@
+[
+ {
+  "package": "com.itau",
+  "version": "7.156.2",
+  "nsc_domains": [
+   "abrecontapf.native.cloud.itau.com.br",
+   "apicd.cloud.itau.com.br",
+   "banner1.itau.com.br",
+   "canaisassistidos-iumessenger-pro.api.cloud.itau.com.br",
+   "canaispfemprestimos.cloud.itau.com.br",
+   "estatico.itau.com.br",
+   "id.opf.itau.com.br",
+   "ishop.cloud.itau.com.br",
+   "itaupay.cloud.itau.com.br",
+   "jarvisinternet.itau",
+   "microfrontend.cloud.itau.com.br",
+   "mobilepf-blue.cloud.itau.com.br",
+   "mobilepf-green.cloud.itau.com.br",
+   "mobilepf-piloto.cloud.itau.com.br",
+   "mobilets8.rdhi.com.br",
+   "mobilets8aws.rdhi.com.br",
+   "shwxh0002cld.itau",
+   "shxxh0014cla.itau",
+   "superapp.cloud.itau.com.br",
+   "walletsecommerce.cloud.itau.com.br",
+   "www.itau.com.br"
+  ],
+  "hosts": {
+   "5wa1ue1oyh.cliqtrq.com": [
+    "dex-url"
+   ],
+   "abrecontapf-bluegreen.cloud.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "abrecontapf-green.cloud.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "abrecontapf.native.cloud.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "android.sdk.itau.com.br": [
+    "dex"
+   ],
+   "aomedia.org": [
+    "dex-url"
+   ],
+   "api.facetec.com": [
+    "dex-url"
+   ],
+   "api.whatsapp.com": [
+    "dex-url"
+   ],
+   "apicd.cloud.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "app-measurement.com": [
+    "dex-url"
+   ],
+   "app.adjust.com": [
+    "dex-url"
+   ],
+   "app.adjust.io": [
+    "dex-url"
+   ],
+   "app.igodigital.com": [
+    "dex-url"
+   ],
+   "apptc.itau.co": [
+    "dex-url"
+   ],
+   "artifactory.prod.aws.cloud.ihf": [
+    "dex-url"
+   ],
+   "bankline.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "banner1.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "bcdn-god.we-stats.com": [
+    "dex-url"
+   ],
+   "canaisassistidos-iumessenger-pro.api.cloud.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "canaispfemprestimos.cloud.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "canaryitiapi.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "canaryitiapi1.itau.com.br": [
+    "dex"
+   ],
+   "canaryitiapi2.itau.com.br": [
+    "dex"
+   ],
+   "canaryitiapi3.itau.com.br": [
+    "dex"
+   ],
+   "canaryitiapi4.itau.com.br": [
+    "dex"
+   ],
+   "canaryitiapi5.itau.com.br": [
+    "dex"
+   ],
+   "canaryitiapi6.itau.com.br": [
+    "dex"
+   ],
+   "canaryitiapi7.itau.com.br": [
+    "dex"
+   ],
+   "canaryitiapi8.itau.com.br": [
+    "dex"
+   ],
+   "cdn.contentstack.io": [
+    "dex-url"
+   ],
+   "cloud.google.com": [
+    "dex-url"
+   ],
+   "cloud.itau.com.br": [
+    "dex"
+   ],
+   "console.firebase.google.com": [
+    "dex-url"
+   ],
+   "correio.itau.com.br": [
+    "dex"
+   ],
+   "correspondenciasdigitais.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "crbug.com": [
+    "dex-url"
+   ],
+   "default.url": [
+    "dex-url"
+   ],
+   "developer.android.com": [
+    "dex-url"
+   ],
+   "developer.apple.com": [
+    "dex-url"
+   ],
+   "docs.aws.amazon.com": [
+    "dex-url"
+   ],
+   "docs.caf.io": [
+    "dex-url"
+   ],
+   "docs.google.com": [
+    "dex-url"
+   ],
+   "drive.google.com": [
+    "dex-url"
+   ],
+   "est.cdnitausuperapp.cl": [
+    "dex-url"
+   ],
+   "estatico.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "firebase-settings.crashlytics.com": [
+    "dex-url"
+   ],
+   "firebase.google.com": [
+    "dex-url"
+   ],
+   "firebaseremoteconfig.googleapis.com": [
+    "dex-url"
+   ],
+   "firebaseremoteconfigrealtime.googleapis.com": [
+    "dex-url"
+   ],
+   "gdpr.adjust.com": [
+    "dex-url"
+   ],
+   "gdpr.adjust.io": [
+    "dex-url"
+   ],
+   "github.com": [
+    "dex-url"
+   ],
+   "goo.gl": [
+    "dex-url"
+   ],
+   "goo.gle": [
+    "dex-url"
+   ],
+   "google.com": [
+    "dex-url"
+   ],
+   "graphql.contentstack.com": [
+    "dex-url"
+   ],
+   "id.opf.itau.com.br": [
+    "dex",
+    "nsc"
+   ],
+   "ids.cloud.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "ifoodbr.onelink.me": [
+    "dex-url"
+   ],
+   "internet.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "ishop.cloud.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "issuetracker.google.com": [
+    "dex-url"
+   ],
+   "itau-cartoes-commons.gateway.zup.me": [
+    "dex-url"
+   ],
+   "itau-k8s-cartoes-commons.gateway.zup.me": [
+    "dex-url"
+   ],
+   "itau-shop-webview-home.zup.me": [
+    "dex-url"
+   ],
+   "itau.com.br": [
+    "dex-url"
+   ],
+   "itau.pipefy.com": [
+    "dex-url"
+   ],
+   "itaucardapp.page.link": [
+    "dex-url"
+   ],
+   "itaupay.cloud.itau.com.br": [
+    "dex",
+    "nsc"
+   ],
+   "itauunibanco2.us-4.evergage.com": [
+    "dex-url"
+   ],
+   "itiapi.gtm.itau.com.br": [
+    "dex"
+   ],
+   "itiapi.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "itiapi1.itau.com.br": [
+    "dex"
+   ],
+   "itiapi2.itau.com.br": [
+    "dex"
+   ],
+   "itiapi3.itau.com.br": [
+    "dex"
+   ],
+   "itiapi4.itau.com.br": [
+    "dex"
+   ],
+   "itiapi5.itau.com.br": [
+    "dex"
+   ],
+   "itiapi6.itau.com.br": [
+    "dex"
+   ],
+   "itiapi7.itau.com.br": [
+    "dex"
+   ],
+   "itiapi8.itau.com.br": [
+    "dex"
+   ],
+   "jarvisinternet.itau": [
+    "nsc"
+   ],
+   "journeyrede.atento.com.br": [
+    "dex-url"
+   ],
+   "json-schema.org": [
+    "dex-url"
+   ],
+   "loginerrocustomizado.cloud.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "m.catalogoderecompensas.com.br": [
+    "dex-url"
+   ],
+   "m.uber.com": [
+    "dex-url"
+   ],
+   "mc6rnt1qcqf78nd3jvzt54rvp9l0.device.marketingcloudapis.com": [
+    "dex-url"
+   ],
+   "microfrontend.cloud.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "mlkit.googleapis.com": [
+    "dex-url"
+   ],
+   "mobile-quality-metrics-v1-coreapp.api-sp.prod.aws.cloud.ihf": [
+    "dex-url"
+   ],
+   "mobile.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mobile.pontoviagem.net": [
+    "dex-url"
+   ],
+   "mobilecartoes.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mobilecartoes1.itau.com.br": [
+    "dex"
+   ],
+   "mobilecartoes10.itau.com.br": [
+    "dex"
+   ],
+   "mobilecartoes11.itau.com.br": [
+    "dex"
+   ],
+   "mobilecartoes12.itau.com.br": [
+    "dex"
+   ],
+   "mobilecartoes2.itau.com.br": [
+    "dex"
+   ],
+   "mobilecartoes3.itau.com.br": [
+    "dex"
+   ],
+   "mobilecartoes4.itau.com.br": [
+    "dex"
+   ],
+   "mobilecartoes5.itau.com.br": [
+    "dex"
+   ],
+   "mobilecartoes6.itau.com.br": [
+    "dex"
+   ],
+   "mobilecartoes7.itau.com.br": [
+    "dex"
+   ],
+   "mobilecartoes8.itau.com.br": [
+    "dex"
+   ],
+   "mobilecartoes9.itau.com.br": [
+    "dex"
+   ],
+   "mobileempresas.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mobileempresas1.itau.com.br": [
+    "dex"
+   ],
+   "mobileempresas10.itau.com.br": [
+    "dex"
+   ],
+   "mobileempresas11.itau.com.br": [
+    "dex"
+   ],
+   "mobileempresas12.itau.com.br": [
+    "dex"
+   ],
+   "mobileempresas2.itau.com.br": [
+    "dex"
+   ],
+   "mobileempresas3.itau.com.br": [
+    "dex"
+   ],
+   "mobileempresas4.itau.com.br": [
+    "dex"
+   ],
+   "mobileempresas5.itau.com.br": [
+    "dex"
+   ],
+   "mobileempresas6.itau.com.br": [
+    "dex"
+   ],
+   "mobileempresas7.itau.com.br": [
+    "dex"
+   ],
+   "mobileempresas8.itau.com.br": [
+    "dex"
+   ],
+   "mobileempresas9.itau.com.br": [
+    "dex"
+   ],
+   "mobileempsatlas.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mobilepessoafisica.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mobilepessoafisica1.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mobilepessoafisica10.itau.com.br": [
+    "dex"
+   ],
+   "mobilepessoafisica11.itau.com.br": [
+    "dex"
+   ],
+   "mobilepessoafisica12.itau.com.br": [
+    "dex"
+   ],
+   "mobilepessoafisica2.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mobilepessoafisica3.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mobilepessoafisica4.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mobilepessoafisica5.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mobilepessoafisica6.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mobilepessoafisica7.itau.com.br": [
+    "dex"
+   ],
+   "mobilepessoafisica8.itau.com.br": [
+    "dex"
+   ],
+   "mobilepessoafisica9.itau.com.br": [
+    "dex"
+   ],
+   "mobilepf-blue.cloud.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "mobilepf-green.cloud.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "mobilepf-piloto.cloud.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "mobilets8.rdhi.com.br": [
+    "dex-url",
+    "nsc"
+   ],
+   "mobilets8aws.rdhi.com.br": [
+    "dex-url",
+    "nsc"
+   ],
+   "mobilidadeitau.icarros.com.br": [
+    "dex-url"
+   ],
+   "openfinancebrasil.org.br": [
+    "dex-url"
+   ],
+   "pagead2.googlesyndication.com": [
+    "dex-url"
+   ],
+   "piloto.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "pilotowv.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "plataformae2e.itau.com": [
+    "dex"
+   ],
+   "plataformae2e.itau.com.ar": [
+    "dex-url"
+   ],
+   "play.google.com": [
+    "dex-url"
+   ],
+   "plus.google.com": [
+    "dex-url"
+   ],
+   "portal-sinistro.cloud.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "proxy.datadog.prod.aws.cloud.ihf": [
+    "dex-url"
+   ],
+   "pslz.in": [
+    "dex-url"
+   ],
+   "r.android.com": [
+    "dex-url"
+   ],
+   "router.backend.canaisnaoassistidos.ctsp.des.cloud.ihf": [
+    "dex-url"
+   ],
+   "rtr.cdnitausuperapp.cl": [
+    "dex-url"
+   ],
+   "shwxh0002cld.itau": [
+    "nsc"
+   ],
+   "shxxh0014cla.itau": [
+    "nsc"
+   ],
+   "srvs.itau.com": [
+    "dex"
+   ],
+   "srvs.itau.com.uy": [
+    "dex-url"
+   ],
+   "srvs.oca.com.uy": [
+    "dex-url"
+   ],
+   "ssl.google-analytics.com": [
+    "dex-url"
+   ],
+   "ssrv.adjust.com": [
+    "dex-url"
+   ],
+   "ssrv.adjust.io": [
+    "dex-url"
+   ],
+   "sts.amazonaws.com": [
+    "dex-url"
+   ],
+   "sts.mbi.cloud.ihf": [
+    "dex-url"
+   ],
+   "subscription.adjust.com": [
+    "dex-url"
+   ],
+   "subscription.adjust.io": [
+    "dex-url"
+   ],
+   "superapp.cloud.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "support.google.com": [
+    "dex-url"
+   ],
+   "t27f.adj.st": [
+    "dex-url"
+   ],
+   "tarjetas.itau.com": [
+    "dex"
+   ],
+   "tarjetas.itau.com.py": [
+    "dex-url"
+   ],
+   "vision.googleapis.com": [
+    "dex-url"
+   ],
+   "vpce-sp.virtualizacaoservicos.prod.aws.cloud.ihf": [
+    "dex-url"
+   ],
+   "walletsecommerce.cloud.itau.com.br": [
+    "dex",
+    "nsc"
+   ],
+   "web.us.prd.caf.io": [
+    "dex-url"
+   ],
+   "ww70.itau.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "www.example.com": [
+    "dex-url"
+   ],
+   "www.google-analytics.com": [
+    "dex-url"
+   ],
+   "www.google.com": [
+    "dex-url"
+   ],
+   "www.google.com.br": [
+    "dex-url"
+   ],
+   "www.googleadservices.com": [
+    "dex-url"
+   ],
+   "www.googleapis.com": [
+    "dex-url"
+   ],
+   "www.googletagmanager.com": [
+    "dex-url"
+   ],
+   "www.itau.com.br": [
+    "dex",
+    "dex-url",
+    "nsc"
+   ],
+   "www.sabesp.com.br": [
+    "dex-url"
+   ],
+   "www.slf4j.org": [
+    "dex-url"
+   ],
+   "youtrack.jetbrains.com": [
+    "dex-url"
+   ]
+  },
+  "first_party_prod": [
+   "abrecontapf-bluegreen.cloud.itau.com.br",
+   "abrecontapf-green.cloud.itau.com.br",
+   "abrecontapf.native.cloud.itau.com.br",
+   "android.sdk.itau.com.br",
+   "apicd.cloud.itau.com.br",
+   "bankline.itau.com.br",
+   "banner1.itau.com.br",
+   "canaisassistidos-iumessenger-pro.api.cloud.itau.com.br",
+   "canaispfemprestimos.cloud.itau.com.br",
+   "canaryitiapi.itau.com.br",
+   "canaryitiapi1.itau.com.br",
+   "canaryitiapi2.itau.com.br",
+   "canaryitiapi3.itau.com.br",
+   "canaryitiapi4.itau.com.br",
+   "canaryitiapi5.itau.com.br",
+   "canaryitiapi6.itau.com.br",
+   "canaryitiapi7.itau.com.br",
+   "canaryitiapi8.itau.com.br",
+   "cloud.itau.com.br",
+   "correio.itau.com.br",
+   "correspondenciasdigitais.itau.com.br",
+   "estatico.itau.com.br",
+   "id.opf.itau.com.br",
+   "ids.cloud.itau.com.br",
+   "internet.itau.com.br",
+   "ishop.cloud.itau.com.br",
+   "itau.com.br",
+   "itaupay.cloud.itau.com.br",
+   "itiapi.gtm.itau.com.br",
+   "itiapi.itau.com.br",
+   "itiapi1.itau.com.br",
+   "itiapi2.itau.com.br",
+   "itiapi3.itau.com.br",
+   "itiapi4.itau.com.br",
+   "itiapi5.itau.com.br",
+   "itiapi6.itau.com.br",
+   "itiapi7.itau.com.br",
+   "itiapi8.itau.com.br",
+   "jarvisinternet.itau",
+   "loginerrocustomizado.cloud.itau.com.br",
+   "microfrontend.cloud.itau.com.br",
+   "mobile.itau.com.br",
+   "mobilecartoes.itau.com.br",
+   "mobilecartoes1.itau.com.br",
+   "mobilecartoes10.itau.com.br",
+   "mobilecartoes11.itau.com.br",
+   "mobilecartoes12.itau.com.br",
+   "mobilecartoes2.itau.com.br",
+   "mobilecartoes3.itau.com.br",
+   "mobilecartoes4.itau.com.br",
+   "mobilecartoes5.itau.com.br",
+   "mobilecartoes6.itau.com.br",
+   "mobilecartoes7.itau.com.br",
+   "mobilecartoes8.itau.com.br",
+   "mobilecartoes9.itau.com.br",
+   "mobileempresas.itau.com.br",
+   "mobileempresas1.itau.com.br",
+   "mobileempresas10.itau.com.br",
+   "mobileempresas11.itau.com.br",
+   "mobileempresas12.itau.com.br",
+   "mobileempresas2.itau.com.br",
+   "mobileempresas3.itau.com.br",
+   "mobileempresas4.itau.com.br",
+   "mobileempresas5.itau.com.br",
+   "mobileempresas6.itau.com.br",
+   "mobileempresas7.itau.com.br",
+   "mobileempresas8.itau.com.br",
+   "mobileempresas9.itau.com.br",
+   "mobileempsatlas.itau.com.br",
+   "mobilepessoafisica.itau.com.br",
+   "mobilepessoafisica1.itau.com.br",
+   "mobilepessoafisica10.itau.com.br",
+   "mobilepessoafisica11.itau.com.br",
+   "mobilepessoafisica12.itau.com.br",
+   "mobilepessoafisica2.itau.com.br",
+   "mobilepessoafisica3.itau.com.br",
+   "mobilepessoafisica4.itau.com.br",
+   "mobilepessoafisica5.itau.com.br",
+   "mobilepessoafisica6.itau.com.br",
+   "mobilepessoafisica7.itau.com.br",
+   "mobilepessoafisica8.itau.com.br",
+   "mobilepessoafisica9.itau.com.br",
+   "mobilepf-blue.cloud.itau.com.br",
+   "mobilepf-green.cloud.itau.com.br",
+   "mobilepf-piloto.cloud.itau.com.br",
+   "piloto.itau.com.br",
+   "pilotowv.itau.com.br",
+   "plataformae2e.itau.com",
+   "portal-sinistro.cloud.itau.com.br",
+   "shwxh0002cld.itau",
+   "shxxh0014cla.itau",
+   "srvs.itau.com",
+   "superapp.cloud.itau.com.br",
+   "tarjetas.itau.com",
+   "walletsecommerce.cloud.itau.com.br",
+   "ww70.itau.com.br",
+   "www.itau.com.br"
+  ],
+  "non_production_dropped": 37
+ },
+ {
+  "package": "com.mercadopago.wallet",
+  "version": "2.465.2",
+  "nsc_domains": [],
+  "hosts": {
+   "accounts.google.com": [
+    "dex-url"
+   ],
+   "adn.empty": [
+    "dex-url"
+   ],
+   "ads-events.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "aomedia.org": [
+    "dex-url"
+   ],
+   "api.datadoghq.com": [
+    "dex-url"
+   ],
+   "api.emms.bbpos.com": [
+    "dex-url"
+   ],
+   "api.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "api.mercadopago.com": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "aplicar-cargas-app-link.web.app": [
+    "dex-url"
+   ],
+   "app-measurement.com": [
+    "dex-url"
+   ],
+   "app.adjust.com": [
+    "dex-url"
+   ],
+   "app.adjust.io": [
+    "dex-url"
+   ],
+   "appassets.androidplatform.net": [
+    "dex-url"
+   ],
+   "articulo.mercadolibre.cl": [
+    "dex-url"
+   ],
+   "articulo.mercadolibre.com": [
+    "dex"
+   ],
+   "articulo.mercadolibre.com.uy": [
+    "dex-url"
+   ],
+   "auth.mercadopago.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "ayuda.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "ayuda.mercadolibre.com.ar": [
+    "dex-url"
+   ],
+   "bcs.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "bugsnag.com": [
+    "dex-url"
+   ],
+   "click1.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "click1.mercadolibre.com.ar": [
+    "dex-url"
+   ],
+   "click1.mercadolivre.com.br": [
+    "dex"
+   ],
+   "conteudo.mercadopago.com.br": [
+    "asset"
+   ],
+   "credits-merchant-admin-wrapper-loki.melioffice.com": [
+    "dex-url"
+   ],
+   "credits-merchant-long-term-wrapper-loki.melioffice.com": [
+    "dex-url"
+   ],
+   "default.url": [
+    "dex-url"
+   ],
+   "developer.android.com": [
+    "dex-url"
+   ],
+   "developer.apple.com": [
+    "dex-url"
+   ],
+   "developers.facebook.com": [
+    "dex-url"
+   ],
+   "dns.google": [
+    "dex-url"
+   ],
+   "docs.bugsnag.com": [
+    "dex-url"
+   ],
+   "events.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "example.com": [
+    "dex-url"
+   ],
+   "facebook.com": [
+    "dex-url"
+   ],
+   "firebase.google.com": [
+    "dex-url"
+   ],
+   "firebaseinstallations.googleapis.com": [
+    "dex-url"
+   ],
+   "frontend.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "fuji-sdui.invalid": [
+    "dex-url"
+   ],
+   "gdpr.adjust.com": [
+    "dex-url"
+   ],
+   "gdpr.adjust.io": [
+    "dex-url"
+   ],
+   "github.com": [
+    "dex-url"
+   ],
+   "goo.gl": [
+    "dex-url"
+   ],
+   "goo.gle": [
+    "dex-url"
+   ],
+   "google.com": [
+    "dex-url"
+   ],
+   "grafana-service.furycloud.io": [
+    "dex-url"
+   ],
+   "help.com": [
+    "dex-url"
+   ],
+   "help.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "http-intake.logs.datadoghq.com": [
+    "dex-url"
+   ],
+   "http2.mlstatic.com": [
+    "dex-url"
+   ],
+   "issuetracker.google.com": [
+    "dex-url"
+   ],
+   "lista.mercadolivre.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "login-mobile.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "mapi.dbp.thalescloud.io": [
+    "dex-url"
+   ],
+   "maps.googleapis.com": [
+    "dex-url"
+   ],
+   "matt.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "matt.mercadopago.com": [
+    "dex",
+    "dex-url"
+   ],
+   "meli.enterprise.slack.com": [
+    "dex-url"
+   ],
+   "mercadopago.com": [
+    "dex-url"
+   ],
+   "mercadopago.com.br": [
+    "dex-url"
+   ],
+   "mla-s1-p.mlstatic.com": [
+    "dex-url"
+   ],
+   "mobile.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "mobile.mercadolibre.com.ar": [
+    "dex-url"
+   ],
+   "mobile.mercadopago.com": [
+    "dex",
+    "dex-url"
+   ],
+   "mpago.la": [
+    "dex-url"
+   ],
+   "myaccount.mercadolibre.com": [
+    "dex"
+   ],
+   "native.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "notify.bugsnag.com": [
+    "dex-url"
+   ],
+   "notify.bugsnag.smartbear.com": [
+    "dex-url"
+   ],
+   "o11y-api.furycloud.io": [
+    "dex-url"
+   ],
+   "o11y-proxy-otel-mobile.meli.com": [
+    "dex-url"
+   ],
+   "omega.mercadopago.com": [
+    "asset",
+    "dex"
+   ],
+   "omega.mercadopago.com.br": [
+    "dex"
+   ],
+   "omega.mercadopago.com.co": [
+    "dex-url"
+   ],
+   "opentelemetry.io": [
+    "dex-url"
+   ],
+   "pagead2.googlesyndication.com": [
+    "dex-url"
+   ],
+   "perfil.mercadolibre.com": [
+    "dex"
+   ],
+   "play.google.com": [
+    "dex-url"
+   ],
+   "play.mercadolibre.com": [
+    "asset"
+   ],
+   "play.mercadolivre.com.br": [
+    "asset"
+   ],
+   "restertunnel.herokuapp.com": [
+    "dex-url"
+   ],
+   "roc.mlstatic.com": [
+    "dex-url"
+   ],
+   "s2s.adjust.com": [
+    "dex-url"
+   ],
+   "sessions.bugsnag.com": [
+    "dex-url"
+   ],
+   "sessions.bugsnag.smartbear.com": [
+    "dex-url"
+   ],
+   "ssrv.adjust.com": [
+    "dex-url"
+   ],
+   "ssrv.adjust.io": [
+    "dex-url"
+   ],
+   "static-assets-common.mms.mlstatic.com": [
+    "dex-url"
+   ],
+   "subscription.adjust.com": [
+    "dex-url"
+   ],
+   "subscription.adjust.io": [
+    "dex-url"
+   ],
+   "vendedores.mercadolibre.com": [
+    "asset"
+   ],
+   "www.google.com": [
+    "dex-url"
+   ],
+   "www.googleadservices.com": [
+    "dex-url"
+   ],
+   "www.googleapis.com": [
+    "dex-url"
+   ],
+   "www.mercadolibre.cl": [
+    "dex-url"
+   ],
+   "www.mercadolibre.co.cr": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com": [
+    "dex",
+    "dex-url"
+   ],
+   "www.mercadolibre.com.ar": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.bo": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.co": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.cu": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.do": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.ec": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.gt": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.hn": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.mx": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.ni": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.pa": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.pe": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.pr": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.py": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.sv": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.uy": [
+    "dex-url"
+   ],
+   "www.mercadolibre.com.ve": [
+    "dex-url"
+   ],
+   "www.mercadolivre.com": [
+    "dex-url"
+   ],
+   "www.mercadolivre.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "www.mercadopago": [
+    "dex-url"
+   ],
+   "www.mercadopago.cl": [
+    "dex-url"
+   ],
+   "www.mercadopago.co.cr": [
+    "dex-url"
+   ],
+   "www.mercadopago.com": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "www.mercadopago.com.ar": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.bo": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.br": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "www.mercadopago.com.co": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.do": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.ec": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.gt": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.hn": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.mx": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.ni": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.pa": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.pe": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.py": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.sv": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.uy": [
+    "dex-url"
+   ],
+   "www.mercadopago.com.ve": [
+    "dex-url"
+   ],
+   "www.recaptcha.net": [
+    "dex-url"
+   ],
+   "youtrack.jetbrains.com": [
+    "dex-url"
+   ]
+  },
+  "first_party_prod": [
+   "ads-events.mercadolibre.com",
+   "api.mercadolibre.com",
+   "api.mercadopago.com",
+   "articulo.mercadolibre.com",
+   "auth.mercadopago.com.br",
+   "ayuda.mercadolibre.com",
+   "bcs.mercadolibre.com",
+   "click1.mercadolibre.com",
+   "click1.mercadolivre.com.br",
+   "conteudo.mercadopago.com.br",
+   "events.mercadolibre.com",
+   "frontend.mercadolibre.com",
+   "help.mercadolibre.com",
+   "lista.mercadolivre.com.br",
+   "login-mobile.mercadolibre.com",
+   "matt.mercadolibre.com",
+   "matt.mercadopago.com",
+   "mercadopago.com",
+   "mercadopago.com.br",
+   "mobile.mercadolibre.com",
+   "mobile.mercadopago.com",
+   "myaccount.mercadolibre.com",
+   "native.mercadolibre.com",
+   "omega.mercadopago.com",
+   "omega.mercadopago.com.br",
+   "perfil.mercadolibre.com",
+   "play.mercadolibre.com",
+   "play.mercadolivre.com.br",
+   "vendedores.mercadolibre.com",
+   "www.mercadolibre.com",
+   "www.mercadolivre.com.br",
+   "www.mercadopago.com",
+   "www.mercadopago.com.br"
+  ],
+  "non_production_dropped": 5
+ },
+ {
+  "package": "com.nu.production",
+  "version": "10.12.66-minApi28",
+  "nsc_domains": [],
+  "hosts": {
+   "accounts.google.com": [
+    "dex-url"
+   ],
+   "analytics.plaid.com": [
+    "dex-url"
+   ],
+   "aomedia.org": [
+    "dex-url"
+   ],
+   "api-na1.mypinpad.io": [
+    "dex-url"
+   ],
+   "api-sr.amplitude.com": [
+    "dex-url"
+   ],
+   "api-sr.eu.amplitude.com": [
+    "dex-url"
+   ],
+   "api.facetec.com": [
+    "dex-url"
+   ],
+   "api.instabug.com": [
+    "dex-url"
+   ],
+   "api.payments.zoop.ws": [
+    "dex-url"
+   ],
+   "api.scribeup.co": [
+    "dex-url"
+   ],
+   "api.scribeup.io": [
+    "dex-url"
+   ],
+   "api.zoop.ws": [
+    "dex-url"
+   ],
+   "app-measurement.com": [
+    "dex-url"
+   ],
+   "app.withpersona-gov.com": [
+    "dex-url"
+   ],
+   "blog.nubank.com.br": [
+    "asset",
+    "so"
+   ],
+   "cdn.getpinwheel.com": [
+    "dex-url"
+   ],
+   "cdn.nubank.com.br": [
+    "asset"
+   ],
+   "clients3.google.com": [
+    "dex-url"
+   ],
+   "cloudflare-dns.com": [
+    "dex-url"
+   ],
+   "console.statsig.com": [
+    "dex-url"
+   ],
+   "crbug.com": [
+    "dex-url"
+   ],
+   "credolab.com": [
+    "dex-url"
+   ],
+   "dashboard.plaid.com": [
+    "dex-url"
+   ],
+   "default.url": [
+    "dex-url"
+   ],
+   "developer.android.com": [
+    "dex-url"
+   ],
+   "developer.apple.com": [
+    "dex-url"
+   ],
+   "developers.google.com": [
+    "dex-url"
+   ],
+   "development.plaid.com": [
+    "dex-url"
+   ],
+   "device.payfone.com": [
+    "dex-url"
+   ],
+   "docs.luciq.ai": [
+    "dex-url"
+   ],
+   "docs.sentry.io": [
+    "dex-url"
+   ],
+   "docs.withpersona.com": [
+    "dex-url"
+   ],
+   "ers.twilio.com": [
+    "dex-url"
+   ],
+   "eventgw.twilio.com": [
+    "dex-url"
+   ],
+   "example.com": [
+    "dex-url"
+   ],
+   "featureassets.org": [
+    "dex-url"
+   ],
+   "firebase.google.com": [
+    "dex-url"
+   ],
+   "github.com": [
+    "dex-url"
+   ],
+   "goo.gl": [
+    "dex-url"
+   ],
+   "goo.gle": [
+    "dex-url"
+   ],
+   "google.com": [
+    "dex-url"
+   ],
+   "incode.com": [
+    "dex-url"
+   ],
+   "inquiry-fallback.withpersona-gov.com": [
+    "dex-url"
+   ],
+   "inquiry-fallback.withpersona.com": [
+    "dex-url"
+   ],
+   "international.nubank.com.br": [
+    "asset"
+   ],
+   "issuetracker.google.com": [
+    "dex-url"
+   ],
+   "ktor.io": [
+    "dex-url"
+   ],
+   "login.microsoftonline.com": [
+    "dex-url"
+   ],
+   "mcp.nubank.com.br": [
+    "asset"
+   ],
+   "mpplivece.onmicrosoft.com": [
+    "dex-url"
+   ],
+   "o438986.ingest.sentry.io": [
+    "dex-url"
+   ],
+   "pagead2.googlesyndication.com": [
+    "dex-url"
+   ],
+   "payments.api.zoop.ws": [
+    "dex-url"
+   ],
+   "plaid.com": [
+    "dex-url"
+   ],
+   "play.google.com": [
+    "dex-url"
+   ],
+   "prod-cdn.nubank.com.br": [
+    "asset"
+   ],
+   "prod-global-discovery-cf.nu.com.co": [
+    "so"
+   ],
+   "prod-global-discovery-cf.nu.com.mx": [
+    "so"
+   ],
+   "prod-global-discovery-cf.nubank.com.br": [
+    "so"
+   ],
+   "prod-global-stormguild.nubank.com.br": [
+    "so"
+   ],
+   "prodregistryv2.org": [
+    "dex-url"
+   ],
+   "production.plaid.com": [
+    "dex-url"
+   ],
+   "psc.incode.com": [
+    "dex-url"
+   ],
+   "sentry.io": [
+    "dex-url"
+   ],
+   "sofipo.nu.com.mx": [
+    "asset"
+   ],
+   "sr-client-cfg.amplitude.com": [
+    "dex-url"
+   ],
+   "sr-client-cfg.eu.amplitude.com": [
+    "dex-url"
+   ],
+   "static.amplitude.com": [
+    "dex-url"
+   ],
+   "support.google.com": [
+    "dex-url"
+   ],
+   "telemetry.atomicfi.com": [
+    "dex-url"
+   ],
+   "tg.withpersona-gov.com": [
+    "dex-url"
+   ],
+   "tg.withpersona.com": [
+    "dex-url"
+   ],
+   "transact.atomicfi.com": [
+    "dex-url"
+   ],
+   "unpkg.com": [
+    "dex-url"
+   ],
+   "webrtc-consumer.withpersona-gov.com": [
+    "dex-url"
+   ],
+   "webrtc-consumer.withpersona.com": [
+    "dex-url"
+   ],
+   "withpersona.com": [
+    "dex-url"
+   ],
+   "www.docs.developers.amplitude.com": [
+    "dex-url"
+   ],
+   "www.google.com": [
+    "dex-url"
+   ],
+   "www.googleadservices.com": [
+    "dex-url"
+   ],
+   "www.googleapis.com": [
+    "dex-url"
+   ],
+   "www.gstatic.com": [
+    "dex-url"
+   ],
+   "www.nu.com.mx": [
+    "asset"
+   ],
+   "www.nubank.com.br": [
+    "asset"
+   ],
+   "www.recaptcha.net": [
+    "dex-url"
+   ],
+   "www.slf4j.org": [
+    "dex-url"
+   ],
+   "www.twilio.com": [
+    "dex-url"
+   ],
+   "youtrack.jetbrains.com": [
+    "dex-url"
+   ],
+   "zec.pagzoop.com": [
+    "dex-url"
+   ]
+  },
+  "first_party_prod": [
+   "blog.nubank.com.br",
+   "cdn.nubank.com.br",
+   "international.nubank.com.br",
+   "mcp.nubank.com.br",
+   "prod-cdn.nubank.com.br",
+   "prod-global-discovery-cf.nu.com.co",
+   "prod-global-discovery-cf.nu.com.mx",
+   "prod-global-discovery-cf.nubank.com.br",
+   "prod-global-stormguild.nubank.com.br",
+   "sofipo.nu.com.mx",
+   "www.nu.com.mx",
+   "www.nubank.com.br"
+  ],
+  "non_production_dropped": 14
+ },
+ {
+  "package": "com.paypal.android.p2pmobile",
+  "version": "10.21.2",
+  "nsc_domains": [
+   "contactless.payair.com",
+   "payair.com",
+   "paypal.com",
+   "paypal.me",
+   "paypalobjects.com"
+  ],
+  "hosts": {
+   "accounts.google.com": [
+    "dex-url"
+   ],
+   "aliexpress.com": [
+    "dex-url"
+   ],
+   "amazon.com": [
+    "dex-url"
+   ],
+   "amazon.de": [
+    "dex-url"
+   ],
+   "analytics.plaid.com": [
+    "dex-url"
+   ],
+   "anothertest.com": [
+    "dex-url"
+   ],
+   "api-m-cloudflare.paypal.com": [
+    "dex"
+   ],
+   "api-m-edge.paypal.com": [
+    "dex",
+    "dex-url"
+   ],
+   "api-m.paypal.com": [
+    "dex",
+    "dex-url"
+   ],
+   "api-sdk.datadome.co": [
+    "dex-url"
+   ],
+   "api.dyneti.com": [
+    "dex-url"
+   ],
+   "api.facetec.com": [
+    "dex-url"
+   ],
+   "api.instabug.com": [
+    "dex-url"
+   ],
+   "api.luciq.ai": [
+    "dex-url"
+   ],
+   "api.paypal.com": [
+    "dex",
+    "dex-url"
+   ],
+   "api.statsigcdn.com": [
+    "dex-url"
+   ],
+   "app.adjust.com": [
+    "dex-url"
+   ],
+   "app.adjust.io": [
+    "dex-url"
+   ],
+   "apps.statefarm.com": [
+    "dex-url"
+   ],
+   "assets.adidas.com": [
+    "dex-url"
+   ],
+   "assets.adobedtm.com": [
+    "dex-url"
+   ],
+   "attestation.izettle.com": [
+    "dex-url"
+   ],
+   "attestation.izettletest.com": [
+    "dex-url"
+   ],
+   "b.stats.paypal.com": [
+    "dex",
+    "dex-url"
+   ],
+   "baltazar.microblink.com": [
+    "dex-url"
+   ],
+   "business-details.izettle.com": [
+    "dex-url"
+   ],
+   "business-details.izettletest.com": [
+    "dex-url"
+   ],
+   "business-details.zettlesandbox.com": [
+    "dex-url"
+   ],
+   "c.paypal.com": [
+    "dex",
+    "dex-url"
+   ],
+   "card-refund.izettle.com": [
+    "dex-url"
+   ],
+   "card-refund.izettletest.com": [
+    "dex-url"
+   ],
+   "case.stretto.com": [
+    "dex-url"
+   ],
+   "cases.stretto.com": [
+    "dex-url"
+   ],
+   "cash-register.izettle.com": [
+    "dex-url"
+   ],
+   "cash-register.izettletest.com": [
+    "dex-url"
+   ],
+   "cdn.joinhoney.com": [
+    "dex-url"
+   ],
+   "cdn.paypal.com": [
+    "dex"
+   ],
+   "cdn2.steamgriddb.com": [
+    "dex-url"
+   ],
+   "cdna.lystit.com": [
+    "dex-url"
+   ],
+   "cdnjs.cloudflare.com": [
+    "dex-url"
+   ],
+   "check-cashing.spykemobile.net": [
+    "dex-url"
+   ],
+   "checkout.izettle.com": [
+    "dex-url"
+   ],
+   "checkout.izettletest.com": [
+    "dex-url"
+   ],
+   "clients3.google.com": [
+    "dex-url"
+   ],
+   "cloud.google.com": [
+    "dex-url"
+   ],
+   "cloudflare-dns.com": [
+    "dex-url"
+   ],
+   "companieslogo.com": [
+    "dex-url"
+   ],
+   "console.statsig.com": [
+    "dex-url"
+   ],
+   "contactless.payair.com": [
+    "nsc"
+   ],
+   "crypto-icons.paypal.com": [
+    "dex",
+    "dex-url"
+   ],
+   "customer.zettlesandbox.com": [
+    "dex-url"
+   ],
+   "dashboard.plaid.com": [
+    "dex-url"
+   ],
+   "data.microblink.com": [
+    "dex-url"
+   ],
+   "developer.android.com": [
+    "dex-url"
+   ],
+   "developers.google.com": [
+    "dex-url"
+   ],
+   "development.knotapi.com": [
+    "dex-url"
+   ],
+   "development.plaid.com": [
+    "dex-url"
+   ],
+   "device.payfone.com": [
+    "dex-url"
+   ],
+   "docs.luciq.ai": [
+    "dex-url"
+   ],
+   "document-upload.izettle.com": [
+    "dex-url"
+   ],
+   "document-upload.izettletest.com": [
+    "dex-url"
+   ],
+   "dpe.aacert.consumerapi.digital.visa.com": [
+    "dex-url"
+   ],
+   "dpe.consumerapi.digital.visa.com": [
+    "dex-url"
+   ],
+   "dummyimage.com": [
+    "dex-url"
+   ],
+   "e7.pngegg.com": [
+    "dex-url"
+   ],
+   "ebay.com": [
+    "dex-url"
+   ],
+   "edge-int.adobedc.net": [
+    "dex-url"
+   ],
+   "edge.paypal-ads.com": [
+    "dex-url"
+   ],
+   "embed.xoom.com": [
+    "dex-url"
+   ],
+   "example.com": [
+    "dex-url"
+   ],
+   "fake.com": [
+    "dex-url"
+   ],
+   "fcmregistrations.googleapis.com": [
+    "dex-url"
+   ],
+   "featureassets.org": [
+    "dex-url"
+   ],
+   "firebase.google.com": [
+    "dex-url"
+   ],
+   "gdpr.adjust.com": [
+    "dex-url"
+   ],
+   "gdpr.adjust.io": [
+    "dex-url"
+   ],
+   "giftcard.izettle.com": [
+    "dex-url"
+   ],
+   "giftcard.izettletest.com": [
+    "dex-url"
+   ],
+   "github.com": [
+    "dex-url"
+   ],
+   "goo.gle": [
+    "dex-url"
+   ],
+   "google.com": [
+    "dex-url"
+   ],
+   "gse-appstestbed.com": [
+    "dex-url"
+   ],
+   "help.xoom.com": [
+    "dex-url"
+   ],
+   "herd.izettle.com": [
+    "dex-url"
+   ],
+   "herd.izettletest.com": [
+    "dex-url"
+   ],
+   "icl.visa.com": [
+    "dex-url"
+   ],
+   "image.izettle.com": [
+    "dex-url"
+   ],
+   "image.izettletest.com": [
+    "dex-url"
+   ],
+   "images.charity.example.com": [
+    "dex-url"
+   ],
+   "images.seeklogo.com": [
+    "dex-url"
+   ],
+   "images.squarespace-cdn.com": [
+    "dex-url"
+   ],
+   "images.unsplash.com": [
+    "dex-url"
+   ],
+   "img.youtube.com": [
+    "dex-url"
+   ],
+   "ingomoneyapp.com": [
+    "dex-url"
+   ],
+   "inventory.izettle.com": [
+    "dex-url"
+   ],
+   "inventory.izettletest.com": [
+    "dex-url"
+   ],
+   "invoice.izettle.com": [
+    "dex-url"
+   ],
+   "invoice.izettletest.com": [
+    "dex-url"
+   ],
+   "issuetracker.google.com": [
+    "dex-url"
+   ],
+   "klarna.izettle.com": [
+    "dex-url"
+   ],
+   "klarna.izettletest.com": [
+    "dex-url"
+   ],
+   "knotapi.vercel.app": [
+    "dex-url"
+   ],
+   "kotl.in": [
+    "dex-url"
+   ],
+   "ktor.io": [
+    "dex-url"
+   ],
+   "layouts.izettle.com": [
+    "dex-url"
+   ],
+   "layouts.izettletest.com": [
+    "dex-url"
+   ],
+   "lh3.googleusercontent.com": [
+    "dex-url"
+   ],
+   "lib.android.paypal.com": [
+    "dex"
+   ],
+   "location.izettle.com": [
+    "dex-url"
+   ],
+   "location.izettletest.com": [
+    "dex-url"
+   ],
+   "login.izettle.com": [
+    "dex-url"
+   ],
+   "login.izettletest.com": [
+    "dex-url"
+   ],
+   "login.zettlesandbox.com": [
+    "dex-url"
+   ],
+   "logo.clearbit.com": [
+    "dex-url"
+   ],
+   "m.media-amazon.com": [
+    "dex-url"
+   ],
+   "maps.googleapis.com": [
+    "dex-url"
+   ],
+   "media.venmo.com": [
+    "dex",
+    "dex-url"
+   ],
+   "mobile.izettle.com": [
+    "dex-url"
+   ],
+   "mobile.izettletest.com": [
+    "dex-url"
+   ],
+   "monitoring.instabug.com": [
+    "dex-url"
+   ],
+   "multisite.zettletest.com": [
+    "dex-url"
+   ],
+   "my.izettle.com": [
+    "dex-url"
+   ],
+   "my.izettletest.com": [
+    "dex-url"
+   ],
+   "my.zettlesandbox.com": [
+    "dex-url"
+   ],
+   "myapp.com": [
+    "dex-url"
+   ],
+   "netflix.com": [
+    "dex-url"
+   ],
+   "nike.com": [
+    "dex-url"
+   ],
+   "ns.adobe.com": [
+    "dex-url"
+   ],
+   "oauth.izettle.com": [
+    "dex-url"
+   ],
+   "oauth.izettletest.com": [
+    "dex-url"
+   ],
+   "oauth.zettlesandbox.com": [
+    "dex-url"
+   ],
+   "overmind.datatheorem.com": [
+    "dex-url"
+   ],
+   "partner.com": [
+    "dex-url"
+   ],
+   "payair.com": [
+    "nsc"
+   ],
+   "paybylink.izettle.com": [
+    "dex-url"
+   ],
+   "paybylink.izettletest.com": [
+    "dex-url"
+   ],
+   "payments-sdk-support.zettle.com": [
+    "dex-url"
+   ],
+   "payments-sdk-support.zettlesandbox.com": [
+    "dex-url"
+   ],
+   "payments-sdk-support.zettletest.com": [
+    "dex-url"
+   ],
+   "paypal-contact.izettle.com": [
+    "dex-url"
+   ],
+   "paypal-contact.izettletest.com": [
+    "dex-url"
+   ],
+   "paypal-invoice.izettle.com": [
+    "dex-url"
+   ],
+   "paypal-invoice.izettletest.com": [
+    "dex-url"
+   ],
+   "paypal.com": [
+    "dex-url",
+    "nsc"
+   ],
+   "paypal.me": [
+    "dex-url",
+    "nsc"
+   ],
+   "paypalobjects.com": [
+    "nsc"
+   ],
+   "pics.paypal.com": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "picsum.photos": [
+    "dex-url"
+   ],
+   "pims.zettle.com": [
+    "dex-url"
+   ],
+   "pims.zettletest.com": [
+    "dex-url"
+   ],
+   "ping.microblink.com": [
+    "dex-url"
+   ],
+   "placehold.co": [
+    "dex-url"
+   ],
+   "placeholder.com": [
+    "dex-url"
+   ],
+   "plaid.com": [
+    "dex-url"
+   ],
+   "play.google.com": [
+    "dex-url"
+   ],
+   "policies.google.com": [
+    "dex-url"
+   ],
+   "preview.url": [
+    "dex-url"
+   ],
+   "prodregistryv2.org": [
+    "dex-url"
+   ],
+   "product-search.izettle.com": [
+    "dex-url"
+   ],
+   "product-search.izettletest.com": [
+    "dex-url"
+   ],
+   "production.knotapi.com": [
+    "dex-url"
+   ],
+   "production.plaid.com": [
+    "dex-url"
+   ],
+   "products.izettle.com": [
+    "dex-url"
+   ],
+   "products.izettletest.com": [
+    "dex-url"
+   ],
+   "purchase-search.izettle.com": [
+    "dex-url"
+   ],
+   "purchase-search.zettletest.com": [
+    "dex-url"
+   ],
+   "purchase.izettle.com": [
+    "dex-url"
+   ],
+   "purchase.izettletest.com": [
+    "dex-url"
+   ],
+   "qrc.izettle.com": [
+    "dex-url"
+   ],
+   "qrc.izettletest.com": [
+    "dex-url"
+   ],
+   "r.android.com": [
+    "dex-url"
+   ],
+   "reader-eu-west-1.izettlepay.com": [
+    "dex-url"
+   ],
+   "reader-eu-west-1.izettlepaytest.com": [
+    "dex-url"
+   ],
+   "reader-us-west-2.zettlepaysandbox.com": [
+    "dex-url"
+   ],
+   "register.izettle.com": [
+    "dex-url"
+   ],
+   "register.izettletest.com": [
+    "dex-url"
+   ],
+   "register.zettlesandbox.com": [
+    "dex-url"
+   ],
+   "registration.izettle.com": [
+    "dex-url"
+   ],
+   "registration.izettletest.com": [
+    "dex-url"
+   ],
+   "registration.zettlesandbox.com": [
+    "dex-url"
+   ],
+   "reports.izettle.com": [
+    "dex-url"
+   ],
+   "reports.izettletest.com": [
+    "dex-url"
+   ],
+   "risk.izettle.com": [
+    "dex-url"
+   ],
+   "risk.izettletest.com": [
+    "dex-url"
+   ],
+   "rokt.com": [
+    "dex-url"
+   ],
+   "s.qualtrics.com": [
+    "dex-url"
+   ],
+   "secure.izettle.com": [
+    "dex-url"
+   ],
+   "secure.izettletest.com": [
+    "dex-url"
+   ],
+   "service-lookup.izettle.com": [
+    "dex-url"
+   ],
+   "service-lookup.izettletest.com": [
+    "dex-url"
+   ],
+   "service-lookup.zettlesandbox.com": [
+    "dex-url"
+   ],
+   "shop.izettle.com": [
+    "dex-url"
+   ],
+   "shop.izettletest.com": [
+    "dex-url"
+   ],
+   "sonos.com": [
+    "dex-url"
+   ],
+   "spotify.com": [
+    "dex-url"
+   ],
+   "ssrv.adjust.com": [
+    "dex-url"
+   ],
+   "ssrv.adjust.io": [
+    "dex-url"
+   ],
+   "subscription.adjust.com": [
+    "dex-url"
+   ],
+   "subscription.adjust.io": [
+    "dex-url"
+   ],
+   "subscription.izettle.com": [
+    "dex-url"
+   ],
+   "subscription.izettletest.com": [
+    "dex-url"
+   ],
+   "substackcdn.com": [
+    "dex-url"
+   ],
+   "support.google.com": [
+    "dex-url"
+   ],
+   "survey.qualtrics.com": [
+    "dex-url"
+   ],
+   "telemetry.atomicfi.com": [
+    "dex-url"
+   ],
+   "tools.ietf.org": [
+    "dex-url"
+   ],
+   "tracking.izettle.com": [
+    "dex-url"
+   ],
+   "tracking.izettletest.com": [
+    "dex-url"
+   ],
+   "tracking.zettlesandbox.com": [
+    "dex-url"
+   ],
+   "transact.atomicfi.com": [
+    "dex-url"
+   ],
+   "ulta.com": [
+    "dex-url"
+   ],
+   "upload.wikimedia.org": [
+    "dex-url"
+   ],
+   "upr-purchase-us-east-1.izettle.com": [
+    "dex-url"
+   ],
+   "upr-purchase-us-east-1.izettletest.com": [
+    "dex-url"
+   ],
+   "via.placeholder.com": [
+    "dex-url"
+   ],
+   "www.aa.com": [
+    "dex-url"
+   ],
+   "www.acehardware.com": [
+    "dex-url"
+   ],
+   "www.adidas.com": [
+    "dex-url"
+   ],
+   "www.adobe.com": [
+    "dex-url"
+   ],
+   "www.amazon.com": [
+    "dex-url"
+   ],
+   "www.android.com": [
+    "dex-url"
+   ],
+   "www.apple.com": [
+    "dex-url"
+   ],
+   "www.bestbuy.com": [
+    "dex-url"
+   ],
+   "www.booking.com": [
+    "dex-url"
+   ],
+   "www.buckmason.com": [
+    "dex-url"
+   ],
+   "www.cancel.paypal.com": [
+    "asset"
+   ],
+   "www.dell.com": [
+    "dex-url"
+   ],
+   "www.delta.com": [
+    "dex-url"
+   ],
+   "www.dickssportinggoods.com": [
+    "dex-url"
+   ],
+   "www.dior.com": [
+    "dex-url"
+   ],
+   "www.disneyplus.com": [
+    "dex-url"
+   ],
+   "www.example.com": [
+    "dex-url"
+   ],
+   "www.expedia.com": [
+    "dex-url"
+   ],
+   "www.fanatics.com": [
+    "dex-url"
+   ],
+   "www.farfetch.com": [
+    "dex-url"
+   ],
+   "www.fca.org.uk": [
+    "dex-url"
+   ],
+   "www.fdic.gov": [
+    "dex-url"
+   ],
+   "www.fedex.com": [
+    "dex-url"
+   ],
+   "www.figma.com": [
+    "dex-url"
+   ],
+   "www.financial-ombudsman.org.uk": [
+    "dex-url"
+   ],
+   "www.fscs.org.uk": [
+    "dex-url"
+   ],
+   "www.google.com": [
+    "dex-url"
+   ],
+   "www.googleapis.com": [
+    "dex-url"
+   ],
+   "www.grammarly.com": [
+    "dex-url"
+   ],
+   "www.hm.com": [
+    "dex-url"
+   ],
+   "www.homedepot.com": [
+    "dex-url"
+   ],
+   "www.hulu.com": [
+    "dex-url"
+   ],
+   "www.ikea.com": [
+    "dex-url"
+   ],
+   "www.instacart.com": [
+    "dex-url"
+   ],
+   "www.irs.gov": [
+    "dex-url"
+   ],
+   "www.jcrew.com": [
+    "dex-url"
+   ],
+   "www.kayak.com": [
+    "dex-url"
+   ],
+   "www.kiehls.com": [
+    "dex-url"
+   ],
+   "www.kith.com": [
+    "dex-url"
+   ],
+   "www.lululemon.com": [
+    "dex-url"
+   ],
+   "www.macys.com": [
+    "dex-url"
+   ],
+   "www.madewell.com": [
+    "dex-url"
+   ],
+   "www.mastercard.com": [
+    "dex-url"
+   ],
+   "www.microsoft.com": [
+    "dex-url"
+   ],
+   "www.mockcoffeeshop.com": [
+    "dex-url"
+   ],
+   "www.moneypass.com": [
+    "dex-url"
+   ],
+   "www.netflix.com": [
+    "dex-url"
+   ],
+   "www.newbalance.com": [
+    "dex-url"
+   ],
+   "www.nike.com": [
+    "dex-url"
+   ],
+   "www.nordstrom.com": [
+    "dex-url"
+   ],
+   "www.notion.so": [
+    "dex-url"
+   ],
+   "www.oecd.org": [
+    "dex-url"
+   ],
+   "www.paramountplus.com": [
+    "dex-url"
+   ],
+   "www.paypal-status.com": [
+    "dex-url"
+   ],
+   "www.paypal.com": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "www.paypalobjects.com": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "www.return.paypal.com": [
+    "asset"
+   ],
+   "www.sakara.com": [
+    "dex-url"
+   ],
+   "www.samsung.com": [
+    "dex-url"
+   ],
+   "www.sephora.com": [
+    "dex-url"
+   ],
+   "www.slf4j.org": [
+    "dex-url"
+   ],
+   "www.spotify.com": [
+    "dex-url"
+   ],
+   "www.staples.com": [
+    "dex-url"
+   ],
+   "www.starbucks.com": [
+    "dex-url"
+   ],
+   "www.subscriptioninsider.com": [
+    "dex-url"
+   ],
+   "www.target.com": [
+    "dex-url"
+   ],
+   "www.tcgplayer.com": [
+    "dex-url"
+   ],
+   "www.thebancorp.com": [
+    "dex-url"
+   ],
+   "www.trip.com": [
+    "dex-url"
+   ],
+   "www.tripadvisor.com": [
+    "dex-url"
+   ],
+   "www.uber.com": [
+    "dex-url"
+   ],
+   "www.ulta.com": [
+    "dex-url"
+   ],
+   "www.unicefusa.org": [
+    "dex-url"
+   ],
+   "www.visa.com": [
+    "dex-url"
+   ],
+   "www.walgreens.com": [
+    "dex-url"
+   ],
+   "www.walmart.com": [
+    "dex-url"
+   ],
+   "www.wayfair.com": [
+    "dex-url"
+   ],
+   "www.xoom.com": [
+    "dex-url"
+   ],
+   "www.youtube.com": [
+    "dex-url"
+   ],
+   "www.zara.com": [
+    "dex-url"
+   ],
+   "www.zettle.com": [
+    "dex-url"
+   ],
+   "www.zettlesandbox.com": [
+    "dex-url"
+   ],
+   "youtrack.jetbrains.com": [
+    "dex-url"
+   ]
+  },
+  "first_party_prod": [
+   "api-m-cloudflare.paypal.com",
+   "api-m-edge.paypal.com",
+   "api-m.paypal.com",
+   "api.paypal.com",
+   "b.stats.paypal.com",
+   "c.paypal.com",
+   "cdn.paypal.com",
+   "crypto-icons.paypal.com",
+   "lib.android.paypal.com",
+   "media.venmo.com",
+   "paypal.com",
+   "paypalobjects.com",
+   "pics.paypal.com",
+   "www.cancel.paypal.com",
+   "www.paypal.com",
+   "www.paypalobjects.com",
+   "www.return.paypal.com"
+  ],
+  "non_production_dropped": 33
+ },
+ {
+  "package": "com.revolut.revolut",
+  "version": "10.159",
+  "nsc_domains": [],
+  "hosts": {
+   "account.firstvet.com": [
+    "dex-url"
+   ],
+   "accounts.google.com": [
+    "dex-url"
+   ],
+   "aomedia.org": [
+    "dex-url"
+   ],
+   "api.cb-device-intelligence.com": [
+    "dex-url"
+   ],
+   "api.onfido.com": [
+    "dex-url"
+   ],
+   "api.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "app-measurement.com": [
+    "dex-url"
+   ],
+   "app.swish.nu": [
+    "dex-url"
+   ],
+   "app.usercentrics.eu": [
+    "dex-url"
+   ],
+   "appgallery.huawei.com": [
+    "dex-url"
+   ],
+   "apps.drivewealth.com": [
+    "dex-url"
+   ],
+   "apps.shopify.com": [
+    "dex-url"
+   ],
+   "aps-webhandler.appsflyer.com": [
+    "dex-url"
+   ],
+   "aqueduct.revolut.codes": [
+    "dex"
+   ],
+   "aqueduct.revolut.com": [
+    "dex"
+   ],
+   "assets.onfido.com": [
+    "dex-url"
+   ],
+   "assets.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "auth.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "avatar.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "azonnalifizetes.hu": [
+    "dex-url"
+   ],
+   "callback.revolut.com": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "catalogo-vpfe-hab.dian.gov.co": [
+    "dex-url"
+   ],
+   "cdn.ext-development.fourthline.com": [
+    "dex-url"
+   ],
+   "cdn.ext.fourthline.com": [
+    "dex-url"
+   ],
+   "cdn.plaid.com": [
+    "dex-url"
+   ],
+   "cdn.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "cf.bstatic.com": [
+    "dex-url"
+   ],
+   "charts.revolut.codes": [
+    "dex",
+    "dex-url"
+   ],
+   "charts.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "chat.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "checkout.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "citymapper.com": [
+    "dex-url"
+   ],
+   "console.firebase.google.com": [
+    "dex-url"
+   ],
+   "contentmx.okcoin.com": [
+    "dex-url"
+   ],
+   "cpg.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "craigrussell.io": [
+    "dex-url"
+   ],
+   "crbug.com": [
+    "dex-url"
+   ],
+   "default.url": [
+    "dex-url"
+   ],
+   "developer.android.com": [
+    "dex-url"
+   ],
+   "developer.apple.com": [
+    "dex-url"
+   ],
+   "docs.google.com": [
+    "dex-url"
+   ],
+   "documentation.onfido.com": [
+    "dex-url"
+   ],
+   "exchange.revolut.codes": [
+    "dex",
+    "dex-url"
+   ],
+   "exchange.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "failover.revolut.codes": [
+    "dex"
+   ],
+   "fcmregistrations.googleapis.com": [
+    "dex-url"
+   ],
+   "files.adviserinfo.sec.gov": [
+    "dex-url"
+   ],
+   "firebase-settings.crashlytics.com": [
+    "dex-url"
+   ],
+   "firebase.google.com": [
+    "dex-url"
+   ],
+   "firebaseinstallations.googleapis.com": [
+    "dex-url"
+   ],
+   "firebaseremoteconfig.googleapis.com": [
+    "dex-url"
+   ],
+   "firebaseremoteconfigrealtime.googleapis.com": [
+    "dex-url"
+   ],
+   "fourthline.com": [
+    "dex-url"
+   ],
+   "get.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "github.com": [
+    "dex-url"
+   ],
+   "goo.gl": [
+    "dex-url"
+   ],
+   "goo.gle": [
+    "dex-url"
+   ],
+   "google.com": [
+    "dex-url"
+   ],
+   "help.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "in-api.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "incode.com": [
+    "dex-url"
+   ],
+   "invest.revolut.codes": [
+    "dex",
+    "dex-url"
+   ],
+   "invest.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "issuetracker.google.com": [
+    "dex-url"
+   ],
+   "kotl.in": [
+    "dex-url"
+   ],
+   "ktor.io": [
+    "dex-url"
+   ],
+   "legal.drivewealth.com": [
+    "dex-url"
+   ],
+   "m.stripe.network": [
+    "dex-url"
+   ],
+   "mapi.ext.fourthline.com": [
+    "dex-url"
+   ],
+   "merchant-redirect.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "merchant.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "native-app-sdk-api.trustdock-ekyc.com": [
+    "dex-url"
+   ],
+   "oba-br.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "oba.revolut.com": [
+    "dex"
+   ],
+   "onfido.com": [
+    "dex-url"
+   ],
+   "openauth.alipay.com": [
+    "dex-url"
+   ],
+   "pagead2.googlesyndication.com": [
+    "dex-url"
+   ],
+   "partner.skycash.com": [
+    "dex-url"
+   ],
+   "partners.shopify.com": [
+    "dex-url"
+   ],
+   "pay.revolut.com": [
+    "dex"
+   ],
+   "play.google.com": [
+    "dex-url"
+   ],
+   "pos.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "r.revolut.codes": [
+    "dex"
+   ],
+   "ramp.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "raw.githubusercontent.com": [
+    "dex-url"
+   ],
+   "render.alipay.com": [
+    "dex-url"
+   ],
+   "reports.adviserinfo.sec.gov": [
+    "dex-url"
+   ],
+   "reservations.revolut.codes": [
+    "dex",
+    "dex-url"
+   ],
+   "reservations.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "revolut.atlassian.net": [
+    "dex-url"
+   ],
+   "revolut.com": [
+    "dex-url"
+   ],
+   "revolut.me": [
+    "dex-url"
+   ],
+   "revolutbusiness.onelink.me": [
+    "dex-url"
+   ],
+   "robinhood.com": [
+    "dex-url"
+   ],
+   "sc.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "scoring-eu.credolab.com": [
+    "dex-url"
+   ],
+   "sdk.onfido.com": [
+    "dex-url"
+   ],
+   "sede.agenciatributaria.gob.es": [
+    "dex-url"
+   ],
+   "signin.kontomatik.com": [
+    "dex-url"
+   ],
+   "sso.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "storage.googleapis.com": [
+    "dex-url"
+   ],
+   "support.google.com": [
+    "dex-url"
+   ],
+   "transact.atomicfi.com": [
+    "dex-url"
+   ],
+   "vision-api.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "www.aig.ie": [
+    "dex-url"
+   ],
+   "www.argentina.gob.ar": [
+    "dex-url"
+   ],
+   "www.crossriver.com": [
+    "dex-url"
+   ],
+   "www.dian.gov.co": [
+    "dex-url"
+   ],
+   "www.facebook.com": [
+    "dex-url"
+   ],
+   "www.fca.org.uk": [
+    "dex-url"
+   ],
+   "www.financial-ombudsman.org.uk": [
+    "dex-url"
+   ],
+   "www.fscs.org.uk": [
+    "dex-url"
+   ],
+   "www.google.com": [
+    "dex-url"
+   ],
+   "www.googleadservices.com": [
+    "dex-url"
+   ],
+   "www.googleapis.com": [
+    "dex-url"
+   ],
+   "www.gov.uk": [
+    "dex-url"
+   ],
+   "www.impots.gouv.fr": [
+    "dex-url"
+   ],
+   "www.lead.bank": [
+    "dex-url"
+   ],
+   "www.petalmaps.com": [
+    "dex-url"
+   ],
+   "www.qover.com": [
+    "dex-url"
+   ],
+   "www.recaptcha.net": [
+    "dex-url"
+   ],
+   "www.revolut.com": [
+    "dex",
+    "dex-url"
+   ],
+   "www.service-public.gouv.fr": [
+    "dex-url"
+   ],
+   "www.sipc.org": [
+    "dex-url"
+   ],
+   "www.slf4j.org": [
+    "dex-url"
+   ],
+   "www.viaverde.pt": [
+    "dex-url"
+   ],
+   "www.waze.com": [
+    "dex-url"
+   ],
+   "youtrack.jetbrains.com": [
+    "dex-url"
+   ]
+  },
+  "first_party_prod": [
+   "api.revolut.com",
+   "aqueduct.revolut.codes",
+   "aqueduct.revolut.com",
+   "assets.revolut.com",
+   "auth.revolut.com",
+   "avatar.revolut.com",
+   "callback.revolut.com",
+   "cdn.revolut.com",
+   "charts.revolut.codes",
+   "charts.revolut.com",
+   "chat.revolut.com",
+   "checkout.revolut.com",
+   "cpg.revolut.com",
+   "exchange.revolut.codes",
+   "exchange.revolut.com",
+   "failover.revolut.codes",
+   "get.revolut.com",
+   "help.revolut.com",
+   "in-api.revolut.com",
+   "invest.revolut.codes",
+   "invest.revolut.com",
+   "merchant-redirect.revolut.com",
+   "merchant.revolut.com",
+   "oba-br.revolut.com",
+   "oba.revolut.com",
+   "pay.revolut.com",
+   "pos.revolut.com",
+   "r.revolut.codes",
+   "ramp.revolut.com",
+   "reservations.revolut.codes",
+   "reservations.revolut.com",
+   "revolut.com",
+   "sc.revolut.com",
+   "sso.revolut.com",
+   "vision-api.revolut.com",
+   "www.revolut.com"
+  ],
+  "non_production_dropped": 6
+ },
+ {
+  "package": "com.santander.app",
+  "version": "27.1.10.0",
+  "nsc_domains": [
+   "tags.tiqcdn.com"
+  ],
+  "hosts": {
+   "abrasuaconta.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "accounts.google.com": [
+    "dex-url"
+   ],
+   "aomedia.org": [
+    "dex-url"
+   ],
+   "api.esfera.site": [
+    "dex-url"
+   ],
+   "api.whatsapp.com": [
+    "dex-url"
+   ],
+   "app-measurement.com": [
+    "dex-url"
+   ],
+   "app.santander.com": [
+    "dex"
+   ],
+   "apps.samsung.com": [
+    "dex-url"
+   ],
+   "assets.adobedtm.com": [
+    "dex-url"
+   ],
+   "authenticatorapp.santander.com.br": [
+    "dex"
+   ],
+   "bcdn-god.we-stats.com": [
+    "dex-url"
+   ],
+   "bf75937itj.bf.dynatrace.com": [
+    "dex-url"
+   ],
+   "bf76950hes.bf.dynatrace.com": [
+    "dex-url"
+   ],
+   "cdn.prod.website-files.com": [
+    "dex-url"
+   ],
+   "chat.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "cms.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "codepush.appcenter.ms": [
+    "dex-url"
+   ],
+   "console.firebase.google.com": [
+    "dex-url"
+   ],
+   "cross.api.santander.com.br": [
+    "dex"
+   ],
+   "cross.api.santanderbr.corphttps": [
+    "dex-url"
+   ],
+   "datatracker.ietf.org": [
+    "dex-url"
+   ],
+   "default.url": [
+    "dex-url"
+   ],
+   "developer.android.com": [
+    "dex-url"
+   ],
+   "developer.apple.com": [
+    "dex-url"
+   ],
+   "device.griffon.adobe.com": [
+    "dex-url"
+   ],
+   "dns.google": [
+    "dex-url"
+   ],
+   "docs.google.com": [
+    "dex-url"
+   ],
+   "docs.swmansion.com": [
+    "dex-url"
+   ],
+   "dpm.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "drive.google.com": [
+    "dex-url"
+   ],
+   "dummyjson.com": [
+    "dex-url"
+   ],
+   "esbapi-geo.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "esbapi-img.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "esbapi.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "firebase-settings.crashlytics.com": [
+    "dex-url"
+   ],
+   "firebase.google.com": [
+    "dex-url"
+   ],
+   "firebaseappcheck.googleapis.com": [
+    "dex-url"
+   ],
+   "firebaseremoteconfig.googleapis.com": [
+    "dex-url"
+   ],
+   "firebaseremoteconfigrealtime.googleapis.com": [
+    "dex-url"
+   ],
+   "github.com": [
+    "dex-url"
+   ],
+   "gmail.com": [
+    "dex-url"
+   ],
+   "goo.gl": [
+    "dex-url"
+   ],
+   "goo.gle": [
+    "dex-url"
+   ],
+   "google.com": [
+    "dex-url"
+   ],
+   "gw.api.santander.com.br": [
+    "dex"
+   ],
+   "i18n.prod.ownid.com": [
+    "dex-url"
+   ],
+   "ibpf.api.santander.com.br": [
+    "dex"
+   ],
+   "issuetracker.google.com": [
+    "dex-url"
+   ],
+   "jsoup.org": [
+    "dex-url"
+   ],
+   "ktor.io": [
+    "dex-url"
+   ],
+   "log-3683a5b3.us.v2.we-stats.com": [
+    "dex-url"
+   ],
+   "log-snowtest.us.v2.customers.biocatch.com": [
+    "dex-url"
+   ],
+   "m.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "maps.googleapis.com": [
+    "dex-url"
+   ],
+   "mbb.santanderinvest.com.br": [
+    "dex-url"
+   ],
+   "mbbapi.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mbbdeploy.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mbbhk.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mbbocu.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "mbpf.api.santander.com.br": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "mbpj.api.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "msg.api.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "ns.adobe.com": [
+    "dex-url"
+   ],
+   "oa2-cip-auth.api.santander.com.br": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "octagora.com": [
+    "dex-url"
+   ],
+   "odsapi.santander.com.br": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "odsassets.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "odsdigital.prod.hy.santander.com.br": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "odswss.santander.com.br": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "pagead2.googlesyndication.com": [
+    "dex-url"
+   ],
+   "pay.google.com": [
+    "dex-url"
+   ],
+   "pdfdummyurl.es": [
+    "dex-url"
+   ],
+   "pf.santander.aceservices.accenture.com": [
+    "dex-url"
+   ],
+   "phw5z4ko5b.trkcliq.com": [
+    "dex-url"
+   ],
+   "play.google.com": [
+    "dex-url"
+   ],
+   "plus.google.com": [
+    "dex-url"
+   ],
+   "portal.octagora.com": [
+    "dex-url"
+   ],
+   "portalhk.santander.com.br": [
+    "dex"
+   ],
+   "pubads.g.doubleclick.net": [
+    "dex-url"
+   ],
+   "r.android.com": [
+    "dex-url"
+   ],
+   "santander.com.br": [
+    "dex-url"
+   ],
+   "santander.custhelp.com": [
+    "dex-url"
+   ],
+   "santanderfinanciamentos.com.br": [
+    "dex-url"
+   ],
+   "sdd.api.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "secure.checkout.visa.com": [
+    "dex-url"
+   ],
+   "square.github.io": [
+    "dex-url"
+   ],
+   "src.mastercard.com": [
+    "dex-url"
+   ],
+   "ssl.google-analytics.com": [
+    "dex-url"
+   ],
+   "support.google.com": [
+    "dex-url"
+   ],
+   "sustentabilidade.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "taa.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "tags.tiqcdn.com": [
+    "dex-url",
+    "nsc"
+   ],
+   "tagsantander.semparar.com.br": [
+    "dex-url"
+   ],
+   "techdocs.akamai.com": [
+    "dex-url"
+   ],
+   "tools.ietf.org": [
+    "dex-url"
+   ],
+   "webview.ownid.com": [
+    "dex-url"
+   ],
+   "ws.parla.com.br": [
+    "dex-url"
+   ],
+   "wup-3683a5b3.us.v2.we-stats.com": [
+    "dex-url"
+   ],
+   "wup-snowtest.us.v2.customers.biocatch.com": [
+    "dex-url"
+   ],
+   "www.adobe.com": [
+    "dex-url"
+   ],
+   "www.cliente.santanderfinanciamentos.com.br": [
+    "dex-url"
+   ],
+   "www.datablink.com": [
+    "dex-url"
+   ],
+   "www.example.com": [
+    "dex-url"
+   ],
+   "www.facebook.com": [
+    "dex-url"
+   ],
+   "www.google-analytics.com": [
+    "dex-url"
+   ],
+   "www.google.com": [
+    "dex-url"
+   ],
+   "www.google.com.br": [
+    "dex-url"
+   ],
+   "www.googleadservices.com": [
+    "dex-url"
+   ],
+   "www.googleapis.com": [
+    "dex-url"
+   ],
+   "www.googleoptimize.com": [
+    "dex-url"
+   ],
+   "www.googletagmanager.com": [
+    "dex-url"
+   ],
+   "www.instagram.com": [
+    "dex-url"
+   ],
+   "www.negociosimobiliarios.santander.com.br": [
+    "dex",
+    "dex-url"
+   ],
+   "www.santander.com.br": [
+    "asset",
+    "dex",
+    "dex-url"
+   ],
+   "www.santandercorretora.com.br": [
+    "dex-url"
+   ],
+   "www.santanderfinanciamentos.com.br": [
+    "dex-url"
+   ],
+   "www.semparar.com.br": [
+    "dex-url"
+   ],
+   "www.twitter.com": [
+    "dex-url"
+   ],
+   "www.webcasas.com.br": [
+    "dex-url"
+   ],
+   "www.youtube.com": [
+    "dex-url"
+   ],
+   "youtrack.jetbrains.com": [
+    "dex-url"
+   ]
+  },
+  "first_party_prod": [
+   "abrasuaconta.santander.com.br",
+   "app.santander.com",
+   "authenticatorapp.santander.com.br",
+   "chat.santander.com.br",
+   "cms.santander.com.br",
+   "cross.api.santander.com.br",
+   "dpm.santander.com.br",
+   "esbapi-geo.santander.com.br",
+   "esbapi-img.santander.com.br",
+   "esbapi.santander.com.br",
+   "gw.api.santander.com.br",
+   "ibpf.api.santander.com.br",
+   "m.santander.com.br",
+   "mbbapi.santander.com.br",
+   "mbbdeploy.santander.com.br",
+   "mbbhk.santander.com.br",
+   "mbbocu.santander.com.br",
+   "mbpf.api.santander.com.br",
+   "mbpj.api.santander.com.br",
+   "msg.api.santander.com.br",
+   "oa2-cip-auth.api.santander.com.br",
+   "odsapi.santander.com.br",
+   "odsassets.santander.com.br",
+   "odsdigital.prod.hy.santander.com.br",
+   "odswss.santander.com.br",
+   "portalhk.santander.com.br",
+   "santander.com.br",
+   "sdd.api.santander.com.br",
+   "sustentabilidade.santander.com.br",
+   "taa.santander.com.br",
+   "www.negociosimobiliarios.santander.com.br",
+   "www.santander.com.br"
+  ],
+  "non_production_dropped": 33
+ }
+]

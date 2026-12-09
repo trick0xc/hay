@@ -1,0 +1,228 @@
+family,app,host,source
+banking,Itau,abrecontapf-bluegreen.cloud.itau.com.br,dex+dex-url
+banking,Itau,abrecontapf-green.cloud.itau.com.br,dex+dex-url
+banking,Itau,abrecontapf.native.cloud.itau.com.br,dex+dex-url+nsc
+banking,Itau,android.sdk.itau.com.br,dex
+banking,Itau,apicd.cloud.itau.com.br,dex+dex-url+nsc
+banking,Itau,bankline.itau.com.br,dex+dex-url
+banking,Itau,banner1.itau.com.br,dex+dex-url+nsc
+banking,Itau,canaisassistidos-iumessenger-pro.api.cloud.itau.com.br,dex+dex-url+nsc
+banking,Itau,canaispfemprestimos.cloud.itau.com.br,dex+dex-url+nsc
+banking,Itau,canaryitiapi.itau.com.br,dex+dex-url
+banking,Itau,canaryitiapi1.itau.com.br,dex
+banking,Itau,canaryitiapi2.itau.com.br,dex
+banking,Itau,canaryitiapi3.itau.com.br,dex
+banking,Itau,canaryitiapi4.itau.com.br,dex
+banking,Itau,canaryitiapi5.itau.com.br,dex
+banking,Itau,canaryitiapi6.itau.com.br,dex
+banking,Itau,canaryitiapi7.itau.com.br,dex
+banking,Itau,canaryitiapi8.itau.com.br,dex
+banking,Itau,cloud.itau.com.br,dex
+banking,Itau,correio.itau.com.br,dex
+banking,Itau,correspondenciasdigitais.itau.com.br,dex+dex-url
+banking,Itau,estatico.itau.com.br,dex+dex-url+nsc
+banking,Itau,id.opf.itau.com.br,dex+nsc
+banking,Itau,ids.cloud.itau.com.br,dex+dex-url
+banking,Itau,internet.itau.com.br,dex+dex-url
+banking,Itau,ishop.cloud.itau.com.br,dex+dex-url+nsc
+banking,Itau,itau.com.br,dex-url
+banking,Itau,itaupay.cloud.itau.com.br,dex+nsc
+banking,Itau,itiapi.gtm.itau.com.br,dex
+banking,Itau,itiapi.itau.com.br,dex+dex-url
+banking,Itau,itiapi1.itau.com.br,dex
+banking,Itau,itiapi2.itau.com.br,dex
+banking,Itau,itiapi3.itau.com.br,dex
+banking,Itau,itiapi4.itau.com.br,dex
+banking,Itau,itiapi5.itau.com.br,dex
+banking,Itau,itiapi6.itau.com.br,dex
+banking,Itau,itiapi7.itau.com.br,dex
+banking,Itau,itiapi8.itau.com.br,dex
+banking,Itau,jarvisinternet.itau,nsc
+banking,Itau,loginerrocustomizado.cloud.itau.com.br,dex+dex-url
+banking,Itau,microfrontend.cloud.itau.com.br,dex+dex-url+nsc
+banking,Itau,mobile.itau.com.br,dex+dex-url
+banking,Itau,mobilecartoes.itau.com.br,dex+dex-url
+banking,Itau,mobilecartoes1.itau.com.br,dex
+banking,Itau,mobilecartoes10.itau.com.br,dex
+banking,Itau,mobilecartoes11.itau.com.br,dex
+banking,Itau,mobilecartoes12.itau.com.br,dex
+banking,Itau,mobilecartoes2.itau.com.br,dex
+banking,Itau,mobilecartoes3.itau.com.br,dex
+banking,Itau,mobilecartoes4.itau.com.br,dex
+banking,Itau,mobilecartoes5.itau.com.br,dex
+banking,Itau,mobilecartoes6.itau.com.br,dex
+banking,Itau,mobilecartoes7.itau.com.br,dex
+banking,Itau,mobilecartoes8.itau.com.br,dex
+banking,Itau,mobilecartoes9.itau.com.br,dex
+banking,Itau,mobileempresas.itau.com.br,dex+dex-url
+banking,Itau,mobileempresas1.itau.com.br,dex
+banking,Itau,mobileempresas10.itau.com.br,dex
+banking,Itau,mobileempresas11.itau.com.br,dex
+banking,Itau,mobileempresas12.itau.com.br,dex
+banking,Itau,mobileempresas2.itau.com.br,dex
+banking,Itau,mobileempresas3.itau.com.br,dex
+banking,Itau,mobileempresas4.itau.com.br,dex
+banking,Itau,mobileempresas5.itau.com.br,dex
+banking,Itau,mobileempresas6.itau.com.br,dex
+banking,Itau,mobileempresas7.itau.com.br,dex
+banking,Itau,mobileempresas8.itau.com.br,dex
+banking,Itau,mobileempresas9.itau.com.br,dex
+banking,Itau,mobileempsatlas.itau.com.br,dex+dex-url
+banking,Itau,mobilepessoafisica.itau.com.br,dex+dex-url
+banking,Itau,mobilepessoafisica1.itau.com.br,dex+dex-url
+banking,Itau,mobilepessoafisica10.itau.com.br,dex
+banking,Itau,mobilepessoafisica11.itau.com.br,dex
+banking,Itau,mobilepessoafisica12.itau.com.br,dex
+banking,Itau,mobilepessoafisica2.itau.com.br,dex+dex-url
+banking,Itau,mobilepessoafisica3.itau.com.br,dex+dex-url
+banking,Itau,mobilepessoafisica4.itau.com.br,dex+dex-url
+banking,Itau,mobilepessoafisica5.itau.com.br,dex+dex-url
+banking,Itau,mobilepessoafisica6.itau.com.br,dex+dex-url
+banking,Itau,mobilepessoafisica7.itau.com.br,dex
+banking,Itau,mobilepessoafisica8.itau.com.br,dex
+banking,Itau,mobilepessoafisica9.itau.com.br,dex
+banking,Itau,mobilepf-blue.cloud.itau.com.br,dex+dex-url+nsc
+banking,Itau,mobilepf-green.cloud.itau.com.br,dex+dex-url+nsc
+banking,Itau,mobilepf-piloto.cloud.itau.com.br,dex+dex-url+nsc
+banking,Itau,piloto.itau.com.br,dex+dex-url
+banking,Itau,pilotowv.itau.com.br,dex+dex-url
+banking,Itau,plataformae2e.itau.com,dex
+banking,Itau,portal-sinistro.cloud.itau.com.br,dex+dex-url
+banking,Itau,shwxh0002cld.itau,nsc
+banking,Itau,shxxh0014cla.itau,nsc
+banking,Itau,srvs.itau.com,dex
+banking,Itau,superapp.cloud.itau.com.br,dex+dex-url+nsc
+banking,Itau,tarjetas.itau.com,dex
+banking,Itau,walletsecommerce.cloud.itau.com.br,dex+nsc
+banking,Itau,ww70.itau.com.br,dex+dex-url
+banking,Itau,www.itau.com.br,dex+dex-url+nsc
+banking,Mercado Pago,ads-events.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,api.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,api.mercadopago.com,asset+dex+dex-url
+banking,Mercado Pago,articulo.mercadolibre.com,dex
+banking,Mercado Pago,auth.mercadopago.com.br,dex+dex-url
+banking,Mercado Pago,ayuda.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,bcs.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,click1.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,click1.mercadolivre.com.br,dex
+banking,Mercado Pago,conteudo.mercadopago.com.br,asset
+banking,Mercado Pago,events.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,frontend.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,help.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,lista.mercadolivre.com.br,dex+dex-url
+banking,Mercado Pago,login-mobile.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,matt.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,matt.mercadopago.com,dex+dex-url
+banking,Mercado Pago,mercadopago.com,dex-url
+banking,Mercado Pago,mercadopago.com.br,dex-url
+banking,Mercado Pago,mobile.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,mobile.mercadopago.com,dex+dex-url
+banking,Mercado Pago,myaccount.mercadolibre.com,dex
+banking,Mercado Pago,native.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,omega.mercadopago.com,asset+dex
+banking,Mercado Pago,omega.mercadopago.com.br,dex
+banking,Mercado Pago,perfil.mercadolibre.com,dex
+banking,Mercado Pago,play.mercadolibre.com,asset
+banking,Mercado Pago,play.mercadolivre.com.br,asset
+banking,Mercado Pago,vendedores.mercadolibre.com,asset
+banking,Mercado Pago,www.mercadolibre.com,dex+dex-url
+banking,Mercado Pago,www.mercadolivre.com.br,dex+dex-url
+banking,Mercado Pago,www.mercadopago.com,asset+dex+dex-url
+banking,Mercado Pago,www.mercadopago.com.br,asset+dex+dex-url
+banking,Nubank,blog.nubank.com.br,asset+so
+banking,Nubank,cdn.nubank.com.br,asset
+banking,Nubank,international.nubank.com.br,asset
+banking,Nubank,mcp.nubank.com.br,asset
+banking,Nubank,prod-cdn.nubank.com.br,asset
+banking,Nubank,prod-global-discovery-cf.nu.com.co,so
+banking,Nubank,prod-global-discovery-cf.nu.com.mx,so
+banking,Nubank,prod-global-discovery-cf.nubank.com.br,so
+banking,Nubank,prod-global-stormguild.nubank.com.br,so
+banking,Nubank,sofipo.nu.com.mx,asset
+banking,Nubank,www.nu.com.mx,asset
+banking,Nubank,www.nubank.com.br,asset
+payments,PayPal,api-m-cloudflare.paypal.com,dex
+payments,PayPal,api-m-edge.paypal.com,dex+dex-url
+payments,PayPal,api-m.paypal.com,dex+dex-url
+payments,PayPal,api.paypal.com,dex+dex-url
+payments,PayPal,b.stats.paypal.com,dex+dex-url
+payments,PayPal,c.paypal.com,dex+dex-url
+payments,PayPal,cdn.paypal.com,dex
+payments,PayPal,crypto-icons.paypal.com,dex+dex-url
+payments,PayPal,lib.android.paypal.com,dex
+payments,PayPal,media.venmo.com,dex+dex-url
+payments,PayPal,paypal.com,dex-url+nsc
+payments,PayPal,paypalobjects.com,nsc
+payments,PayPal,pics.paypal.com,asset+dex+dex-url
+payments,PayPal,www.cancel.paypal.com,asset
+payments,PayPal,www.paypal.com,asset+dex+dex-url
+payments,PayPal,www.paypalobjects.com,asset+dex+dex-url
+payments,PayPal,www.return.paypal.com,asset
+banking,Revolut,api.revolut.com,dex+dex-url
+banking,Revolut,aqueduct.revolut.codes,dex
+banking,Revolut,aqueduct.revolut.com,dex
+banking,Revolut,assets.revolut.com,dex+dex-url
+banking,Revolut,auth.revolut.com,dex+dex-url
+banking,Revolut,avatar.revolut.com,dex+dex-url
+banking,Revolut,callback.revolut.com,asset+dex+dex-url
+banking,Revolut,cdn.revolut.com,dex+dex-url
+banking,Revolut,charts.revolut.codes,dex+dex-url
+banking,Revolut,charts.revolut.com,dex+dex-url
+banking,Revolut,chat.revolut.com,dex+dex-url
+banking,Revolut,checkout.revolut.com,dex+dex-url
+banking,Revolut,cpg.revolut.com,dex+dex-url
+banking,Revolut,exchange.revolut.codes,dex+dex-url
+banking,Revolut,exchange.revolut.com,dex+dex-url
+banking,Revolut,failover.revolut.codes,dex
+banking,Revolut,get.revolut.com,dex+dex-url
+banking,Revolut,help.revolut.com,dex+dex-url
+banking,Revolut,in-api.revolut.com,dex+dex-url
+banking,Revolut,invest.revolut.codes,dex+dex-url
+banking,Revolut,invest.revolut.com,dex+dex-url
+banking,Revolut,merchant-redirect.revolut.com,dex+dex-url
+banking,Revolut,merchant.revolut.com,dex+dex-url
+banking,Revolut,oba-br.revolut.com,dex+dex-url
+banking,Revolut,oba.revolut.com,dex
+banking,Revolut,pay.revolut.com,dex
+banking,Revolut,pos.revolut.com,dex+dex-url
+banking,Revolut,r.revolut.codes,dex
+banking,Revolut,ramp.revolut.com,dex+dex-url
+banking,Revolut,reservations.revolut.codes,dex+dex-url
+banking,Revolut,reservations.revolut.com,dex+dex-url
+banking,Revolut,revolut.com,dex-url
+banking,Revolut,sc.revolut.com,dex+dex-url
+banking,Revolut,sso.revolut.com,dex+dex-url
+banking,Revolut,vision-api.revolut.com,dex+dex-url
+banking,Revolut,www.revolut.com,dex+dex-url
+banking,Santander BR,abrasuaconta.santander.com.br,dex+dex-url
+banking,Santander BR,app.santander.com,dex
+banking,Santander BR,authenticatorapp.santander.com.br,dex
+banking,Santander BR,chat.santander.com.br,dex+dex-url
+banking,Santander BR,cms.santander.com.br,dex+dex-url
+banking,Santander BR,cross.api.santander.com.br,dex
+banking,Santander BR,dpm.santander.com.br,dex+dex-url
+banking,Santander BR,esbapi-geo.santander.com.br,dex+dex-url
+banking,Santander BR,esbapi-img.santander.com.br,dex+dex-url
+banking,Santander BR,esbapi.santander.com.br,dex+dex-url
+banking,Santander BR,gw.api.santander.com.br,dex
+banking,Santander BR,ibpf.api.santander.com.br,dex
+banking,Santander BR,m.santander.com.br,dex+dex-url
+banking,Santander BR,mbbapi.santander.com.br,dex+dex-url
+banking,Santander BR,mbbdeploy.santander.com.br,dex+dex-url
+banking,Santander BR,mbbhk.santander.com.br,dex+dex-url
+banking,Santander BR,mbbocu.santander.com.br,dex+dex-url
+banking,Santander BR,mbpf.api.santander.com.br,asset+dex+dex-url
+banking,Santander BR,mbpj.api.santander.com.br,dex+dex-url
+banking,Santander BR,msg.api.santander.com.br,dex+dex-url
+banking,Santander BR,oa2-cip-auth.api.santander.com.br,asset+dex+dex-url
+banking,Santander BR,odsapi.santander.com.br,asset+dex+dex-url
+banking,Santander BR,odsassets.santander.com.br,dex+dex-url
+banking,Santander BR,odsdigital.prod.hy.santander.com.br,asset+dex+dex-url
+banking,Santander BR,odswss.santander.com.br,asset+dex+dex-url
+banking,Santander BR,portalhk.santander.com.br,dex
+banking,Santander BR,santander.com.br,dex-url
+banking,Santander BR,sdd.api.santander.com.br,dex+dex-url
+banking,Santander BR,sustentabilidade.santander.com.br,dex+dex-url
+banking,Santander BR,taa.santander.com.br,dex+dex-url
+banking,Santander BR,www.negociosimobiliarios.santander.com.br,dex+dex-url
+banking,Santander BR,www.santander.com.br,asset+dex+dex-url

@@ -25,6 +25,7 @@ In late 2026 a rumour that "an AI lab broke RSA-2048" went viral. It was not sub
 | 6 | **Itaú, PayPal, Telegram, X and Discord** still sign their Android apps only with **RSA-1024** keys. WhatsApp and Santander keep **DSA-1024** for Android ≤ 12. WhatsApp, Instagram, Netflix and Signal rotated to RSA-4096 for Android 13+. | [findings/2026-12-09-android-apks.md](findings/2026-12-09-android-apks.md) |
 | 7 | The "ML-KEM/ML-DSA" strings in banking apps come from bundled BouncyCastle. We found no app-layer PQ in any bank app. | same |
 | 8 | **WhatsApp's app contains a post-quantum Noise handshake (ML-KEM-768 / ML-KEM-512+X25519) behind a remote flag.** Whether it is live is open. | same, §3 |
+| 9 | API hosts named inside 6 financial apps: **130 of 148** reachable pick `X25519MLKEM768`. **Itaú's 13 legacy mobile API hosts speak only TLS 1.2 with ECDHE P-256** (classical, harvest-now target). Which hosts the app actually calls is open. | [findings/2026-12-09-bank-api-tls.md](findings/2026-12-09-bank-api-tls.md) |
 
 What these numbers mean: the part of today's traffic that matters for *harvest now, decrypt later* (the key exchange) is largely PQ-hybrid on the web. The *authentication* layer (certificates, token signatures, E2E identity keys) is still RSA and elliptic curves, and a large quantum computer would break both.
 
@@ -50,6 +51,8 @@ python tools/jwks_audit.py data/jwks-$(date +%F).csv
 python tools/apk_signers.py <apps_dir> data/apk-signers-$(date +%F).json
 python tools/apk_audit.py   <apps_dir> data/apk-$(date +%F).json
 python tools/string_xref.py <app> MLKEM768
+python tools/apk_hosts.py   <apps_dir> data/apk-hosts-$(date +%F).json data/api-hosts-$(date +%F).csv
+python tools/tls_audit.py   data/api-hosts-$(date +%F).csv data/tls-api-$(date +%F).csv
 ```
 
 The network tools only do what a browser does when it opens a page (one TLS handshake) and download public OIDC discovery documents. No credentials, no scanning, no application data. The APK tools are static and read-only: they never install or run an app and never extract secrets.

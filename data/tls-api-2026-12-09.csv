@@ -1,0 +1,228 @@
+date,family,app,host,protocol,browser_group,pq_only,cert_alg,cert_bits,issuer,error
+2026-12-09,banking,Itau,abrecontapf-bluegreen.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,abrecontapf-green.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,abrecontapf.native.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,android.sdk.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,apicd.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,bankline.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,banner1.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,canaisassistidos-iumessenger-pro.api.cloud.itau.com.br,TLSv1.3,X25519,refused,RSA,2048,Amazon,
+2026-12-09,banking,Itau,canaispfemprestimos.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,canaryitiapi.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,canaryitiapi1.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,canaryitiapi2.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,canaryitiapi3.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,canaryitiapi4.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,canaryitiapi5.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,canaryitiapi6.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,canaryitiapi7.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,canaryitiapi8.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,cloud.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,correio.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,correspondenciasdigitais.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Itau,estatico.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Itau,id.opf.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,ids.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,internet.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,ishop.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Itau,itaupay.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,itiapi.gtm.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,itiapi.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,itiapi1.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,itiapi2.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,itiapi3.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,itiapi4.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,itiapi5.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,itiapi6.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,itiapi7.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,itiapi8.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,jarvisinternet.itau,,,,,,,no connection
+2026-12-09,banking,Itau,loginerrocustomizado.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,microfrontend.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,mobile.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,mobilecartoes.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobilecartoes1.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,mobilecartoes10.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobilecartoes11.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobilecartoes12.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobilecartoes2.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,mobilecartoes3.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobilecartoes4.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobilecartoes5.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobilecartoes6.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobilecartoes7.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobilecartoes8.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobilecartoes9.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobileempresas.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobileempresas1.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,mobileempresas10.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobileempresas11.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobileempresas12.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobileempresas2.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,mobileempresas3.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobileempresas4.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobileempresas5.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobileempresas6.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobileempresas7.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobileempresas8.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobileempresas9.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobileempsatlas.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobilepessoafisica.itau.com.br,TLSv1.3,X25519,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobilepessoafisica1.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobilepessoafisica10.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobilepessoafisica11.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobilepessoafisica12.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobilepessoafisica2.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,mobilepessoafisica3.itau.com.br,TLSv1.2,secp256r1,refused,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobilepessoafisica4.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobilepessoafisica5.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobilepessoafisica6.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,mobilepessoafisica7.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobilepessoafisica8.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobilepessoafisica9.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,mobilepf-blue.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,mobilepf-green.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,mobilepf-piloto.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,piloto.itau.com.br,,,,,,,no connection
+2026-12-09,banking,Itau,pilotowv.itau.com.br,,,,,,,timeout
+2026-12-09,banking,Itau,plataformae2e.itau.com,,,,,,,no connection
+2026-12-09,banking,Itau,portal-sinistro.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,shwxh0002cld.itau,,,,,,,no connection
+2026-12-09,banking,Itau,shxxh0014cla.itau,,,,,,,no connection
+2026-12-09,banking,Itau,srvs.itau.com,,,,,,,no connection
+2026-12-09,banking,Itau,superapp.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,tarjetas.itau.com,,,,,,,no connection
+2026-12-09,banking,Itau,walletsecommerce.cloud.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Itau,ww70.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,GlobalSign nv-sa,
+2026-12-09,banking,Itau,www.itau.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Mercado Pago,ads-events.mercadolibre.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,api.mercadolibre.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,api.mercadopago.com,TLSv1.3,X25519,refused,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Mercado Pago,articulo.mercadolibre.com,,,,,,,no connection
+2026-12-09,banking,Mercado Pago,auth.mercadopago.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Mercado Pago,ayuda.mercadolibre.com,,,,,,,no connection
+2026-12-09,banking,Mercado Pago,bcs.mercadolibre.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,click1.mercadolibre.com,,,,,,,no connection
+2026-12-09,banking,Mercado Pago,click1.mercadolivre.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,conteudo.mercadopago.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,events.mercadolibre.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,frontend.mercadolibre.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,help.mercadolibre.com,,,,,,,no connection
+2026-12-09,banking,Mercado Pago,lista.mercadolivre.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,login-mobile.mercadolibre.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,matt.mercadolibre.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,matt.mercadopago.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,mercadopago.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,mercadopago.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,mobile.mercadolibre.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,mobile.mercadopago.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Mercado Pago,myaccount.mercadolibre.com,,,,,,,no connection
+2026-12-09,banking,Mercado Pago,native.mercadolibre.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,omega.mercadopago.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,omega.mercadopago.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,perfil.mercadolibre.com,,,,,,,no connection
+2026-12-09,banking,Mercado Pago,play.mercadolibre.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,play.mercadolivre.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,vendedores.mercadolibre.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,www.mercadolibre.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,www.mercadolivre.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,www.mercadopago.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Mercado Pago,www.mercadopago.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Nubank,blog.nubank.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),Let's Encrypt,
+2026-12-09,banking,Nubank,cdn.nubank.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Nubank,international.nubank.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Nubank,mcp.nubank.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),Google Trust Services,
+2026-12-09,banking,Nubank,prod-cdn.nubank.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Nubank,prod-global-discovery-cf.nu.com.co,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Nubank,prod-global-discovery-cf.nu.com.mx,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Nubank,prod-global-discovery-cf.nubank.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Nubank,prod-global-stormguild.nubank.com.br,TLSv1.3,X25519,refused,RSA,2048,Amazon,
+2026-12-09,banking,Nubank,sofipo.nu.com.mx,,,,,,,no connection
+2026-12-09,banking,Nubank,www.nu.com.mx,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),Google Trust Services,
+2026-12-09,banking,Nubank,www.nubank.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,payments,PayPal,api-m-cloudflare.paypal.com,,,,,,,no connection
+2026-12-09,payments,PayPal,api-m-edge.paypal.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,payments,PayPal,api-m.paypal.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,payments,PayPal,api.paypal.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,payments,PayPal,b.stats.paypal.com,TLSv1.3,X25519,refused,RSA,2048,DigiCert Inc,
+2026-12-09,payments,PayPal,c.paypal.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,payments,PayPal,cdn.paypal.com,,,,,,,no connection
+2026-12-09,payments,PayPal,crypto-icons.paypal.com,,,,,,,no connection
+2026-12-09,payments,PayPal,lib.android.paypal.com,,,,,,,no connection
+2026-12-09,payments,PayPal,media.venmo.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,payments,PayPal,paypal.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,payments,PayPal,paypalobjects.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,payments,PayPal,pics.paypal.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,payments,PayPal,www.cancel.paypal.com,,,,,,,no connection
+2026-12-09,payments,PayPal,www.paypal.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,payments,PayPal,www.paypalobjects.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,payments,PayPal,www.return.paypal.com,,,,,,,no connection
+2026-12-09,banking,Revolut,api.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,aqueduct.revolut.codes,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,aqueduct.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Google Trust Services,
+2026-12-09,banking,Revolut,assets.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,auth.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,avatar.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,callback.revolut.com,,,,,,,no connection
+2026-12-09,banking,Revolut,cdn.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,charts.revolut.codes,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,charts.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,chat.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,checkout.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,cpg.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,exchange.revolut.codes,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,exchange.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,failover.revolut.codes,,,,,,,no connection
+2026-12-09,banking,Revolut,get.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),Let's Encrypt,
+2026-12-09,banking,Revolut,help.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,in-api.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,invest.revolut.codes,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,invest.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,merchant-redirect.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,merchant.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,oba-br.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Valid Certificadora Digital LTDA,
+2026-12-09,banking,Revolut,oba.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,pay.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,pos.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,r.revolut.codes,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,ramp.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,reservations.revolut.codes,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,reservations.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),Google Trust Services,
+2026-12-09,banking,Revolut,sc.revolut.com,,,,,,,no connection
+2026-12-09,banking,Revolut,sso.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,vision-api.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Revolut,www.revolut.com,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,DigiCert Inc,
+2026-12-09,banking,Santander BR,abrasuaconta.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Santander BR,app.santander.com,,,,,,,no connection
+2026-12-09,banking,Santander BR,authenticatorapp.santander.com.br,,,,,,,no connection
+2026-12-09,banking,Santander BR,chat.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Santander BR,cms.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Santander BR,cross.api.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Santander BR,dpm.santander.com.br,,,,,,,no connection
+2026-12-09,banking,Santander BR,esbapi-geo.santander.com.br,,,,,,,no connection
+2026-12-09,banking,Santander BR,esbapi-img.santander.com.br,,,,,,,no connection
+2026-12-09,banking,Santander BR,esbapi.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Santander BR,gw.api.santander.com.br,,,,,,,no connection
+2026-12-09,banking,Santander BR,ibpf.api.santander.com.br,,,,,,,no connection
+2026-12-09,banking,Santander BR,m.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Sectigo Limited,
+2026-12-09,banking,Santander BR,mbbapi.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Sectigo Limited,
+2026-12-09,banking,Santander BR,mbbdeploy.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Sectigo Limited,
+2026-12-09,banking,Santander BR,mbbhk.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Sectigo Limited,
+2026-12-09,banking,Santander BR,mbbocu.santander.com.br,,,,,,,no connection
+2026-12-09,banking,Santander BR,mbpf.api.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Sectigo Limited,
+2026-12-09,banking,Santander BR,mbpj.api.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Sectigo Limited,
+2026-12-09,banking,Santander BR,msg.api.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Santander BR,oa2-cip-auth.api.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Sectigo Limited,
+2026-12-09,banking,Santander BR,odsapi.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Sectigo Limited,
+2026-12-09,banking,Santander BR,odsassets.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Santander BR,odsdigital.prod.hy.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Amazon,
+2026-12-09,banking,Santander BR,odswss.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,RSA,2048,Sectigo Limited,
+2026-12-09,banking,Santander BR,portalhk.santander.com.br,,,,,,,no connection
+2026-12-09,banking,Santander BR,santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Santander BR,sdd.api.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Santander BR,sustentabilidade.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Santander BR,taa.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Santander BR,www.negociosimobiliarios.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,
+2026-12-09,banking,Santander BR,www.santander.com.br,TLSv1.3,X25519MLKEM768,X25519MLKEM768,ECDSA,256 (P-256),DigiCert Inc,

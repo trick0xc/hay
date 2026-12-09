@@ -32,7 +32,7 @@ PROVIDERS = [
 
 
 def get_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "crypto-in-the-wild/0.1"})
+    req = urllib.request.Request(url, headers={"User-Agent": "harvest-now/0.1"})
     with urllib.request.urlopen(req, timeout=20) as r:
         return json.load(r)
 
